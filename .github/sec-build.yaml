@@ -27,15 +27,15 @@
     FixedVersion: 29.2.0
     Status: fixed
     Layer:
-      Digest: sha256:b011d669c54202d6c9897b7f385b8117c0bce45ed593633faf50596badc00a25
-      DiffID: sha256:ebfd1ebee68f49e07f46c4f9fcf94fc9acacdd9e702ae7a5b2e55b2ac56f5ea5
+      Digest: sha256:692d93cc7bb3e0127ab3f381518e278338fea41a3e2bce575e0dcbe7bd4ca8f7
+      DiffID: sha256:95432874e4b1017dab97fc17288411823f2669581f997cbd0643e5b398bfc52f
     SeveritySource: ghsa
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2025-15558
     DataSource:
       ID: ghsa
       Name: GitHub Security Advisory Go
       URL: https://github.com/advisories?query=type%3Areviewed+ecosystem%3Ago
-    Fingerprint: sha256:d8f2232d5aee11391fcbb7e7e44a2bc04f3c473d9eb75d80e84994b9c9a2f832
+    Fingerprint: sha256:aeb223e9ec0c8a87add0ec6e841ad0cb4881a13ee1d9368b735016e945e9179c
     Title: 'docker/cli: Docker CLI for Windows: Privilege escalation via malicious plugin binaries'
     Description: "Docker CLI for Windows searches for plugin binaries in C:\\ProgramData\\Docker\\cli-plugins, a directory that does not exist by default. A low-privileged attacker can create this directory and place malicious CLI plugin binaries (docker-compose.exe, docker-buildx.exe, etc.) that are executed when a victim user opens Docker Desktop or invokes Docker CLI plugin features, and allow privilege-escalation if the docker\_CLI is executed as a privileged user.\n\nThis issue affects Docker CLI: through 29.1.5 and Windows binaries acting as a CLI-plugin manager using the  github.com/docker/cli/cli-plugins/manager https://pkg.go.dev/github.com/docker/cli@v29.1.5+incompatible/cli-plugins/manager \_package, such as Docker Compose.\n\nThis issue does not impact non-Windows binaries, and projects not using the plugin-manager code."
     Severity: HIGH
@@ -87,15 +87,15 @@
     InstalledVersion: v28.5.2+incompatible
     Status: affected
     Layer:
-      Digest: sha256:b011d669c54202d6c9897b7f385b8117c0bce45ed593633faf50596badc00a25
-      DiffID: sha256:ebfd1ebee68f49e07f46c4f9fcf94fc9acacdd9e702ae7a5b2e55b2ac56f5ea5
+      Digest: sha256:692d93cc7bb3e0127ab3f381518e278338fea41a3e2bce575e0dcbe7bd4ca8f7
+      DiffID: sha256:95432874e4b1017dab97fc17288411823f2669581f997cbd0643e5b398bfc52f
     SeveritySource: ghsa
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-41567
     DataSource:
       ID: ghsa
       Name: GitHub Security Advisory Go
       URL: https://github.com/advisories?query=type%3Areviewed+ecosystem%3Ago
-    Fingerprint: sha256:c27c2a60e17fa21baa457df8a405e70b1a4d2b99b52a3defd843cf078ed12c99
+    Fingerprint: sha256:482fb98798e6fadfc8b8afc0aa54185da84f98bcd173244b0338a65063cb4ec4
     Title: 'docker: Moby/Docker Engine: Arbitrary Code Execution via malicious container image and compressed archive upload'
     Description: Moby is an open source container framework. In versions prior to 29.5.1 and in moby/moby v2 prior to v2.0.0-beta.14, when a compressed archive is uploaded to a container via `PUT /containers/{id}/archive` or piped through `docker cp -`, the daemon resolves decompression binaries (such as `xz` or `unpigz`) from the container's filesystem rather than the host's due to incorrect ordering of operations. A malicious container image containing a trojanized decompression binary can achieve arbitrary code execution with full daemon privileges, including host root UID and unrestricted capabilities, when a user uploads a compressed (xz or gzip) archive into that container. This issue is fixed in Docker Engine 29.5.1 and moby/moby v2.0.0-beta.14. Workarounds include only running containers from trusted images, using authorization plugins to restrict access to the `PUT /containers/{id}/archive` endpoint, and avoiding piping compressed archives into containers created from untrusted images
     Severity: HIGH
@@ -122,16 +122,16 @@
     - https://access.redhat.com/errata/RHSA-2026:42852
     - https://access.redhat.com/errata/RHSA-2026:44622
     - https://access.redhat.com/errata/RHSA-2026:51057
-    - https://access.redhat.com/errata/RHSA-2026:97229
     - https://access.redhat.com/errata/RHSA-2026:97562
     - https://access.redhat.com/security/cve/CVE-2026-41567
+    - https://bugzilla.redhat.com/2467822
     - https://bugzilla.redhat.com/2485356
     - https://bugzilla.redhat.com/show_bug.cgi?id=2467822
     - https://bugzilla.redhat.com/show_bug.cgi?id=2485356
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-33811
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-41567
-    - https://errata.almalinux.org/10/ALSA-2026-97229.html
+    - https://errata.almalinux.org/9/ALSA-2026-97562.html
     - https://errata.rockylinux.org/RLSA-2026:97562
     - https://github.com/moby/moby
     - https://github.com/moby/moby/security/advisories/GHSA-x86f-5xw2-fm2r
@@ -153,15 +153,15 @@
     InstalledVersion: v28.5.2+incompatible
     Status: affected
     Layer:
-      Digest: sha256:b011d669c54202d6c9897b7f385b8117c0bce45ed593633faf50596badc00a25
-      DiffID: sha256:ebfd1ebee68f49e07f46c4f9fcf94fc9acacdd9e702ae7a5b2e55b2ac56f5ea5
+      Digest: sha256:692d93cc7bb3e0127ab3f381518e278338fea41a3e2bce575e0dcbe7bd4ca8f7
+      DiffID: sha256:95432874e4b1017dab97fc17288411823f2669581f997cbd0643e5b398bfc52f
     SeveritySource: ghsa
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-42306
     DataSource:
       ID: ghsa
       Name: GitHub Security Advisory Go
       URL: https://github.com/advisories?query=type%3Areviewed+ecosystem%3Ago
-    Fingerprint: sha256:98d55217d2e54bb4a714789407422f87089c55f1fabe155367ee31e3dcfed98a
+    Fingerprint: sha256:0f429109e2c0b1a7de19b3b5fc0eaf8ba31b32b38a41497a9899fa22580f62e0
     Title: 'github.com/docker/docker: github.com/moby/moby: Moby container framework: Host file overwrite via race condition in docker cp mount setup'
     Description: Moby is an open source container framework. In Docker Engine prior to version 29.5.1, Docker Daemon versions 28.5.2 and prior, and Moby Daemon prior to version 2.0.0-beta.14, a race condition during docker cp mount setup allows a malicious container to redirect a bind mount target to an arbitrary host path, potentially overwriting host files or causing denial of service. This issue has been patched in Docker Engine version 29.5.1 and Moby Daemon version 2.0.0-beta.14.
     Severity: HIGH
@@ -204,15 +204,15 @@
     FixedVersion: 29.3.1
     Status: fixed
     Layer:
-      Digest: sha256:b011d669c54202d6c9897b7f385b8117c0bce45ed593633faf50596badc00a25
-      DiffID: sha256:ebfd1ebee68f49e07f46c4f9fcf94fc9acacdd9e702ae7a5b2e55b2ac56f5ea5
+      Digest: sha256:692d93cc7bb3e0127ab3f381518e278338fea41a3e2bce575e0dcbe7bd4ca8f7
+      DiffID: sha256:95432874e4b1017dab97fc17288411823f2669581f997cbd0643e5b398bfc52f
     SeveritySource: ghsa
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-33997
     DataSource:
       ID: ghsa
       Name: GitHub Security Advisory Go
       URL: https://github.com/advisories?query=type%3Areviewed+ecosystem%3Ago
-    Fingerprint: sha256:d650f13df1cb9e7c6ea0f38b2b12ea2040fd5f9094b62be6ef113432dd8af37f
+    Fingerprint: sha256:26a3addc8be9d5e0cfd47422b891f77d5212f1b2f02c42625a03324bc19fff29
     Title: 'moby: docker: github.com/moby/moby: Moby: Privilege validation bypass during plugin installation'
     Description: Moby is an open source container framework. Prior to version 29.3.1, a security vulnerability has been detected that allows plugins privilege validation to be bypassed during docker plugin install. Due to an error in the daemon's privilege comparison logic, the daemon may incorrectly accept a privilege set that differs from the one approved by the user. Plugins that request exactly one privilege are also affected, because no comparison is performed at all. This issue has been patched in version 29.3.1.
     Severity: MEDIUM
@@ -262,15 +262,15 @@
     InstalledVersion: v28.5.2+incompatible
     Status: affected
     Layer:
-      Digest: sha256:b011d669c54202d6c9897b7f385b8117c0bce45ed593633faf50596badc00a25
-      DiffID: sha256:ebfd1ebee68f49e07f46c4f9fcf94fc9acacdd9e702ae7a5b2e55b2ac56f5ea5
+      Digest: sha256:692d93cc7bb3e0127ab3f381518e278338fea41a3e2bce575e0dcbe7bd4ca8f7
+      DiffID: sha256:95432874e4b1017dab97fc17288411823f2669581f997cbd0643e5b398bfc52f
     SeveritySource: ghsa
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-41568
     DataSource:
       ID: ghsa
       Name: GitHub Security Advisory Go
       URL: https://github.com/advisories?query=type%3Areviewed+ecosystem%3Ago
-    Fingerprint: sha256:97645cfd9c5badad09beac278b7a6d4eb82f69f1af636f244c9045e1131aea9f
+    Fingerprint: sha256:ba1025063ee1554a7108d64fee2297f9b6230cf32c058dea6c08de1e9411ab1a
     Title: 'github.com/docker/docker: github.com/moby/moby: Moby: Denial of Service via race condition in docker cp mount setup'
     Description: Moby is an open source container framework. In Docker Engine prior to version 29.5.1, Docker Daemon versions 28.5.2 and prior, and Moby Daemon prior to version 2.0.0-beta.14, a race condition during docker cp mount setup allows a malicious container to create empty files or directories at arbitrary absolute paths on the host filesystem. This issue has been patched in Docker Engine version 29.5.1 and Moby Daemon version 2.0.0-beta.14.
     Severity: MEDIUM
@@ -307,14 +307,14 @@
     FixedVersion: 0.44.0
     Status: fixed
     Layer:
-      Digest: sha256:b011d669c54202d6c9897b7f385b8117c0bce45ed593633faf50596badc00a25
-      DiffID: sha256:ebfd1ebee68f49e07f46c4f9fcf94fc9acacdd9e702ae7a5b2e55b2ac56f5ea5
+      Digest: sha256:692d93cc7bb3e0127ab3f381518e278338fea41a3e2bce575e0dcbe7bd4ca8f7
+      DiffID: sha256:95432874e4b1017dab97fc17288411823f2669581f997cbd0643e5b398bfc52f
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-39824
     DataSource:
       ID: govulndb
       Name: The Go Vulnerability Database
       URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:542ef0a513e3c2ccfe331f5efd22e9919f348f8d73a1899c3ebdbd4e5f0ddce8
+    Fingerprint: sha256:4710eb2981ce7e5eec7178df8dc0f6c6f1c1d90261a477e9274bb0bdd3370c21
     Title: Invoking integer overflow in NewNTUnicodeString in golang.org/x/sys/windows
     Description: NewNTUnicodeString does not check for string length overflow. When provided with a string that overflows the maximum size of a NTUnicodeString (a 16-bit number of bytes), it returns a truncated string rather than an error.
     Severity: UNKNOWN
@@ -340,14 +340,14 @@
     FixedVersion: 0.41.0
     Status: fixed
     Layer:
-      Digest: sha256:b011d669c54202d6c9897b7f385b8117c0bce45ed593633faf50596badc00a25
-      DiffID: sha256:ebfd1ebee68f49e07f46c4f9fcf94fc9acacdd9e702ae7a5b2e55b2ac56f5ea5
+      Digest: sha256:692d93cc7bb3e0127ab3f381518e278338fea41a3e2bce575e0dcbe7bd4ca8f7
+      DiffID: sha256:95432874e4b1017dab97fc17288411823f2669581f997cbd0643e5b398bfc52f
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-56851
     DataSource:
       ID: govulndb
       Name: The Go Vulnerability Database
       URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:2c96d3222437ba832d51783532d3ab3be4c2c37a6a60bf6d4a6859b040ed0af9
+    Fingerprint: sha256:1716096bf7d4d87c48ca17f0c39ea624dd01e3009493ee75b10a4d0ab4f757ce
     Title: 'golang.org/x/text: golang.org/x/text: Denial of Service via out-of-bounds slice error in Nickname profile'
     Description: The Nickname profile can panic with an out-of-bounds slice error when transforming crafted input into a short destination buffer.
     Severity: HIGH
@@ -383,14 +383,14 @@
     FixedVersion: 0.39.0
     Status: fixed
     Layer:
-      Digest: sha256:b011d669c54202d6c9897b7f385b8117c0bce45ed593633faf50596badc00a25
-      DiffID: sha256:ebfd1ebee68f49e07f46c4f9fcf94fc9acacdd9e702ae7a5b2e55b2ac56f5ea5
+      Digest: sha256:692d93cc7bb3e0127ab3f381518e278338fea41a3e2bce575e0dcbe7bd4ca8f7
+      DiffID: sha256:95432874e4b1017dab97fc17288411823f2669581f997cbd0643e5b398bfc52f
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-56852
     DataSource:
       ID: govulndb
       Name: The Go Vulnerability Database
       URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:0b0f05971fb91acc3bef6679e404a05b2687f1d41d648d4bef93d7419e436428
+    Fingerprint: sha256:1405be4ebe0d8f5c5fc8237e0124dc3093d81cb05376b72b960e5a49d4738219
     Title: 'golang.org/x/text: golang.org/x/text: Denial of Service via invalid UTF-8 input'
     Description: A norm.Iter can enter an infinite loop when handling input containing invalid UTF-8 bytes.
     Severity: HIGH
@@ -473,14 +473,14 @@
     FixedVersion: 1.26.11, 1.27.4
     Status: fixed
     Layer:
-      Digest: sha256:b011d669c54202d6c9897b7f385b8117c0bce45ed593633faf50596badc00a25
-      DiffID: sha256:ebfd1ebee68f49e07f46c4f9fcf94fc9acacdd9e702ae7a5b2e55b2ac56f5ea5
+      Digest: sha256:692d93cc7bb3e0127ab3f381518e278338fea41a3e2bce575e0dcbe7bd4ca8f7
+      DiffID: sha256:95432874e4b1017dab97fc17288411823f2669581f997cbd0643e5b398bfc52f
     PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-97054
     DataSource:
       ID: govulndb
       Name: The Go Vulnerability Database
       URL: https://pkg.go.dev/vuln/
-    Fingerprint: sha256:e9c2cbf338c3d49ed66e528398829f1660344310af1c5e78241b66f2539f481f
+    Fingerprint: sha256:ad90a1735458a081b30bfc78b252f123a40486fa7f207842228123f614c537a0
     Title: 'net/http: golang: net/http: Denial of Service via race condition when handling oversized HTTP/1 requests'
     Description: 'For HTTP/1 servers, when MaxBytesReader''s limit is exceeded, "Connection: close" header is automatically set without synchronization, which might race with another header being set explicitly in the server handler. As a result, an HTTP/1 server that utilizes MaxBytesReader or MaxBytesHandler can crash due to runtime panic if its handler reads the request body concurrently with writing the response header.'
     Severity: MEDIUM
@@ -490,17 +490,20 @@
     VendorSeverity:
       alma: 2
       amazon: 2
+      bitnami: 2
       oracle-oval: 2
       photon: 2
       redhat: 2
       rocky: 2
     CVSS:
+      bitnami:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:102586
-    - https://access.redhat.com/errata/RHSA-2026:102587
     - https://access.redhat.com/security/cve/CVE-2026-97054
     - https://bugzilla.redhat.com/2571442
     - https://bugzilla.redhat.com/2571443
@@ -539,13 +542,13 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97042
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97043
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-97054
-    - https://errata.almalinux.org/10/ALSA-2026-102587.html
+    - https://errata.almalinux.org/9/ALSA-2026-102586.html
     - https://errata.rockylinux.org/RLSA-2026:102586
     - https://go.dev/cl/862185
     - https://go.dev/issue/82563
     - https://groups.google.com/g/golang-announce/c/iY8TY0wWgbM
     - https://linux.oracle.com/cve/CVE-2026-97054.html
-    - https://linux.oracle.com/errata/ELSA-2026-102587.html
+    - https://linux.oracle.com/errata/ELSA-2026-102592.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-97054
     - https://pkg.go.dev/vuln/GO-2026-6859
     - https://www.cve.org/CVERecord?id=CVE-2026-97054
