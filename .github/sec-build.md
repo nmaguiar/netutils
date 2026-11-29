@@ -24,18 +24,18 @@
 │                       │     ├ InstalledVersion: v27.1.1+incompatible 
 │                       │     ├ FixedVersion    : 29.2.0 
 │                       │     ├ Status          : fixed 
-│                       │     ├ Layer            ╭ Digest: sha256:b011d669c54202d6c9897b7f385b8117c0bce45ed5936
-│                       │     │                  │         33faf50596badc00a25 
-│                       │     │                  ╰ DiffID: sha256:ebfd1ebee68f49e07f46c4f9fcf94fc9acacdd9e702ae
-│                       │     │                            7a5b2e55b2ac56f5ea5 
+│                       │     ├ Layer            ╭ Digest: sha256:692d93cc7bb3e0127ab3f381518e278338fea41a3e2bc
+│                       │     │                  │         e575e0dcbe7bd4ca8f7 
+│                       │     │                  ╰ DiffID: sha256:95432874e4b1017dab97fc17288411823f2669581f997
+│                       │     │                            cbd0643e5b398bfc52f 
 │                       │     ├ SeveritySource  : ghsa 
 │                       │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2025-15558 
 │                       │     ├ DataSource       ╭ ID  : ghsa 
 │                       │     │                  ├ Name: GitHub Security Advisory Go 
 │                       │     │                  ╰ URL : https://github.com/advisories?query=type%3Areviewed+ec
 │                       │     │                          osystem%3Ago 
-│                       │     ├ Fingerprint     : sha256:d8f2232d5aee11391fcbb7e7e44a2bc04f3c473d9eb75d80e84994
-│                       │     │                   b9c9a2f832 
+│                       │     ├ Fingerprint     : sha256:aeb223e9ec0c8a87add0ec6e841ad0cb4881a13ee1d9368b735016
+│                       │     │                   e945e9179c 
 │                       │     ├ Title           : docker/cli: Docker CLI for Windows: Privilege escalation via
 │                       │     │                   malicious plugin binaries 
 │                       │     ├ Description     : Docker CLI for Windows searches for plugin binaries in
@@ -102,18 +102,18 @@
 │                       │     │                  ╰ UID : 19bdebda0d8ffb51 
 │                       │     ├ InstalledVersion: v28.5.2+incompatible 
 │                       │     ├ Status          : affected 
-│                       │     ├ Layer            ╭ Digest: sha256:b011d669c54202d6c9897b7f385b8117c0bce45ed5936
-│                       │     │                  │         33faf50596badc00a25 
-│                       │     │                  ╰ DiffID: sha256:ebfd1ebee68f49e07f46c4f9fcf94fc9acacdd9e702ae
-│                       │     │                            7a5b2e55b2ac56f5ea5 
+│                       │     ├ Layer            ╭ Digest: sha256:692d93cc7bb3e0127ab3f381518e278338fea41a3e2bc
+│                       │     │                  │         e575e0dcbe7bd4ca8f7 
+│                       │     │                  ╰ DiffID: sha256:95432874e4b1017dab97fc17288411823f2669581f997
+│                       │     │                            cbd0643e5b398bfc52f 
 │                       │     ├ SeveritySource  : ghsa 
 │                       │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-41567 
 │                       │     ├ DataSource       ╭ ID  : ghsa 
 │                       │     │                  ├ Name: GitHub Security Advisory Go 
 │                       │     │                  ╰ URL : https://github.com/advisories?query=type%3Areviewed+ec
 │                       │     │                          osystem%3Ago 
-│                       │     ├ Fingerprint     : sha256:c27c2a60e17fa21baa457df8a405e70b1a4d2b99b52a3defd843cf
-│                       │     │                   078ed12c99 
+│                       │     ├ Fingerprint     : sha256:482fb98798e6fadfc8b8afc0aa54185da84f98bcd173244b0338a6
+│                       │     │                   5063cb4ec4 
 │                       │     ├ Title           : docker: Moby/Docker Engine: Arbitrary Code Execution via
 │                       │     │                   malicious container image and compressed archive upload 
 │                       │     ├ Description     : Moby is an open source container framework. In versions prior
@@ -154,9 +154,9 @@
 │                       │     │                  ├ [2] : https://access.redhat.com/errata/RHSA-2026:42852 
 │                       │     │                  ├ [3] : https://access.redhat.com/errata/RHSA-2026:44622 
 │                       │     │                  ├ [4] : https://access.redhat.com/errata/RHSA-2026:51057 
-│                       │     │                  ├ [5] : https://access.redhat.com/errata/RHSA-2026:97229 
-│                       │     │                  ├ [6] : https://access.redhat.com/errata/RHSA-2026:97562 
-│                       │     │                  ├ [7] : https://access.redhat.com/security/cve/CVE-2026-41567 
+│                       │     │                  ├ [5] : https://access.redhat.com/errata/RHSA-2026:97562 
+│                       │     │                  ├ [6] : https://access.redhat.com/security/cve/CVE-2026-41567 
+│                       │     │                  ├ [7] : https://bugzilla.redhat.com/2467822 
 │                       │     │                  ├ [8] : https://bugzilla.redhat.com/2485356 
 │                       │     │                  ├ [9] : https://bugzilla.redhat.com/show_bug.cgi?id=2467822 
 │                       │     │                  ├ [10]: https://bugzilla.redhat.com/show_bug.cgi?id=2485356 
@@ -165,7 +165,7 @@
 │                       │     │                  │       6-33811 
 │                       │     │                  ├ [13]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
 │                       │     │                  │       6-41567 
-│                       │     │                  ├ [14]: https://errata.almalinux.org/10/ALSA-2026-97229.html 
+│                       │     │                  ├ [14]: https://errata.almalinux.org/9/ALSA-2026-97562.html 
 │                       │     │                  ├ [15]: https://errata.rockylinux.org/RLSA-2026:97562 
 │                       │     │                  ├ [16]: https://github.com/moby/moby 
 │                       │     │                  ├ [17]: https://github.com/moby/moby/security/advisories/GHSA-
@@ -187,18 +187,18 @@
 │                       │     │                  ╰ UID : 19bdebda0d8ffb51 
 │                       │     ├ InstalledVersion: v28.5.2+incompatible 
 │                       │     ├ Status          : affected 
-│                       │     ├ Layer            ╭ Digest: sha256:b011d669c54202d6c9897b7f385b8117c0bce45ed5936
-│                       │     │                  │         33faf50596badc00a25 
-│                       │     │                  ╰ DiffID: sha256:ebfd1ebee68f49e07f46c4f9fcf94fc9acacdd9e702ae
-│                       │     │                            7a5b2e55b2ac56f5ea5 
+│                       │     ├ Layer            ╭ Digest: sha256:692d93cc7bb3e0127ab3f381518e278338fea41a3e2bc
+│                       │     │                  │         e575e0dcbe7bd4ca8f7 
+│                       │     │                  ╰ DiffID: sha256:95432874e4b1017dab97fc17288411823f2669581f997
+│                       │     │                            cbd0643e5b398bfc52f 
 │                       │     ├ SeveritySource  : ghsa 
 │                       │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-42306 
 │                       │     ├ DataSource       ╭ ID  : ghsa 
 │                       │     │                  ├ Name: GitHub Security Advisory Go 
 │                       │     │                  ╰ URL : https://github.com/advisories?query=type%3Areviewed+ec
 │                       │     │                          osystem%3Ago 
-│                       │     ├ Fingerprint     : sha256:98d55217d2e54bb4a714789407422f87089c55f1fabe155367ee31
-│                       │     │                   e3dcfed98a 
+│                       │     ├ Fingerprint     : sha256:0f429109e2c0b1a7de19b3b5fc0eaf8ba31b32b38a41497a9899fa
+│                       │     │                   22580f62e0 
 │                       │     ├ Title           : github.com/docker/docker: github.com/moby/moby: Moby
 │                       │     │                   container framework: Host file overwrite via race condition
 │                       │     │                   in docker cp mount setup 
@@ -246,18 +246,18 @@
 │                       │     ├ InstalledVersion: v28.5.2+incompatible 
 │                       │     ├ FixedVersion    : 29.3.1 
 │                       │     ├ Status          : fixed 
-│                       │     ├ Layer            ╭ Digest: sha256:b011d669c54202d6c9897b7f385b8117c0bce45ed5936
-│                       │     │                  │         33faf50596badc00a25 
-│                       │     │                  ╰ DiffID: sha256:ebfd1ebee68f49e07f46c4f9fcf94fc9acacdd9e702ae
-│                       │     │                            7a5b2e55b2ac56f5ea5 
+│                       │     ├ Layer            ╭ Digest: sha256:692d93cc7bb3e0127ab3f381518e278338fea41a3e2bc
+│                       │     │                  │         e575e0dcbe7bd4ca8f7 
+│                       │     │                  ╰ DiffID: sha256:95432874e4b1017dab97fc17288411823f2669581f997
+│                       │     │                            cbd0643e5b398bfc52f 
 │                       │     ├ SeveritySource  : ghsa 
 │                       │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-33997 
 │                       │     ├ DataSource       ╭ ID  : ghsa 
 │                       │     │                  ├ Name: GitHub Security Advisory Go 
 │                       │     │                  ╰ URL : https://github.com/advisories?query=type%3Areviewed+ec
 │                       │     │                          osystem%3Ago 
-│                       │     ├ Fingerprint     : sha256:d650f13df1cb9e7c6ea0f38b2b12ea2040fd5f9094b62be6ef1134
-│                       │     │                   32dd8af37f 
+│                       │     ├ Fingerprint     : sha256:26a3addc8be9d5e0cfd47422b891f77d5212f1b2f02c42625a0332
+│                       │     │                   4bc19fff29 
 │                       │     ├ Title           : moby: docker: github.com/moby/moby: Moby: Privilege
 │                       │     │                   validation bypass during plugin installation 
 │                       │     ├ Description     : Moby is an open source container framework. Prior to version
@@ -313,18 +313,18 @@
 │                       │     │                  ╰ UID : 19bdebda0d8ffb51 
 │                       │     ├ InstalledVersion: v28.5.2+incompatible 
 │                       │     ├ Status          : affected 
-│                       │     ├ Layer            ╭ Digest: sha256:b011d669c54202d6c9897b7f385b8117c0bce45ed5936
-│                       │     │                  │         33faf50596badc00a25 
-│                       │     │                  ╰ DiffID: sha256:ebfd1ebee68f49e07f46c4f9fcf94fc9acacdd9e702ae
-│                       │     │                            7a5b2e55b2ac56f5ea5 
+│                       │     ├ Layer            ╭ Digest: sha256:692d93cc7bb3e0127ab3f381518e278338fea41a3e2bc
+│                       │     │                  │         e575e0dcbe7bd4ca8f7 
+│                       │     │                  ╰ DiffID: sha256:95432874e4b1017dab97fc17288411823f2669581f997
+│                       │     │                            cbd0643e5b398bfc52f 
 │                       │     ├ SeveritySource  : ghsa 
 │                       │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-41568 
 │                       │     ├ DataSource       ╭ ID  : ghsa 
 │                       │     │                  ├ Name: GitHub Security Advisory Go 
 │                       │     │                  ╰ URL : https://github.com/advisories?query=type%3Areviewed+ec
 │                       │     │                          osystem%3Ago 
-│                       │     ├ Fingerprint     : sha256:97645cfd9c5badad09beac278b7a6d4eb82f69f1af636f244c9045
-│                       │     │                   e1131aea9f 
+│                       │     ├ Fingerprint     : sha256:ba1025063ee1554a7108d64fee2297f9b6230cf32c058dea6c08de
+│                       │     │                   1e9411ab1a 
 │                       │     ├ Title           : github.com/docker/docker: github.com/moby/moby: Moby: Denial
 │                       │     │                   of Service via race condition in docker cp mount setup 
 │                       │     ├ Description     : Moby is an open source container framework. In Docker Engine
@@ -363,16 +363,16 @@
 │                       │     ├ InstalledVersion: v0.24.0 
 │                       │     ├ FixedVersion    : 0.44.0 
 │                       │     ├ Status          : fixed 
-│                       │     ├ Layer            ╭ Digest: sha256:b011d669c54202d6c9897b7f385b8117c0bce45ed5936
-│                       │     │                  │         33faf50596badc00a25 
-│                       │     │                  ╰ DiffID: sha256:ebfd1ebee68f49e07f46c4f9fcf94fc9acacdd9e702ae
-│                       │     │                            7a5b2e55b2ac56f5ea5 
+│                       │     ├ Layer            ╭ Digest: sha256:692d93cc7bb3e0127ab3f381518e278338fea41a3e2bc
+│                       │     │                  │         e575e0dcbe7bd4ca8f7 
+│                       │     │                  ╰ DiffID: sha256:95432874e4b1017dab97fc17288411823f2669581f997
+│                       │     │                            cbd0643e5b398bfc52f 
 │                       │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-39824 
 │                       │     ├ DataSource       ╭ ID  : govulndb 
 │                       │     │                  ├ Name: The Go Vulnerability Database 
 │                       │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                       │     ├ Fingerprint     : sha256:542ef0a513e3c2ccfe331f5efd22e9919f348f8d73a1899c3ebdbd
-│                       │     │                   4e5f0ddce8 
+│                       │     ├ Fingerprint     : sha256:4710eb2981ce7e5eec7178df8dc0f6c6f1c1d90261a477e9274bb0
+│                       │     │                   bdd3370c21 
 │                       │     ├ Title           : Invoking integer overflow in NewNTUnicodeString in
 │                       │     │                   golang.org/x/sys/windows 
 │                       │     ├ Description     : NewNTUnicodeString does not check for string length overflow.
@@ -397,16 +397,16 @@
 │                       │     ├ InstalledVersion: v0.16.0 
 │                       │     ├ FixedVersion    : 0.41.0 
 │                       │     ├ Status          : fixed 
-│                       │     ├ Layer            ╭ Digest: sha256:b011d669c54202d6c9897b7f385b8117c0bce45ed5936
-│                       │     │                  │         33faf50596badc00a25 
-│                       │     │                  ╰ DiffID: sha256:ebfd1ebee68f49e07f46c4f9fcf94fc9acacdd9e702ae
-│                       │     │                            7a5b2e55b2ac56f5ea5 
+│                       │     ├ Layer            ╭ Digest: sha256:692d93cc7bb3e0127ab3f381518e278338fea41a3e2bc
+│                       │     │                  │         e575e0dcbe7bd4ca8f7 
+│                       │     │                  ╰ DiffID: sha256:95432874e4b1017dab97fc17288411823f2669581f997
+│                       │     │                            cbd0643e5b398bfc52f 
 │                       │     ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-56851 
 │                       │     ├ DataSource       ╭ ID  : govulndb 
 │                       │     │                  ├ Name: The Go Vulnerability Database 
 │                       │     │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                       │     ├ Fingerprint     : sha256:2c96d3222437ba832d51783532d3ab3be4c2c37a6a60bf6d4a6859
-│                       │     │                   b040ed0af9 
+│                       │     ├ Fingerprint     : sha256:1716096bf7d4d87c48ca17f0c39ea624dd01e3009493ee75b10a4d
+│                       │     │                   0ab4f757ce 
 │                       │     ├ Title           : golang.org/x/text: golang.org/x/text: Denial of Service via
 │                       │     │                   out-of-bounds slice error in Nickname profile 
 │                       │     ├ Description     : The Nickname profile can panic with an out-of-bounds slice
@@ -438,16 +438,16 @@
 │                             ├ InstalledVersion: v0.16.0 
 │                             ├ FixedVersion    : 0.39.0 
 │                             ├ Status          : fixed 
-│                             ├ Layer            ╭ Digest: sha256:b011d669c54202d6c9897b7f385b8117c0bce45ed5936
-│                             │                  │         33faf50596badc00a25 
-│                             │                  ╰ DiffID: sha256:ebfd1ebee68f49e07f46c4f9fcf94fc9acacdd9e702ae
-│                             │                            7a5b2e55b2ac56f5ea5 
+│                             ├ Layer            ╭ Digest: sha256:692d93cc7bb3e0127ab3f381518e278338fea41a3e2bc
+│                             │                  │         e575e0dcbe7bd4ca8f7 
+│                             │                  ╰ DiffID: sha256:95432874e4b1017dab97fc17288411823f2669581f997
+│                             │                            cbd0643e5b398bfc52f 
 │                             ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-56852 
 │                             ├ DataSource       ╭ ID  : govulndb 
 │                             │                  ├ Name: The Go Vulnerability Database 
 │                             │                  ╰ URL : https://pkg.go.dev/vuln/ 
-│                             ├ Fingerprint     : sha256:0b0f05971fb91acc3bef6679e404a05b2687f1d41d648d4bef93d7
-│                             │                   419e436428 
+│                             ├ Fingerprint     : sha256:1405be4ebe0d8f5c5fc8237e0124dc3093d81cb05376b72b960e5a
+│                             │                   49d4738219 
 │                             ├ Title           : golang.org/x/text: golang.org/x/text: Denial of Service via
 │                             │                   invalid UTF-8 input 
 │                             ├ Description     : A norm.Iter can enter an infinite loop when handling input
@@ -535,16 +535,16 @@
                               ├ InstalledVersion: v1.27.3 
                               ├ FixedVersion    : 1.26.11, 1.27.4 
                               ├ Status          : fixed 
-                              ├ Layer            ╭ Digest: sha256:b011d669c54202d6c9897b7f385b8117c0bce45ed5936
-                              │                  │         33faf50596badc00a25 
-                              │                  ╰ DiffID: sha256:ebfd1ebee68f49e07f46c4f9fcf94fc9acacdd9e702ae
-                              │                            7a5b2e55b2ac56f5ea5 
+                              ├ Layer            ╭ Digest: sha256:692d93cc7bb3e0127ab3f381518e278338fea41a3e2bc
+                              │                  │         e575e0dcbe7bd4ca8f7 
+                              │                  ╰ DiffID: sha256:95432874e4b1017dab97fc17288411823f2669581f997
+                              │                            cbd0643e5b398bfc52f 
                               ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-97054 
                               ├ DataSource       ╭ ID  : govulndb 
                               │                  ├ Name: The Go Vulnerability Database 
                               │                  ╰ URL : https://pkg.go.dev/vuln/ 
-                              ├ Fingerprint     : sha256:e9c2cbf338c3d49ed66e528398829f1660344310af1c5e78241b66
-                              │                   f2539f481f 
+                              ├ Fingerprint     : sha256:ad90a1735458a081b30bfc78b252f123a40486fa7f207842228123
+                              │                   f614c537a0 
                               ├ Title           : net/http: golang: net/http: Denial of Service via race
                               │                   condition when handling oversized HTTP/1 requests 
                               ├ Description     : For HTTP/1 servers, when MaxBytesReader's limit is exceeded,
@@ -559,76 +559,79 @@
                               │                  ╰ [1]: CWE-820 
                               ├ VendorSeverity   ╭ alma       : 2 
                               │                  ├ amazon     : 2 
+                              │                  ├ bitnami    : 2 
                               │                  ├ oracle-oval: 2 
                               │                  ├ photon     : 2 
                               │                  ├ redhat     : 2 
                               │                  ╰ rocky      : 2 
-                              ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/
-                              │                           │           A:H 
-                              │                           ╰ V3Score : 5.9 
+                              ├ CVSS             ╭ bitnami ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
+                              │                  │         │           /A:H 
+                              │                  │         ╰ V3Score : 5.9 
+                              │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N
+                              │                            │           /A:H 
+                              │                            ╰ V3Score : 5.9 
                               ├ References       ╭ [0] : https://access.redhat.com/errata/RHSA-2026:102586 
-                              │                  ├ [1] : https://access.redhat.com/errata/RHSA-2026:102587 
-                              │                  ├ [2] : https://access.redhat.com/security/cve/CVE-2026-97054 
-                              │                  ├ [3] : https://bugzilla.redhat.com/2571442 
-                              │                  ├ [4] : https://bugzilla.redhat.com/2571443 
-                              │                  ├ [5] : https://bugzilla.redhat.com/2571444 
-                              │                  ├ [6] : https://bugzilla.redhat.com/2571445 
-                              │                  ├ [7] : https://bugzilla.redhat.com/2571446 
-                              │                  ├ [8] : https://bugzilla.redhat.com/2571447 
-                              │                  ├ [9] : https://bugzilla.redhat.com/2571448 
-                              │                  ├ [10]: https://bugzilla.redhat.com/2571449 
-                              │                  ├ [11]: https://bugzilla.redhat.com/2571450 
-                              │                  ├ [12]: https://bugzilla.redhat.com/2571451 
-                              │                  ├ [13]: https://bugzilla.redhat.com/2571452 
-                              │                  ├ [14]: https://bugzilla.redhat.com/2571453 
-                              │                  ├ [15]: https://bugzilla.redhat.com/show_bug.cgi?id=2571442 
-                              │                  ├ [16]: https://bugzilla.redhat.com/show_bug.cgi?id=2571443 
-                              │                  ├ [17]: https://bugzilla.redhat.com/show_bug.cgi?id=2571444 
-                              │                  ├ [18]: https://bugzilla.redhat.com/show_bug.cgi?id=2571445 
-                              │                  ├ [19]: https://bugzilla.redhat.com/show_bug.cgi?id=2571446 
-                              │                  ├ [20]: https://bugzilla.redhat.com/show_bug.cgi?id=2571447 
-                              │                  ├ [21]: https://bugzilla.redhat.com/show_bug.cgi?id=2571448 
-                              │                  ├ [22]: https://bugzilla.redhat.com/show_bug.cgi?id=2571449 
-                              │                  ├ [23]: https://bugzilla.redhat.com/show_bug.cgi?id=2571450 
-                              │                  ├ [24]: https://bugzilla.redhat.com/show_bug.cgi?id=2571451 
-                              │                  ├ [25]: https://bugzilla.redhat.com/show_bug.cgi?id=2571452 
-                              │                  ├ [26]: https://bugzilla.redhat.com/show_bug.cgi?id=2571453 
-                              │                  ├ [27]: https://creativecommons.org/licenses/by/4.0/ 
-                              │                  ├ [28]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
+                              │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-97054 
+                              │                  ├ [2] : https://bugzilla.redhat.com/2571442 
+                              │                  ├ [3] : https://bugzilla.redhat.com/2571443 
+                              │                  ├ [4] : https://bugzilla.redhat.com/2571444 
+                              │                  ├ [5] : https://bugzilla.redhat.com/2571445 
+                              │                  ├ [6] : https://bugzilla.redhat.com/2571446 
+                              │                  ├ [7] : https://bugzilla.redhat.com/2571447 
+                              │                  ├ [8] : https://bugzilla.redhat.com/2571448 
+                              │                  ├ [9] : https://bugzilla.redhat.com/2571449 
+                              │                  ├ [10]: https://bugzilla.redhat.com/2571450 
+                              │                  ├ [11]: https://bugzilla.redhat.com/2571451 
+                              │                  ├ [12]: https://bugzilla.redhat.com/2571452 
+                              │                  ├ [13]: https://bugzilla.redhat.com/2571453 
+                              │                  ├ [14]: https://bugzilla.redhat.com/show_bug.cgi?id=2571442 
+                              │                  ├ [15]: https://bugzilla.redhat.com/show_bug.cgi?id=2571443 
+                              │                  ├ [16]: https://bugzilla.redhat.com/show_bug.cgi?id=2571444 
+                              │                  ├ [17]: https://bugzilla.redhat.com/show_bug.cgi?id=2571445 
+                              │                  ├ [18]: https://bugzilla.redhat.com/show_bug.cgi?id=2571446 
+                              │                  ├ [19]: https://bugzilla.redhat.com/show_bug.cgi?id=2571447 
+                              │                  ├ [20]: https://bugzilla.redhat.com/show_bug.cgi?id=2571448 
+                              │                  ├ [21]: https://bugzilla.redhat.com/show_bug.cgi?id=2571449 
+                              │                  ├ [22]: https://bugzilla.redhat.com/show_bug.cgi?id=2571450 
+                              │                  ├ [23]: https://bugzilla.redhat.com/show_bug.cgi?id=2571451 
+                              │                  ├ [24]: https://bugzilla.redhat.com/show_bug.cgi?id=2571452 
+                              │                  ├ [25]: https://bugzilla.redhat.com/show_bug.cgi?id=2571453 
+                              │                  ├ [26]: https://creativecommons.org/licenses/by/4.0/ 
+                              │                  ├ [27]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
                               │                  │       6-97033 
-                              │                  ├ [29]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
+                              │                  ├ [28]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
                               │                  │       6-97034 
-                              │                  ├ [30]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
+                              │                  ├ [29]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
                               │                  │       6-97035 
-                              │                  ├ [31]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
+                              │                  ├ [30]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
                               │                  │       6-97036 
-                              │                  ├ [32]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
+                              │                  ├ [31]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
                               │                  │       6-97037 
-                              │                  ├ [33]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
+                              │                  ├ [32]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
                               │                  │       6-97038 
-                              │                  ├ [34]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
+                              │                  ├ [33]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
                               │                  │       6-97039 
-                              │                  ├ [35]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
+                              │                  ├ [34]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
                               │                  │       6-97040 
-                              │                  ├ [36]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
+                              │                  ├ [35]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
                               │                  │       6-97041 
-                              │                  ├ [37]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
+                              │                  ├ [36]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
                               │                  │       6-97042 
-                              │                  ├ [38]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
+                              │                  ├ [37]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
                               │                  │       6-97043 
-                              │                  ├ [39]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
+                              │                  ├ [38]: https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-202
                               │                  │       6-97054 
-                              │                  ├ [40]: https://errata.almalinux.org/10/ALSA-2026-102587.html 
-                              │                  ├ [41]: https://errata.rockylinux.org/RLSA-2026:102586 
-                              │                  ├ [42]: https://go.dev/cl/862185 
-                              │                  ├ [43]: https://go.dev/issue/82563 
-                              │                  ├ [44]: https://groups.google.com/g/golang-announce/c/iY8TY0wW
+                              │                  ├ [39]: https://errata.almalinux.org/9/ALSA-2026-102586.html 
+                              │                  ├ [40]: https://errata.rockylinux.org/RLSA-2026:102586 
+                              │                  ├ [41]: https://go.dev/cl/862185 
+                              │                  ├ [42]: https://go.dev/issue/82563 
+                              │                  ├ [43]: https://groups.google.com/g/golang-announce/c/iY8TY0wW
                               │                  │       gbM 
-                              │                  ├ [45]: https://linux.oracle.com/cve/CVE-2026-97054.html 
-                              │                  ├ [46]: https://linux.oracle.com/errata/ELSA-2026-102587.html 
-                              │                  ├ [47]: https://nvd.nist.gov/vuln/detail/CVE-2026-97054 
-                              │                  ├ [48]: https://pkg.go.dev/vuln/GO-2026-6859 
-                              │                  ╰ [49]: https://www.cve.org/CVERecord?id=CVE-2026-97054 
+                              │                  ├ [44]: https://linux.oracle.com/cve/CVE-2026-97054.html 
+                              │                  ├ [45]: https://linux.oracle.com/errata/ELSA-2026-102592.html 
+                              │                  ├ [46]: https://nvd.nist.gov/vuln/detail/CVE-2026-97054 
+                              │                  ├ [47]: https://pkg.go.dev/vuln/GO-2026-6859 
+                              │                  ╰ [48]: https://www.cve.org/CVERecord?id=CVE-2026-97054 
                               ├ PublishedDate   : 2026-11-11T05:19:58.943Z 
                               ╰ LastModifiedDate: 2026-11-16T16:17:56.29Z 
 ```
