@@ -3,12 +3,90 @@
   Type: alpine
   Packages: []
   Vulnerabilities:
+  - VulnerabilityID: CVE-2026-140044
+    PkgID: busybox@1.38.0-r7
+    PkgName: busybox
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/busybox@1.38.0-r7?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: 6c987f4901e10dd2
+    InstalledVersion: 1.38.0-r7
+    FixedVersion: 1.38.0-r9
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-140044
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:dfc8d40044fad920ef6756fb46af972e115817e7e3e7b406a4e43be38dc2f459
+    Title: 'busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root'
+    Description: Alpine Linux busybox-extras-openrc 1.38.0-r8 starts BusyBox httpd without an explicit document root or reduced-privilege user when HTTPD_OPTS is unset. In the validated standard OpenRC boot path, the service runs as UID/GID 0 with / as its working directory and listens on port 80. Because BusyBox uses its current directory as the default HTTP home, an unauthenticated network client can retrieve URL-addressable files and special filesystem objects that the root process can open.
+    Severity: HIGH
+    CweIDs:
+    - CWE-552
+    VendorSeverity:
+      redhat: 3
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+        V3Score: 7.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-140044
+    - https://fluidattacks.com/advisories/pulp
+    - https://gitlab.alpinelinux.org/alpine/aports/-/blob/06463674236653aa3ba0795479b04675c29e668c/main/busybox/httpd.initd
+    - https://gitlab.alpinelinux.org/alpine/aports/-/commit/670c4c332e98ff2e88db95867c088c82161d1cf5
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-140044
+    - https://pkgs.alpinelinux.org/package/edge/main/x86_64/busybox-extras-openrc
+    - https://www.cve.org/CVERecord?id=CVE-2026-140044
+    PublishedDate: '2026-12-01T18:17:26.577Z'
+    LastModifiedDate: '2026-12-01T22:17:59.123Z'
+  - VulnerabilityID: CVE-2026-140044
+    PkgID: busybox-binsh@1.38.0-r7
+    PkgName: busybox-binsh
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/busybox-binsh@1.38.0-r7?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: 945c83a95371d39c
+    InstalledVersion: 1.38.0-r7
+    FixedVersion: 1.38.0-r9
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-140044
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:2b3568a066e5646a56f30a126e726a82d1f216bb9add79eec423e41ed66ca25d
+    Title: 'busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root'
+    Description: Alpine Linux busybox-extras-openrc 1.38.0-r8 starts BusyBox httpd without an explicit document root or reduced-privilege user when HTTPD_OPTS is unset. In the validated standard OpenRC boot path, the service runs as UID/GID 0 with / as its working directory and listens on port 80. Because BusyBox uses its current directory as the default HTTP home, an unauthenticated network client can retrieve URL-addressable files and special filesystem objects that the root process can open.
+    Severity: HIGH
+    CweIDs:
+    - CWE-552
+    VendorSeverity:
+      redhat: 3
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+        V3Score: 7.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-140044
+    - https://fluidattacks.com/advisories/pulp
+    - https://gitlab.alpinelinux.org/alpine/aports/-/blob/06463674236653aa3ba0795479b04675c29e668c/main/busybox/httpd.initd
+    - https://gitlab.alpinelinux.org/alpine/aports/-/commit/670c4c332e98ff2e88db95867c088c82161d1cf5
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-140044
+    - https://pkgs.alpinelinux.org/package/edge/main/x86_64/busybox-extras-openrc
+    - https://www.cve.org/CVERecord?id=CVE-2026-140044
+    PublishedDate: '2026-12-01T18:17:26.577Z'
+    LastModifiedDate: '2026-12-01T22:17:59.123Z'
   - VulnerabilityID: CVE-2026-127039
     PkgID: gnutls@3.8.13-r0
     PkgName: gnutls
     PkgIdentifier:
       PURL: pkg:apk/alpine/gnutls@3.8.13-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 9395473033d099a5
+      UID: 929851cbe1119fc9
     InstalledVersion: 3.8.13-r0
     FixedVersion: 3.8.14-r0
     Status: fixed
@@ -23,12 +101,18 @@
     Fingerprint: sha256:00d9da027d142e6e0a9f1e9c1e8466688eb07ff3751f9872bd84d64a50ffa3b4
     Title: The certificate authentication info handling in gnutls from 2.5.9 up t ...
     Description: The certificate authentication info handling in gnutls from 2.5.9 up to 3.8.13 does not reset the certificate count and list pointer when re-allocation of raw_certificate_list fails, which allows remote attackers to cause a denial of service for a peer under heap pressure.
-    Severity: UNKNOWN
+    Severity: MEDIUM
     CweIDs:
     - CWE-476
+    VendorSeverity:
+      azure: 2
+      ubuntu: 2
     References:
     - https://gitlab.com/gnutls/gnutls/-/work_items/1863
     - https://gnutls.org/security-new.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-127039
+    - https://www.cve.org/CVERecord?id=CVE-2026-127039
+    - https://www.openwall.com/lists/oss-security/2026/11/19/3
     PublishedDate: '2026-11-19T00:17:41.443Z'
     LastModifiedDate: '2026-11-23T16:06:05.54Z'
   - VulnerabilityID: CVE-2026-127040
@@ -36,7 +120,7 @@
     PkgName: gnutls
     PkgIdentifier:
       PURL: pkg:apk/alpine/gnutls@3.8.13-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 9395473033d099a5
+      UID: 929851cbe1119fc9
     InstalledVersion: 3.8.13-r0
     FixedVersion: 3.8.14-r0
     Status: fixed
@@ -51,12 +135,18 @@
     Fingerprint: sha256:33741667e46a3d107ee012b5e55bb1dff3840730d3d031291ca8365dad18253c
     Title: The RSA-PSK ClientKeyExchange handler in gnutls before 3.8.14 does not ...
     Description: The RSA-PSK ClientKeyExchange handler in gnutls before 3.8.14 does not return after detecting a memory allocation failure when copying the PSK username, which allows remote attackers to cause a denial of service for a peer under heap pressure.
-    Severity: UNKNOWN
+    Severity: MEDIUM
     CweIDs:
     - CWE-476
+    VendorSeverity:
+      azure: 2
+      ubuntu: 2
     References:
     - https://gitlab.com/gnutls/gnutls/-/work_items/1868
     - https://gnutls.org/security-new.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-127040
+    - https://www.cve.org/CVERecord?id=CVE-2026-127040
+    - https://www.openwall.com/lists/oss-security/2026/11/19/3
     PublishedDate: '2026-11-19T00:17:41.597Z'
     LastModifiedDate: '2026-11-23T16:06:05.54Z'
   - VulnerabilityID: CVE-2026-127231
@@ -64,7 +154,7 @@
     PkgName: gnutls
     PkgIdentifier:
       PURL: pkg:apk/alpine/gnutls@3.8.13-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 9395473033d099a5
+      UID: 929851cbe1119fc9
     InstalledVersion: 3.8.13-r0
     FixedVersion: 3.8.14-r0
     Status: fixed
@@ -79,12 +169,15 @@
     Fingerprint: sha256:f274c23c3ffb58031fa3843d01c16e1d0ca8dac483c662dbf8f95de1a5a656f7
     Title: A double free in the X.509 name constraints enforcement of GnuTLS 3.8. ...
     Description: A double free in the X.509 name constraints enforcement of GnuTLS 3.8.13 on all platforms allows a remote attacker to cause a denial of service (application crash) via a certificate chain containing a NameConstraints extension processed while the application is under memory pressure. When an already populated name constraints object is reinitialized, previously freed list pointers are not cleared, so a memory allocation failure precisely at reinitialization leaves a dangling pointer that is freed again during a later cleanup.
-    Severity: UNKNOWN
+    Severity: MEDIUM
     CweIDs:
     - CWE-415
+    VendorSeverity:
+      azure: 2
     References:
     - https://gitlab.com/gnutls/gnutls/-/work_items/1906
     - https://gnutls.org/security-new.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-127231
     PublishedDate: '2026-11-19T00:17:41.717Z'
     LastModifiedDate: '2026-11-23T16:06:05.54Z'
   - VulnerabilityID: CVE-2026-107364
@@ -92,7 +185,7 @@
     PkgName: krb5-libs
     PkgIdentifier:
       PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 7ede7898c8ea6433
+      UID: f11022d517ac3ea9
     InstalledVersion: 1.22.2-r1
     FixedVersion: 1.22.3-r0
     Status: fixed
@@ -119,6 +212,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
     References:
+    - https://access.redhat.com/errata/RHSA-2026:104755
     - https://access.redhat.com/errata/RHSA-2026:99715
     - https://access.redhat.com/security/cve/CVE-2026-107364
     - https://bugzilla.redhat.com/2478440
@@ -135,7 +229,6 @@
     - https://bugzilla.redhat.com/2479331
     - https://bugzilla.redhat.com/2479394
     - https://bugzilla.redhat.com/2479403
-    - https://bugzilla.redhat.com/2548262
     - https://bugzilla.redhat.com/2548269
     - https://bugzilla.redhat.com/2563453
     - https://bugzilla.redhat.com/2563461
@@ -179,7 +272,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
+    - https://errata.almalinux.org/8/ALSA-2026-104755.html
     - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-107364.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
@@ -192,7 +285,7 @@
     PkgName: krb5-libs
     PkgIdentifier:
       PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 7ede7898c8ea6433
+      UID: f11022d517ac3ea9
     InstalledVersion: 1.22.2-r1
     FixedVersion: 1.22.3-r0
     Status: fixed
@@ -224,6 +317,8 @@
     References:
     - access.redhat.com/downloads/content/package-browser
     - https://access.redhat.com/errata/RHSA-2026:102947
+    - https://access.redhat.com/errata/RHSA-2026:104755
+    - https://access.redhat.com/errata/RHSA-2026:104803
     - https://access.redhat.com/errata/RHSA-2026:97811
     - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99625
@@ -244,7 +339,6 @@
     - https://bugzilla.redhat.com/2479331
     - https://bugzilla.redhat.com/2479394
     - https://bugzilla.redhat.com/2479403
-    - https://bugzilla.redhat.com/2548262
     - https://bugzilla.redhat.com/2548269
     - https://bugzilla.redhat.com/2563453
     - https://bugzilla.redhat.com/2563461
@@ -288,7 +382,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
+    - https://errata.almalinux.org/8/ALSA-2026-104755.html
     - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-112315.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
@@ -296,13 +390,13 @@
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://www.cve.org/CVERecord?id=CVE-2026-112315
     PublishedDate: '2026-11-09T19:16:40.077Z'
-    LastModifiedDate: '2026-11-24T19:17:45.673Z'
+    LastModifiedDate: '2026-11-30T22:17:24.77Z'
   - VulnerabilityID: CVE-2026-112316
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
     PkgIdentifier:
       PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 7ede7898c8ea6433
+      UID: f11022d517ac3ea9
     InstalledVersion: 1.22.2-r1
     FixedVersion: 1.22.3-r0
     Status: fixed
@@ -334,6 +428,8 @@
     References:
     - access.redhat.com/downloads/content/package-browser
     - https://access.redhat.com/errata/RHSA-2026:102947
+    - https://access.redhat.com/errata/RHSA-2026:104755
+    - https://access.redhat.com/errata/RHSA-2026:104803
     - https://access.redhat.com/errata/RHSA-2026:97811
     - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99625
@@ -354,7 +450,6 @@
     - https://bugzilla.redhat.com/2479331
     - https://bugzilla.redhat.com/2479394
     - https://bugzilla.redhat.com/2479403
-    - https://bugzilla.redhat.com/2548262
     - https://bugzilla.redhat.com/2548269
     - https://bugzilla.redhat.com/2563453
     - https://bugzilla.redhat.com/2563461
@@ -398,7 +493,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
+    - https://errata.almalinux.org/8/ALSA-2026-104755.html
     - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-112316.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
@@ -406,13 +501,13 @@
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://www.cve.org/CVERecord?id=CVE-2026-112316
     PublishedDate: '2026-11-09T19:16:40.243Z'
-    LastModifiedDate: '2026-11-24T19:17:45.967Z'
+    LastModifiedDate: '2026-11-30T22:17:24.953Z'
   - VulnerabilityID: CVE-2026-112317
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
     PkgIdentifier:
       PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 7ede7898c8ea6433
+      UID: f11022d517ac3ea9
     InstalledVersion: 1.22.2-r1
     FixedVersion: 1.22.3-r0
     Status: fixed
@@ -444,6 +539,8 @@
     References:
     - access.redhat.com/downloads/content/package-browser
     - https://access.redhat.com/errata/RHSA-2026:102947
+    - https://access.redhat.com/errata/RHSA-2026:104755
+    - https://access.redhat.com/errata/RHSA-2026:104803
     - https://access.redhat.com/errata/RHSA-2026:97811
     - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99625
@@ -464,7 +561,6 @@
     - https://bugzilla.redhat.com/2479331
     - https://bugzilla.redhat.com/2479394
     - https://bugzilla.redhat.com/2479403
-    - https://bugzilla.redhat.com/2548262
     - https://bugzilla.redhat.com/2548269
     - https://bugzilla.redhat.com/2563453
     - https://bugzilla.redhat.com/2563461
@@ -508,7 +604,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
+    - https://errata.almalinux.org/8/ALSA-2026-104755.html
     - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-112317.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
@@ -516,13 +612,13 @@
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://www.cve.org/CVERecord?id=CVE-2026-112317
     PublishedDate: '2026-11-09T19:16:40.407Z'
-    LastModifiedDate: '2026-11-24T19:17:49.187Z'
+    LastModifiedDate: '2026-11-30T22:17:25.143Z'
   - VulnerabilityID: CVE-2026-112318
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
     PkgIdentifier:
       PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 7ede7898c8ea6433
+      UID: f11022d517ac3ea9
     InstalledVersion: 1.22.2-r1
     FixedVersion: 1.22.3-r0
     Status: fixed
@@ -554,6 +650,8 @@
     References:
     - access.redhat.com/downloads/content/package-browser
     - https://access.redhat.com/errata/RHSA-2026:102947
+    - https://access.redhat.com/errata/RHSA-2026:104755
+    - https://access.redhat.com/errata/RHSA-2026:104803
     - https://access.redhat.com/errata/RHSA-2026:97811
     - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99625
@@ -574,7 +672,6 @@
     - https://bugzilla.redhat.com/2479331
     - https://bugzilla.redhat.com/2479394
     - https://bugzilla.redhat.com/2479403
-    - https://bugzilla.redhat.com/2548262
     - https://bugzilla.redhat.com/2548269
     - https://bugzilla.redhat.com/2563453
     - https://bugzilla.redhat.com/2563461
@@ -618,7 +715,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
+    - https://errata.almalinux.org/8/ALSA-2026-104755.html
     - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-112318.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
@@ -626,13 +723,13 @@
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://www.cve.org/CVERecord?id=CVE-2026-112318
     PublishedDate: '2026-11-09T19:16:40.56Z'
-    LastModifiedDate: '2026-11-24T19:17:49.407Z'
+    LastModifiedDate: '2026-11-30T22:17:25.323Z'
   - VulnerabilityID: CVE-2026-112319
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
     PkgIdentifier:
       PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 7ede7898c8ea6433
+      UID: f11022d517ac3ea9
     InstalledVersion: 1.22.2-r1
     FixedVersion: 1.22.3-r0
     Status: fixed
@@ -664,6 +761,8 @@
     References:
     - access.redhat.com/downloads/content/package-browser
     - https://access.redhat.com/errata/RHSA-2026:102947
+    - https://access.redhat.com/errata/RHSA-2026:104755
+    - https://access.redhat.com/errata/RHSA-2026:104803
     - https://access.redhat.com/errata/RHSA-2026:97811
     - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99625
@@ -684,7 +783,6 @@
     - https://bugzilla.redhat.com/2479331
     - https://bugzilla.redhat.com/2479394
     - https://bugzilla.redhat.com/2479403
-    - https://bugzilla.redhat.com/2548262
     - https://bugzilla.redhat.com/2548269
     - https://bugzilla.redhat.com/2563453
     - https://bugzilla.redhat.com/2563461
@@ -728,7 +826,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
+    - https://errata.almalinux.org/8/ALSA-2026-104755.html
     - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-112319.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
@@ -736,13 +834,13 @@
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://www.cve.org/CVERecord?id=CVE-2026-112319
     PublishedDate: '2026-11-09T19:16:40.727Z'
-    LastModifiedDate: '2026-11-24T19:17:49.59Z'
+    LastModifiedDate: '2026-11-30T22:17:25.507Z'
   - VulnerabilityID: CVE-2026-112320
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
     PkgIdentifier:
       PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 7ede7898c8ea6433
+      UID: f11022d517ac3ea9
     InstalledVersion: 1.22.2-r1
     FixedVersion: 1.22.3-r0
     Status: fixed
@@ -774,6 +872,8 @@
     References:
     - access.redhat.com/downloads/content/package-browser
     - https://access.redhat.com/errata/RHSA-2026:102947
+    - https://access.redhat.com/errata/RHSA-2026:104755
+    - https://access.redhat.com/errata/RHSA-2026:104803
     - https://access.redhat.com/errata/RHSA-2026:97811
     - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99625
@@ -794,7 +894,6 @@
     - https://bugzilla.redhat.com/2479331
     - https://bugzilla.redhat.com/2479394
     - https://bugzilla.redhat.com/2479403
-    - https://bugzilla.redhat.com/2548262
     - https://bugzilla.redhat.com/2548269
     - https://bugzilla.redhat.com/2563453
     - https://bugzilla.redhat.com/2563461
@@ -838,7 +937,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
+    - https://errata.almalinux.org/8/ALSA-2026-104755.html
     - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-112320.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
@@ -846,13 +945,13 @@
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://www.cve.org/CVERecord?id=CVE-2026-112320
     PublishedDate: '2026-11-09T19:16:40.887Z'
-    LastModifiedDate: '2026-11-24T19:17:49.783Z'
+    LastModifiedDate: '2026-11-30T22:17:25.723Z'
   - VulnerabilityID: CVE-2026-112321
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
     PkgIdentifier:
       PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 7ede7898c8ea6433
+      UID: f11022d517ac3ea9
     InstalledVersion: 1.22.2-r1
     FixedVersion: 1.22.3-r0
     Status: fixed
@@ -885,6 +984,8 @@
     - access.redhat.com/downloads/content/package-browser
     - github.com/krb5/krb5/commit/89ea06778fe893a8fdad483f7716fe8309521603
     - https://access.redhat.com/errata/RHSA-2026:102947
+    - https://access.redhat.com/errata/RHSA-2026:104755
+    - https://access.redhat.com/errata/RHSA-2026:104803
     - https://access.redhat.com/errata/RHSA-2026:97811
     - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99625
@@ -905,7 +1006,6 @@
     - https://bugzilla.redhat.com/2479331
     - https://bugzilla.redhat.com/2479394
     - https://bugzilla.redhat.com/2479403
-    - https://bugzilla.redhat.com/2548262
     - https://bugzilla.redhat.com/2548269
     - https://bugzilla.redhat.com/2563453
     - https://bugzilla.redhat.com/2563461
@@ -949,7 +1049,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
+    - https://errata.almalinux.org/8/ALSA-2026-104755.html
     - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-112321.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
@@ -958,13 +1058,13 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-112321
     - security-tracker.debian.org/tracker/cve-2026-112321
     PublishedDate: '2026-11-09T19:16:41.05Z'
-    LastModifiedDate: '2026-11-24T19:17:49.97Z'
+    LastModifiedDate: '2026-11-30T22:17:25.907Z'
   - VulnerabilityID: CVE-2026-112322
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
     PkgIdentifier:
       PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 7ede7898c8ea6433
+      UID: f11022d517ac3ea9
     InstalledVersion: 1.22.2-r1
     FixedVersion: 1.22.3-r0
     Status: fixed
@@ -998,6 +1098,8 @@
     - bugzilla.redhat.com/show_bug.cgi?id=2478445
     - github.com/krb5/krb5/commit/8aab893c6eb17125e1518f9926bc3593cf19303c
     - https://access.redhat.com/errata/RHSA-2026:102947
+    - https://access.redhat.com/errata/RHSA-2026:104755
+    - https://access.redhat.com/errata/RHSA-2026:104803
     - https://access.redhat.com/errata/RHSA-2026:97811
     - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99625
@@ -1018,7 +1120,6 @@
     - https://bugzilla.redhat.com/2479331
     - https://bugzilla.redhat.com/2479394
     - https://bugzilla.redhat.com/2479403
-    - https://bugzilla.redhat.com/2548262
     - https://bugzilla.redhat.com/2548269
     - https://bugzilla.redhat.com/2563453
     - https://bugzilla.redhat.com/2563461
@@ -1062,7 +1163,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
+    - https://errata.almalinux.org/8/ALSA-2026-104755.html
     - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-112322.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
@@ -1071,13 +1172,13 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-112322
     - security-tracker.debian.org/tracker/cve-2026-112322
     PublishedDate: '2026-11-09T19:16:41.207Z'
-    LastModifiedDate: '2026-11-24T19:17:50.173Z'
+    LastModifiedDate: '2026-11-30T22:17:26.097Z'
   - VulnerabilityID: CVE-2026-112323
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
     PkgIdentifier:
       PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 7ede7898c8ea6433
+      UID: f11022d517ac3ea9
     InstalledVersion: 1.22.2-r1
     FixedVersion: 1.22.3-r0
     Status: fixed
@@ -1111,6 +1212,8 @@
     - bugzilla.redhat.com/show_bug.cgi?id=2478440
     - github.com/krb5/krb5/commit/8aab893c6eb17125e1518f9926bc3593cf19303c
     - https://access.redhat.com/errata/RHSA-2026:102947
+    - https://access.redhat.com/errata/RHSA-2026:104755
+    - https://access.redhat.com/errata/RHSA-2026:104803
     - https://access.redhat.com/errata/RHSA-2026:97811
     - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99625
@@ -1131,7 +1234,6 @@
     - https://bugzilla.redhat.com/2479331
     - https://bugzilla.redhat.com/2479394
     - https://bugzilla.redhat.com/2479403
-    - https://bugzilla.redhat.com/2548262
     - https://bugzilla.redhat.com/2548269
     - https://bugzilla.redhat.com/2563453
     - https://bugzilla.redhat.com/2563461
@@ -1175,7 +1277,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
+    - https://errata.almalinux.org/8/ALSA-2026-104755.html
     - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-112323.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
@@ -1184,13 +1286,13 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-112323
     - security-tracker.debian.org/tracker/cve-2026-112323
     PublishedDate: '2026-11-09T19:16:41.36Z'
-    LastModifiedDate: '2026-11-24T19:17:50.4Z'
+    LastModifiedDate: '2026-11-30T22:17:26.28Z'
   - VulnerabilityID: CVE-2026-118380
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
     PkgIdentifier:
       PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 7ede7898c8ea6433
+      UID: f11022d517ac3ea9
     InstalledVersion: 1.22.2-r1
     FixedVersion: 1.22.3-r0
     Status: fixed
@@ -1217,6 +1319,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N
         V3Score: 7.4
     References:
+    - https://access.redhat.com/errata/RHSA-2026:104755
     - https://access.redhat.com/errata/RHSA-2026:99715
     - https://access.redhat.com/security/cve/CVE-2026-118380
     - https://bugzilla.redhat.com/2478440
@@ -1233,7 +1336,6 @@
     - https://bugzilla.redhat.com/2479331
     - https://bugzilla.redhat.com/2479394
     - https://bugzilla.redhat.com/2479403
-    - https://bugzilla.redhat.com/2548262
     - https://bugzilla.redhat.com/2548269
     - https://bugzilla.redhat.com/2563453
     - https://bugzilla.redhat.com/2563461
@@ -1277,7 +1379,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
+    - https://errata.almalinux.org/8/ALSA-2026-104755.html
     - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-118380.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
@@ -1290,7 +1392,7 @@
     PkgName: krb5-libs
     PkgIdentifier:
       PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 7ede7898c8ea6433
+      UID: f11022d517ac3ea9
     InstalledVersion: 1.22.2-r1
     FixedVersion: 1.22.3-r0
     Status: fixed
@@ -1324,6 +1426,8 @@
     - bugzilla.redhat.com/show_bug.cgi?id=2479231
     - github.com/krb5/krb5/commit/782e5ac4fb1496a79de0b87e1fc485f897e97d6d
     - https://access.redhat.com/errata/RHSA-2026:102947
+    - https://access.redhat.com/errata/RHSA-2026:104755
+    - https://access.redhat.com/errata/RHSA-2026:104803
     - https://access.redhat.com/errata/RHSA-2026:97811
     - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99625
@@ -1344,7 +1448,6 @@
     - https://bugzilla.redhat.com/2479331
     - https://bugzilla.redhat.com/2479394
     - https://bugzilla.redhat.com/2479403
-    - https://bugzilla.redhat.com/2548262
     - https://bugzilla.redhat.com/2548269
     - https://bugzilla.redhat.com/2563453
     - https://bugzilla.redhat.com/2563461
@@ -1388,7 +1491,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
+    - https://errata.almalinux.org/8/ALSA-2026-104755.html
     - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-119079.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
@@ -1397,13 +1500,13 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-119079
     - security-tracker.debian.org/tracker/cve-2026-119079
     PublishedDate: '2026-11-09T19:16:43.023Z'
-    LastModifiedDate: '2026-11-24T19:17:51.29Z'
+    LastModifiedDate: '2026-11-30T22:17:26.467Z'
   - VulnerabilityID: CVE-2026-40355
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
     PkgIdentifier:
       PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 7ede7898c8ea6433
+      UID: f11022d517ac3ea9
     InstalledVersion: 1.22.2-r1
     FixedVersion: 1.22.3-r0
     Status: fixed
@@ -1444,7 +1547,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 5.9
     References:
-    - https://access.redhat.com/errata/RHSA-2026:19357
+    - https://access.redhat.com/errata/RHSA-2026:16799
     - https://access.redhat.com/errata/RHSA-2026:97456
     - https://access.redhat.com/security/cve/CVE-2026-40355
     - https://bugzilla.redhat.com/2463368
@@ -1458,7 +1561,7 @@
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-40355
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-40356
-    - https://errata.almalinux.org/9/ALSA-2026-19357.html
+    - https://errata.almalinux.org/8/ALSA-2026-16799.html
     - https://errata.rockylinux.org/RLSA-2026:97456
     - https://github.com/advisories/GHSA-8qgv-wm66-hrmc
     - https://github.com/krb5/krb5/commit/2e75f0d9362fb979f5fc92829431a590a130929f
@@ -1476,7 +1579,7 @@
     PkgName: krb5-libs
     PkgIdentifier:
       PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 7ede7898c8ea6433
+      UID: f11022d517ac3ea9
     InstalledVersion: 1.22.2-r1
     FixedVersion: 1.22.3-r0
     Status: fixed
@@ -1517,7 +1620,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 5.9
     References:
-    - https://access.redhat.com/errata/RHSA-2026:19357
+    - https://access.redhat.com/errata/RHSA-2026:16799
     - https://access.redhat.com/errata/RHSA-2026:97456
     - https://access.redhat.com/security/cve/CVE-2026-40356
     - https://bugzilla.redhat.com/2463368
@@ -1528,7 +1631,7 @@
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-40355
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-40356
-    - https://errata.almalinux.org/9/ALSA-2026-19357.html
+    - https://errata.almalinux.org/8/ALSA-2026-16799.html
     - https://errata.rockylinux.org/RLSA-2026:97456
     - https://github.com/advisories/GHSA-f7p3-6rhj-p7jv
     - https://github.com/krb5/krb5/commit/2e75f0d9362fb979f5fc92829431a590a130929f
@@ -1546,7 +1649,7 @@
     PkgName: krb5-libs
     PkgIdentifier:
       PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 7ede7898c8ea6433
+      UID: f11022d517ac3ea9
     InstalledVersion: 1.22.2-r1
     FixedVersion: 1.22.3-r0
     Status: fixed
@@ -1573,6 +1676,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N
         V3Score: 8.1
     References:
+    - https://access.redhat.com/errata/RHSA-2026:104755
     - https://access.redhat.com/errata/RHSA-2026:99715
     - https://access.redhat.com/security/cve/CVE-2026-71199
     - https://bugzilla.redhat.com/2478440
@@ -1589,7 +1693,6 @@
     - https://bugzilla.redhat.com/2479331
     - https://bugzilla.redhat.com/2479394
     - https://bugzilla.redhat.com/2479403
-    - https://bugzilla.redhat.com/2548262
     - https://bugzilla.redhat.com/2548269
     - https://bugzilla.redhat.com/2563453
     - https://bugzilla.redhat.com/2563461
@@ -1633,7 +1736,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
+    - https://errata.almalinux.org/8/ALSA-2026-104755.html
     - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-71199.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
@@ -1646,7 +1749,7 @@
     PkgName: krb5-libs
     PkgIdentifier:
       PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 7ede7898c8ea6433
+      UID: f11022d517ac3ea9
     InstalledVersion: 1.22.2-r1
     FixedVersion: 1.22.3-r0
     Status: fixed
@@ -1673,6 +1776,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
     References:
+    - https://access.redhat.com/errata/RHSA-2026:104755
     - https://access.redhat.com/errata/RHSA-2026:99715
     - https://access.redhat.com/security/cve/CVE-2026-71200
     - https://bugzilla.redhat.com/2478440
@@ -1689,7 +1793,6 @@
     - https://bugzilla.redhat.com/2479331
     - https://bugzilla.redhat.com/2479394
     - https://bugzilla.redhat.com/2479403
-    - https://bugzilla.redhat.com/2548262
     - https://bugzilla.redhat.com/2548269
     - https://bugzilla.redhat.com/2563453
     - https://bugzilla.redhat.com/2563461
@@ -1733,7 +1836,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
+    - https://errata.almalinux.org/8/ALSA-2026-104755.html
     - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-71200.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
@@ -1746,7 +1849,7 @@
     PkgName: krb5-libs
     PkgIdentifier:
       PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 7ede7898c8ea6433
+      UID: f11022d517ac3ea9
     InstalledVersion: 1.22.2-r1
     FixedVersion: 1.22.3-r0
     Status: fixed
@@ -1775,6 +1878,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H
         V3Score: 4.9
     References:
+    - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99715
     - https://access.redhat.com/security/cve/CVE-2026-107708
     - https://bugzilla.redhat.com/2478440
@@ -1835,7 +1939,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
+    - https://errata.almalinux.org/10/ALSA-2026-99624.html
     - https://errata.rockylinux.org/RLSA-2026:99715
     - https://github.com/krb5/krb5
     - https://github.com/krb5/krb5/blob/krb5-1.22.2-final/src/kdc/kdc_util.c#L639-L676
@@ -1855,7 +1959,7 @@
     PkgName: krb5-libs
     PkgIdentifier:
       PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 7ede7898c8ea6433
+      UID: f11022d517ac3ea9
     InstalledVersion: 1.22.2-r1
     FixedVersion: 1.22.3-r0
     Status: fixed
@@ -1885,6 +1989,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H
         V3Score: 6.5
     References:
+    - https://access.redhat.com/errata/RHSA-2026:104755
     - https://access.redhat.com/errata/RHSA-2026:99715
     - https://access.redhat.com/security/cve/CVE-2026-107778
     - https://bugzilla.redhat.com/2478440
@@ -1901,7 +2006,6 @@
     - https://bugzilla.redhat.com/2479331
     - https://bugzilla.redhat.com/2479394
     - https://bugzilla.redhat.com/2479403
-    - https://bugzilla.redhat.com/2548262
     - https://bugzilla.redhat.com/2548269
     - https://bugzilla.redhat.com/2563453
     - https://bugzilla.redhat.com/2563461
@@ -1945,7 +2049,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
+    - https://errata.almalinux.org/8/ALSA-2026-104755.html
     - https://errata.rockylinux.org/RLSA-2026:99715
     - https://github.com/krb5/krb5
     - https://github.com/krb5/krb5/blob/krb5-1.22.2-final/src/lib/krb5/krb/rd_cred.c#L77-L112
@@ -1965,7 +2069,7 @@
     PkgName: krb5-libs
     PkgIdentifier:
       PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 7ede7898c8ea6433
+      UID: f11022d517ac3ea9
     InstalledVersion: 1.22.2-r1
     FixedVersion: 1.22.3-r0
     Status: fixed
@@ -1992,6 +2096,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:L
         V3Score: 6.7
     References:
+    - https://access.redhat.com/errata/RHSA-2026:104755
     - https://access.redhat.com/errata/RHSA-2026:99715
     - https://access.redhat.com/security/cve/CVE-2026-107884
     - https://bugzilla.redhat.com/2478440
@@ -2008,7 +2113,6 @@
     - https://bugzilla.redhat.com/2479331
     - https://bugzilla.redhat.com/2479394
     - https://bugzilla.redhat.com/2479403
-    - https://bugzilla.redhat.com/2548262
     - https://bugzilla.redhat.com/2548269
     - https://bugzilla.redhat.com/2563453
     - https://bugzilla.redhat.com/2563461
@@ -2052,7 +2156,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
+    - https://errata.almalinux.org/8/ALSA-2026-104755.html
     - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-107884.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
@@ -2065,7 +2169,7 @@
     PkgName: krb5-libs
     PkgIdentifier:
       PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 7ede7898c8ea6433
+      UID: f11022d517ac3ea9
     InstalledVersion: 1.22.2-r1
     FixedVersion: 1.22.3-r0
     Status: fixed
@@ -2092,6 +2196,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:N
         V3Score: 4.2
     References:
+    - https://access.redhat.com/errata/RHSA-2026:104755
     - https://access.redhat.com/errata/RHSA-2026:99715
     - https://access.redhat.com/security/cve/CVE-2026-111423
     - https://bugzilla.redhat.com/2478440
@@ -2108,7 +2213,6 @@
     - https://bugzilla.redhat.com/2479331
     - https://bugzilla.redhat.com/2479394
     - https://bugzilla.redhat.com/2479403
-    - https://bugzilla.redhat.com/2548262
     - https://bugzilla.redhat.com/2548269
     - https://bugzilla.redhat.com/2563453
     - https://bugzilla.redhat.com/2563461
@@ -2152,7 +2256,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
+    - https://errata.almalinux.org/8/ALSA-2026-104755.html
     - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-111423.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
@@ -2165,7 +2269,7 @@
     PkgName: krb5-libs
     PkgIdentifier:
       PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 7ede7898c8ea6433
+      UID: f11022d517ac3ea9
     InstalledVersion: 1.22.2-r1
     FixedVersion: 1.22.3-r0
     Status: fixed
@@ -2197,6 +2301,8 @@
     References:
     - access.redhat.com/downloads/content/package-browser
     - https://access.redhat.com/errata/RHSA-2026:102947
+    - https://access.redhat.com/errata/RHSA-2026:104755
+    - https://access.redhat.com/errata/RHSA-2026:104803
     - https://access.redhat.com/errata/RHSA-2026:97811
     - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99625
@@ -2217,7 +2323,6 @@
     - https://bugzilla.redhat.com/2479331
     - https://bugzilla.redhat.com/2479394
     - https://bugzilla.redhat.com/2479403
-    - https://bugzilla.redhat.com/2548262
     - https://bugzilla.redhat.com/2548269
     - https://bugzilla.redhat.com/2563453
     - https://bugzilla.redhat.com/2563461
@@ -2261,7 +2366,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
+    - https://errata.almalinux.org/8/ALSA-2026-104755.html
     - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-112314.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
@@ -2269,13 +2374,163 @@
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://www.cve.org/CVERecord?id=CVE-2026-112314
     PublishedDate: '2026-11-09T19:16:39.867Z'
-    LastModifiedDate: '2026-11-25T03:17:27.71Z'
+    LastModifiedDate: '2026-12-01T02:18:02.683Z'
+  - VulnerabilityID: CVE-2026-107494
+    PkgID: libcrypto3@3.5.9-r0
+    PkgName: libcrypto3
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: 25d5de3c5beb142
+    InstalledVersion: 3.5.9-r0
+    FixedVersion: 3.5.10-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-107494
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:5a5ca7f3299cc94e1a71831e2abc0cb3a932176f02934d878e55248eae626ad3
+    Title: 'openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing'
+    Description: |-
+      Issue summary: The QUIC stack queues a RETIRE_CONNECTION_ID frame also for
+      retransmitted NEW_CONNECTION_ID frames. This allows a remote malicious
+      QUIC stack to queue an unlimited number of RETIRE_CONNECTION_ID frames.
+
+      Impact summary: A malicious remote QUIC peer can trigger an out-of-memory
+      condition causing a Denial of Service.
+
+      CWE: CWE-770: Allocation of Resources Without Limits or Throttling
+
+      Description: The earlier fix for CVE-2026-84784 was not complete. It
+      failed to ignore retransmissions of the NEW_CONNECTION_ID frame. The QUIC
+      implementation created and inserted a RETIRE_CONNECTION_ID frame for every
+      retransmitted NEW_CONNECTION_ID frame it received and there was no limit
+      on how many RETIRE_CONNECTION_ID frames were queued.
+
+      This issue allows a malicious remote QUIC stack to trigger an unbounded
+      allocation of memory and eventually an out-of-memory (OOM) condition.
+
+      FIPS impact: no
+      The FIPS module is not affected as the QUIC implementation is outside the
+      OpenSSL FIPS module boundary.
+    Severity: HIGH
+    CweIDs:
+    - CWE-770
+    VendorSeverity:
+      julia: 3
+      photon: 3
+      redhat: 3
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-107494
+    - https://github.com/advisories/GHSA-9x26-7724-x23j
+    - https://github.com/openssl/openssl/commit/734c6cd7444bdbf589bfec917e47598c1b21ddd3
+    - https://github.com/openssl/openssl/commit/c94e74a0d6273109ac86ad98ce42354c60499d1d
+    - https://github.com/openssl/openssl/commit/dec00b87a89e8f81cef0e50cbbecdfad4d377849
+    - https://github.com/openssl/openssl/pull/33544
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-107494
+    - https://openssl-library.org/news/secadv/20261124.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-107494
+    PublishedDate: '2026-11-18T12:17:01.347Z'
+    LastModifiedDate: '2026-11-24T12:17:15.133Z'
+  - VulnerabilityID: CVE-2026-124709
+    PkgID: libcrypto3@3.5.9-r0
+    PkgName: libcrypto3
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: 25d5de3c5beb142
+    InstalledVersion: 3.5.9-r0
+    FixedVersion: 3.5.9-r2
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124709
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:b93d16bfe672de7d773c93cabdc57be1bac511dddff613dc266e14332ec6774a
+    Title: 'openssl: openssl: Denial of Service via memory leak in QUIC stream handling'
+    Description: |-
+      Issue summary: A QUIC server that rejects a stream opened by the peer may
+      retain that stream's state for the lifetime of the connection if the peer
+      resets the stream before the rejection is signalled, even though the peer's
+      stream credit is returned.
+
+      Impact summary: A remote client that completes a QUIC handshake can repeatedly
+      open and reset streams, causing server memory to grow without bound until the
+      process runs out of memory and every connection on it is lost. This is a
+      Denial of Service.
+
+      CWE: CWE-401: Missing Release of Memory after Effective Lifetime
+
+      Description: QUIC servers track each stream the peer opens. When the incoming
+      stream policy rejects a stream, OpenSSL schedules a STOP_SENDING frame, marks
+      the stream deleted and returns the peer's stream credit. A deleted stream is
+      collected only once its receive part is fully drained, which for a rejected
+      stream means the STOP_SENDING has been acknowledged. If the peer sends
+      RESET_STREAM first, the reset cancels the pending STOP_SENDING, so it is never
+      sent or acknowledged and the stream is never collected.
+
+      The default configuration reaches this path. Once a connection has a default
+      stream, meaning the application has read from or written to the connection as
+      the tutorial server does, the effective incoming stream policy rejects streams
+      the application does not accept. Applications that set the REJECT policy
+      explicitly are affected too.
+
+      Each retained stream costs about 300 bytes, and the peer's stream credit
+      window paces how quickly they accumulate. A client that keeps the connection
+      open and keeps opening and resetting streams grows server memory without
+      bound. The severity is Low because growth is slow, needs a long-lived
+      connection, and causes no memory corruption or disclosure.
+
+      FIPS impact: no
+      The affected code is outside the FIPS module boundary.
+    Severity: HIGH
+    CweIDs:
+    - CWE-401
+    VendorSeverity:
+      julia: 3
+      photon: 3
+      redhat: 3
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-124709
+    - https://github.com/advisories/GHSA-v2xh-2vwr-xq7g
+    - https://github.com/openssl/openssl/commit/22291a6af12f158fbb13bfbd572a33dbdbf290d2
+    - https://github.com/openssl/openssl/commit/ead311df1037e7994a6d86c7e862d71ad59c52c7
+    - https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-124709
+    - https://openssl-library.org/news/secadv/20261117.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-124709
+    PublishedDate: '2026-11-17T09:17:27.227Z'
+    LastModifiedDate: '2026-11-17T22:17:22.377Z'
   - VulnerabilityID: CVE-2026-107496
     PkgID: libcrypto3@3.5.9-r0
     PkgName: libcrypto3
     PkgIdentifier:
       PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 54053281f5effac8
+      UID: 25d5de3c5beb142
     InstalledVersion: 3.5.9-r0
     FixedVersion: 3.5.9-r1
     Status: fixed
@@ -2332,28 +2587,195 @@
     CweIDs:
     - CWE-835
     VendorSeverity:
+      azure: 2
+      julia: 3
+      photon: 3
       redhat: 2
       ubuntu: 2
     CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 5.9
     References:
     - https://access.redhat.com/security/cve/CVE-2026-107496
+    - https://github.com/advisories/GHSA-vv67-6crp-mvmp
     - https://github.com/openssl/openssl/commit/36e15b618decdff1b116eead6747718e6e729ad2
     - https://github.com/openssl/openssl/commit/a0051cfe699bf5a047bc1c4faef65f80f7987366
     - https://github.com/openssl/openssl/commit/a8531368ddb1f86d2a2782a8b693926bb67b59e7
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107496
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-107496
     PublishedDate: '2026-11-10T19:18:02.583Z'
     LastModifiedDate: '2026-11-16T19:17:24.6Z'
+  - VulnerabilityID: CVE-2026-121482
+    PkgID: libcrypto3@3.5.9-r0
+    PkgName: libcrypto3
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: 25d5de3c5beb142
+    InstalledVersion: 3.5.9-r0
+    FixedVersion: 3.5.10-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-121482
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:01a912a0d25d1b76da5c792e949163e7020fd476d52890d55a06e251d6c64ac8
+    Title: 'openssl: openssl: Denial of Service via crafted CMS or PKCS#7 SignedData message'
+    Description: |-
+      Issue summary: Verifying a maliciously crafted CMS or PKCS#7 SignedData
+      message with CRL checking enabled may consume excessive CPU time, growing with
+      the square of the message size.
+
+      Impact summary: An attacker who can submit a CMS or PKCS#7 SignedData message
+      to an application that verifies it with CRL checking enabled can occupy a CPU
+      core for seconds to minutes, causing Denial of Service. Applications that
+      leave CRL checking disabled are not affected.
+
+      CWE: CWE-407: Inefficient Algorithmic Complexity
+
+      Description: With CRL checking enabled, OpenSSL compares each CRL distribution
+      point of a certificate against the issuing distribution point of every
+      candidate CRL. For a nameRelativeToCRLIssuer distribution point, the full name
+      is the CRL issuer name with the relative name appended. Since the change that
+      deferred this computation, crl_crldp_check() rebuilds that full name for each
+      candidate CRL and frees it again.
+
+      CMS_verify() and PKCS7_verify() take both the distribution points and the
+      candidate CRLs from the message, and this scoring runs before any signature is
+      checked. An application is exposed only if it sets X509_V_FLAG_CRL_CHECK on
+      the store and does not pass CMS_NOCRL or PKCS7_NOCRL; CRL checking is off by
+      default. In TLS the CRLs come from the local store, so a peer controls only
+      the distribution point count.
+
+      The cost grows with the product of the distribution point count, the CRL count
+      and the issuer name length, all chosen by the message author; a few hundred
+      kilobytes can occupy a CPU core for tens of seconds. Verification still fails
+      as it should, with no crash, no incorrect result and no memory growth.
+      Requiring CRL checking is what limits the severity.
+
+      FIPS impact: no
+      The affected code is outside the FIPS module boundary.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-407
+    - CWE-400
+    VendorSeverity:
+      julia: 3
+      photon: 3
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L
+        V3Score: 5.3
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-121482
+    - https://github.com/advisories/GHSA-frqh-hqg8-j36v
+    - https://github.com/openssl/openssl/commit/14a9f9ad6e8a17437fb75545f33e4fc56e9d41f6
+    - https://github.com/openssl/openssl/commit/468c287cf451a834b370b69ab321b8ffdfac23aa
+    - https://github.com/openssl/openssl/commit/c37874e29c43e86f5ed94d02275f1c31cf68afb3
+    - https://github.com/openssl/openssl/pull/33546
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-121482
+    - https://openssl-library.org/news/secadv/20261124.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-121482
+    PublishedDate: '2026-11-18T12:17:04.423Z'
+    LastModifiedDate: '2026-11-24T12:17:17.953Z'
+  - VulnerabilityID: CVE-2026-84786
+    PkgID: libcrypto3@3.5.9-r0
+    PkgName: libcrypto3
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: 25d5de3c5beb142
+    InstalledVersion: 3.5.9-r0
+    FixedVersion: 3.5.10-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-84786
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:0168d0ece5af522aae18a0e4934db9161ffe7f429c2d7a47c50fe48533e28f30
+    Title: 'openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing'
+    Description: |-
+      Issue summary: A DANE-enabled TLS client may crash by dereferencing a NULL
+      pointer when processing an unusual combination of certificate and TLSA
+      records.
+
+      Impact summary: The impact is limited to a client crash (potential Denial
+      of Service).
+
+      CWE: CWE-476: NULL Pointer Dereference
+
+      Description: A DANE-enabled TLS client that supports TLSA records with at
+      least one of the PKIX-TA(0) or PKIX-EE(1) usages alongside the DANE-TA(2)
+      usage may crash by dereferencing a NULL pointer if the server claims a trusted
+      CA's certificate to be its end-entity certificate and has an unusual mix of
+      associated TLSA records.
+
+      DANE SMTP clients should not be affected since only the
+      DANE-TA(2) and DANE-EE(3) TLSA record usages are specified applicable
+      in SMTP.  For example, the Postfix MTA is not affected, while the Exim
+      MTA does not at present use OpenSSL's DANE implementation.
+
+      Use of DANE in validation of RFC7250 raw public keys (RPKs) is also
+      unaffected, as these only use DANE-EE(3) TLSA records.
+
+      Only applications that support combining the DANE PKI with a traditional PKI
+      are potentially affected.  A DANE-enabled browser or similar, that uses
+      OpenSSL's DANE API could be affected.
+
+      FIPS impact: no
+      The DANE API is outside the FIPS module boundary.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-476
+    VendorSeverity:
+      julia: 3
+      photon: 3
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-84786
+    - https://github.com/advisories/GHSA-fwhc-6r4g-7gqw
+    - https://github.com/openssl/openssl/commit/1ad851363d5b8588b0d40edcc045fd633e93f0c2
+    - https://github.com/openssl/openssl/commit/a7e57082ccb27330a42f5f116a4e125b13bdcfef
+    - https://github.com/openssl/openssl/commit/fecc9ee387f3be48afdaced3aeef243dc1566aab
+    - https://github.com/openssl/openssl/pull/33634
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-84786
+    - https://openssl-library.org/news/secadv/20261124.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-84786
+    PublishedDate: '2026-11-18T12:17:23.473Z'
+    LastModifiedDate: '2026-11-24T12:17:26.13Z'
   - VulnerabilityID: CVE-2026-95691
     PkgID: libcrypto3@3.5.9-r0
     PkgName: libcrypto3
     PkgIdentifier:
       PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 54053281f5effac8
+      UID: 25d5de3c5beb142
     InstalledVersion: 3.5.9-r0
     FixedVersion: 3.5.9-r1
     Status: fixed
@@ -2397,19 +2819,25 @@
     CweIDs:
     - CWE-416
     VendorSeverity:
+      julia: 3
       redhat: 2
       ubuntu: 2
     CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H
+        V3Score: 8.1
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L
         V3Score: 5.4
     References:
     - https://access.redhat.com/security/cve/CVE-2026-95691
+    - https://github.com/advisories/GHSA-q8c3-jq6j-fc5f
     - https://github.com/openssl/openssl/commit/dd90ceb99a3c2ddba336bb4a00be9ebabd84c2a1
     - https://github.com/openssl/openssl/commit/ec9d4de9d03989b29db5a3d7efdb4c285deaf386
     - https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b206d95385bd42f
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95691
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-95691
     PublishedDate: '2026-11-10T19:21:39.377Z'
     LastModifiedDate: '2026-11-16T20:19:19.43Z'
@@ -2418,7 +2846,7 @@
     PkgName: libcrypto3
     PkgIdentifier:
       PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 54053281f5effac8
+      UID: 25d5de3c5beb142
     InstalledVersion: 3.5.9-r0
     FixedVersion: 3.5.9-r1
     Status: fixed
@@ -2473,28 +2901,281 @@
     CweIDs:
     - CWE-125
     VendorSeverity:
+      azure: 2
+      julia: 3
+      photon: 3
       redhat: 2
       ubuntu: 2
     CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L
         V3Score: 4.8
     References:
     - https://access.redhat.com/security/cve/CVE-2026-95692
+    - https://github.com/advisories/GHSA-529p-7xq5-2rq6
     - https://github.com/openssl/openssl/commit/257a3427aa0ef8d9dd2ef5b3e2d1c021a221b116
     - https://github.com/openssl/openssl/commit/510872388f5d145cf870868b3d288a23822cb776
     - https://github.com/openssl/openssl/commit/70a47ac78b6f3be1b22fb1551bd0bfcff4f29613
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95692
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-95692
     PublishedDate: '2026-11-10T19:21:39.53Z'
     LastModifiedDate: '2026-11-16T19:17:54.88Z'
+  - VulnerabilityID: CVE-2026-107493
+    PkgID: libcrypto3@3.5.9-r0
+    PkgName: libcrypto3
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: 25d5de3c5beb142
+    InstalledVersion: 3.5.9-r0
+    FixedVersion: 3.5.9-r2
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-107493
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:4eca563711208c98760309318f020ed86cd105f8678f07d928568848855b4612
+    Title: 'openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex'
+    Description: |-
+      Issue summary: When an application passes a stack to
+      PEM_X509_INFO_read_bio_ex() to add entries to, and reading fails,
+      OpenSSL frees every entry in the stack, both the old ones and any new
+      ones, but leaves them in the stack.
+
+      Impact summary: An application that passes an existing stack to
+      PEM_X509_INFO_read_bio_ex() and keeps using it after a failed read may
+      use memory that was already freed. This can cause a crash or, in
+      principle, memory corruption. Malformed PEM data can make the read fail,
+      but only applications that pass an existing stack are affected, and
+      OpenSSL itself does not do this.
+
+      CWE: CWE-416: Use After Free
+
+      Description: PEM_X509_INFO_read_bio_ex() reads certificates, CRLs and
+      private keys from PEM data and adds them to a stack of X509_INFO
+      structures. If the application passes a stack that is not NULL, the
+      function adds the new entries to it and must leave the entries that are
+      already there unchanged.
+
+      If reading fails, the function frees every entry in the stack. This
+      includes the entries that were there before the call, and the entries
+      added by the call. It does not remove these entries from the stack, so
+      the stack keeps pointers to freed memory. The failure can happen at any
+      point, even before any entry was added. A PEM item with invalid content
+      is enough.  This also happens if the stack was empty: entries added
+      before the failure are freed but stay in the stack.
+
+      An application that then reads or frees the stack will use memory that
+      was already freed. This can crash the application or, in principle,
+      corrupt memory.
+
+      Only applications that pass a stack that is not NULL are affected.
+      OpenSSL itself never does this. Its own callers, including the code that
+      TLS uses to load CA certificates, always pass NULL. When the stack is
+      NULL, the function frees only the entries that it created itself, which
+      is safe. We expect that very few applications pass an existing stack. An
+      attacker can make the read fail with malformed PEM data, but cannot make
+      an application pass an existing stack.
+
+      The same problem affects PEM_X509_INFO_read_bio(), PEM_X509_INFO_read()
+      and PEM_X509_INFO_read_ex(), which use the same code. OpenSSL 1.1.1 and
+      1.0.2 have only the first two of these functions.
+
+      FIPS impact: no
+      The affected code is outside the FIPS module boundary.
+    Severity: LOW
+    CweIDs:
+    - CWE-416
+    VendorSeverity:
+      azure: 3
+      julia: 3
+      photon: 3
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H
+        V3Score: 7.7
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L
+        V3Score: 3.7
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-107493
+    - https://github.com/advisories/GHSA-jvvm-vvmf-jf3r
+    - https://github.com/openssl/openssl/commit/0486dfadfec558e1808f59d35a8d79e541c4e7d7
+    - https://github.com/openssl/openssl/commit/c57a5ccf0c060755b5494a6870922b7c6cdd7dd8
+    - https://github.com/openssl/openssl/commit/c8f6d04f8e6d40b1bf83334e4a2ec9daf5943a3d
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-107493
+    - https://openssl-library.org/news/secadv/20261117.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-107493
+    PublishedDate: '2026-11-17T09:17:25.87Z'
+    LastModifiedDate: '2026-11-17T22:17:20.83Z'
+  - VulnerabilityID: CVE-2026-120666
+    PkgID: libcrypto3@3.5.9-r0
+    PkgName: libcrypto3
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: 25d5de3c5beb142
+    InstalledVersion: 3.5.9-r0
+    FixedVersion: 3.5.10-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-120666
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:02b798cb55926688a059ffda9a70a32fdfecbc1e4a81ff786b6969273c4470c5
+    Title: 'openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV'
+    Description: |-
+      Issue summary: An application that passes additional authenticated data to
+      EVP_EncryptUpdate() or EVP_DecryptUpdate() after the plaintext when using
+      AES-SIV may have that data excluded from authentication, while the call still
+      reports success.
+
+      Impact summary: Data an application intended to authenticate within a message
+      is silently left unauthenticated. An attacker can forge the AAD in messages
+      sent or received by such an application.
+
+      CWE: CWE-345: Insufficient Verification of Data Authenticity
+
+      Description: AES-SIV in the default provider is an AEAD mode, and
+      EVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to fold every piece
+      of additional authenticated data (AAD) into the S2V state before the tag is
+      computed. When an application supplies AAD after the plaintext,
+      aes_siv_cipher() still hands it to ossl_siv128_aad(), but the tag has already
+      been computed and that state is never read again. The call returns success and
+      leaves nothing on the error queue.
+
+      Only applications that use AES-SIV through the default provider and pass AAD
+      in that order are exposed. The usual sequence, setting the tag and supplying
+      AAD before the ciphertext, is unaffected, and OpenSSL's own TLS, QUIC and CMS
+      implementations do not use AES-SIV this way. Other AEAD ciphers either reject
+      late AAD or authenticate it.
+
+      A signer that supplies AAD after the plaintext produces a tag covering only
+      the AAD sent before it, so an attacker can drop the later AAD and the message
+      still verifies. The severity is Low because the flaw depends on an unusual
+      call order chosen by the application.
+
+      FIPS impact: no
+      The AES-SIV algorithms are not FIPS validated.
+    Severity: LOW
+    CweIDs:
+    - CWE-345
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N
+        V3Score: 3.7
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-120666
+    - https://github.com/advisories/GHSA-jmxr-64pp-4vfg
+    - https://github.com/openssl/openssl/commit/429ed93eed02e337ac260d45a583353edab40070
+    - https://github.com/openssl/openssl/commit/a35cd3a5625b83643e4896115683cc12f39a8df6
+    - https://github.com/openssl/openssl/commit/d48c5f13ade12430eb6ada25224ba04261310c41
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-120666
+    - https://openssl-library.org/news/secadv/20261201.txt
+    - https://www.cve.org/CVERecord?id=CVE-2026-120666
+    PublishedDate: '2026-12-01T17:17:20.363Z'
+    LastModifiedDate: '2026-12-02T19:30:17.79Z'
+  - VulnerabilityID: CVE-2026-84785
+    PkgID: libcrypto3@3.5.9-r0
+    PkgName: libcrypto3
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: 25d5de3c5beb142
+    InstalledVersion: 3.5.9-r0
+    FixedVersion: 3.5.10-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-84785
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:5c3690f90f83b56fe67ec751d83913cd1984e451695454e5682e3fdb7eb45ad1
+    Title: 'openssl: OpenSSL: Denial of Service via unbounded out-of-order QUIC stream fragment buffering'
+    Description: |-
+      Issue summary: A QUIC peer that sends many small out-of-order STREAM fragments
+      while withholding the first byte of the stream may cause OpenSSL to buffer
+      a large number of reassembly nodes occupying much larger memory than
+      the actual data sent.
+
+      Impact summary: A remote peer can pin large amounts of memory on a server that
+      accepts incoming QUIC streams, potentially exhausting memory and causing
+      Denial of Service.
+
+      CWE: CWE-770: Allocation of Resources Without Limits or Throttling
+
+      Description: QUIC receive flow control limits the highest byte offset a peer
+      may reach on a stream. It does not limit how many out-of-order fragments the
+      receiver buffers. OpenSSL allocates a reassembly node for each non-adjacent
+      STREAM fragment and never caps the count. A peer that opens a stream and sends
+      many one-byte fragments at increasing offsets, while withholding the first
+      byte, makes the receiver retain one node per fragment without delivering any
+      data.
+
+      Only applications that accept incoming streams are exposed. With the default
+      policy, which rejects peer-initiated streams, the stream is torn down before
+      state accumulates. Because the read side never advances past the missing
+      prefix, the flow control window never slides and the nodes stay pinned for the
+      life of the connection.
+
+      The per-stream window bounds the highest offset, so the memory one stream can
+      pin is finite, but it can reach tens of megabytes and, across many streams and
+      connections, drive memory pressure and Denial of Service. The severity is
+      limited because the exhaustion is bounded by flow control and requires a
+      non-default configuration.
+
+      FIPS impact: no
+      The affected code is outside the FIPS module boundary.
+    Severity: LOW
+    CweIDs:
+    - CWE-770
+    VendorSeverity:
+      julia: 2
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L
+        V3Score: 3.7
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-84785
+    - https://github.com/advisories/GHSA-p7pj-vwgw-498c
+    - https://github.com/openssl/openssl/commit/05bfccf68184665b989dc7001fc5f1f885f84194
+    - https://github.com/openssl/openssl/commit/7a14b6e410c881365881596231ea6f88e7d27c6e
+    - https://github.com/openssl/openssl/commit/fead004f52d6e5efffa62019ea451218c0aa79e9
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-84785
+    - https://openssl-library.org/news/secadv/20261124.txt
+    - https://www.cve.org/CVERecord?id=CVE-2026-84785
+    PublishedDate: '2026-11-24T12:17:25.983Z'
+    LastModifiedDate: '2026-11-30T17:18:57.517Z'
   - VulnerabilityID: CVE-2026-88822
     PkgID: libcrypto3@3.5.9-r0
     PkgName: libcrypto3
     PkgIdentifier:
       PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 54053281f5effac8
+      UID: 25d5de3c5beb142
     InstalledVersion: 3.5.9-r0
     FixedVersion: 3.5.9-r1
     Status: fixed
@@ -2538,14 +3219,20 @@
     CweIDs:
     - CWE-457
     VendorSeverity:
+      azure: 2
+      julia: 2
       redhat: 1
       ubuntu: 2
     CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+        V3Score: 6.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N
         V3Score: 3.7
     References:
     - https://access.redhat.com/security/cve/CVE-2026-88822
+    - https://github.com/advisories/GHSA-m2vh-6qf5-47p9
     - https://github.com/openssl/openssl/commit/1a73dc590cbad62d6f0329ea4779eadaa8d8fd75
     - https://github.com/openssl/openssl/commit/7b4f5344aa0401e7b777640050b5257ed2a70e88
     - https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3
@@ -2559,7 +3246,7 @@
     PkgName: libcrypto3
     PkgIdentifier:
       PURL: pkg:apk/alpine/libcrypto3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 54053281f5effac8
+      UID: 25d5de3c5beb142
     InstalledVersion: 3.5.9-r0
     FixedVersion: 3.5.9-r1
     Status: fixed
@@ -2605,19 +3292,27 @@
     CweIDs:
     - CWE-325
     VendorSeverity:
+      azure: 2
+      julia: 3
+      photon: 3
       redhat: 1
       ubuntu: 2
     CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N
         V3Score: 3.7
     References:
     - https://access.redhat.com/security/cve/CVE-2026-88823
+    - https://github.com/advisories/GHSA-mwpv-32cf-mj9v
     - https://github.com/openssl/openssl/commit/159e1de0c448d7b9f09ad768c8e141def4aa1eb4
     - https://github.com/openssl/openssl/commit/2f5fc833ff9b5bfe00b32f8b5c74f73c5773c682
     - https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88823
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-88823
     PublishedDate: '2026-11-10T19:21:34.847Z'
     LastModifiedDate: '2026-11-16T20:19:17.89Z'
@@ -2626,7 +3321,7 @@
     PkgName: libexpat
     PkgIdentifier:
       PURL: pkg:apk/alpine/libexpat@2.9.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: f82f4662e57daf87
+      UID: a69563bb6027d4dc
     InstalledVersion: 2.9.0-r0
     FixedVersion: 2.10.0-r0
     Status: fixed
@@ -2668,6 +3363,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 5.9
     References:
+    - https://access.redhat.com/errata/RHSA-2026:100671
     - https://access.redhat.com/errata/RHSA-2026:100679
     - https://access.redhat.com/security/cve/CVE-2026-113351
     - https://advisory.echohq.com/cve/cve-2026-113351
@@ -2685,7 +3381,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-117610
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-118370
     - https://docs.bell-sw.com/security/cves/cve-2026-113351
-    - https://errata.almalinux.org/9/ALSA-2026-100679.html
+    - https://errata.almalinux.org/8/ALSA-2026-100671.html
     - https://errata.rockylinux.org/RLSA-2026:100679
     - https://github.com/cveproject/cvelistv5/tree/main/cves/2026/113xxx/cve-2026-113351.json
     - https://github.com/libexpat/libexpat
@@ -2709,7 +3405,7 @@
     PkgName: libexpat
     PkgIdentifier:
       PURL: pkg:apk/alpine/libexpat@2.9.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: f82f4662e57daf87
+      UID: a69563bb6027d4dc
     InstalledVersion: 2.9.0-r0
     FixedVersion: 2.10.0-r0
     Status: fixed
@@ -2748,8 +3444,12 @@
         V3Score: 7.5
     References:
     - https://access.redhat.com/errata/RHSA-2026:100679
+    - https://access.redhat.com/errata/RHSA-2026:102193
     - https://access.redhat.com/security/cve/CVE-2026-115506
-    - https://bugzilla.redhat.com/2556110
+    - https://bugzilla.redhat.com/2468575
+    - https://bugzilla.redhat.com/2517901
+    - https://bugzilla.redhat.com/2538967
+    - https://bugzilla.redhat.com/2547476
     - https://bugzilla.redhat.com/2562538
     - https://bugzilla.redhat.com/2562544
     - https://bugzilla.redhat.com/show_bug.cgi?id=2556110
@@ -2761,14 +3461,14 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115506
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-117610
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-118370
-    - https://errata.almalinux.org/9/ALSA-2026-100679.html
+    - https://errata.almalinux.org/8/ALSA-2026-102193.html
     - https://errata.rockylinux.org/RLSA-2026:100679
     - https://github.com/hannob/lololol
     - https://github.com/libexpat/libexpat
     - https://github.com/libexpat/libexpat/issues/1160
     - https://github.com/libexpat/libexpat/pull/1433
     - https://linux.oracle.com/cve/CVE-2026-115506.html
-    - https://linux.oracle.com/errata/ELSA-2026-102193.html
+    - https://linux.oracle.com/errata/ELSA-2026-106862.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-115506
     - https://ubuntu.com/security/notices/USN-9196-1
     - https://www.cve.org/CVERecord?id=CVE-2026-115506
@@ -2780,7 +3480,7 @@
     PkgName: libexpat
     PkgIdentifier:
       PURL: pkg:apk/alpine/libexpat@2.9.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: f82f4662e57daf87
+      UID: a69563bb6027d4dc
     InstalledVersion: 2.9.0-r0
     FixedVersion: 2.10.0-r0
     Status: fixed
@@ -2824,8 +3524,12 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:100679
+    - https://access.redhat.com/errata/RHSA-2026:102193
     - https://access.redhat.com/security/cve/CVE-2026-117610
-    - https://bugzilla.redhat.com/2556110
+    - https://bugzilla.redhat.com/2468575
+    - https://bugzilla.redhat.com/2517901
+    - https://bugzilla.redhat.com/2538967
+    - https://bugzilla.redhat.com/2547476
     - https://bugzilla.redhat.com/2562538
     - https://bugzilla.redhat.com/2562544
     - https://bugzilla.redhat.com/show_bug.cgi?id=2556110
@@ -2837,7 +3541,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115506
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-117610
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-118370
-    - https://errata.almalinux.org/9/ALSA-2026-100679.html
+    - https://errata.almalinux.org/8/ALSA-2026-102193.html
     - https://errata.rockylinux.org/RLSA-2026:100679
     - https://github.com/libexpat/libexpat
     - https://github.com/libexpat/libexpat/blob/a76b1174c1ea52abb639a4c69d52b630a8a106a2/expat/lib/xmlparse.c#L3468-L3510
@@ -2846,7 +3550,7 @@
     - https://github.com/libexpat/libexpat/commit/cedb704d2cad9d6ef77f8f172104d3e751eccfd2
     - https://github.com/libexpat/libexpat/pull/1444
     - https://linux.oracle.com/cve/CVE-2026-117610.html
-    - https://linux.oracle.com/errata/ELSA-2026-102193.html
+    - https://linux.oracle.com/errata/ELSA-2026-106862.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-117610
     - https://ubuntu.com/security/notices/USN-9196-1
     - https://www.cve.org/CVERecord?id=CVE-2026-117610
@@ -2858,7 +3562,7 @@
     PkgName: libexpat
     PkgIdentifier:
       PURL: pkg:apk/alpine/libexpat@2.9.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: f82f4662e57daf87
+      UID: a69563bb6027d4dc
     InstalledVersion: 2.9.0-r0
     FixedVersion: 2.10.0-r0
     Status: fixed
@@ -2902,8 +3606,12 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:100679
+    - https://access.redhat.com/errata/RHSA-2026:102193
     - https://access.redhat.com/security/cve/CVE-2026-118370
-    - https://bugzilla.redhat.com/2556110
+    - https://bugzilla.redhat.com/2468575
+    - https://bugzilla.redhat.com/2517901
+    - https://bugzilla.redhat.com/2538967
+    - https://bugzilla.redhat.com/2547476
     - https://bugzilla.redhat.com/2562538
     - https://bugzilla.redhat.com/2562544
     - https://bugzilla.redhat.com/show_bug.cgi?id=2556110
@@ -2915,7 +3623,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115506
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-117610
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-118370
-    - https://errata.almalinux.org/9/ALSA-2026-100679.html
+    - https://errata.almalinux.org/8/ALSA-2026-102193.html
     - https://errata.rockylinux.org/RLSA-2026:100679
     - https://github.com/libexpat/libexpat
     - https://github.com/libexpat/libexpat/blob/a76b1174c1ea52abb639a4c69d52b630a8a106a2/expat/lib/xmlparse.c#L4138-L4140
@@ -2923,7 +3631,7 @@
     - https://github.com/libexpat/libexpat/commit/621cb2c78b253ee023a86bc91d6ddb048481c04c
     - https://github.com/libexpat/libexpat/pull/1450
     - https://linux.oracle.com/cve/CVE-2026-118370.html
-    - https://linux.oracle.com/errata/ELSA-2026-102193.html
+    - https://linux.oracle.com/errata/ELSA-2026-106862.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-118370
     - https://ubuntu.com/security/notices/USN-9196-1
     - https://www.cve.org/CVERecord?id=CVE-2026-118370
@@ -2935,7 +3643,7 @@
     PkgName: libexpat
     PkgIdentifier:
       PURL: pkg:apk/alpine/libexpat@2.9.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: f82f4662e57daf87
+      UID: a69563bb6027d4dc
     InstalledVersion: 2.9.0-r0
     FixedVersion: 2.11.0-r0
     Status: fixed
@@ -2969,7 +3677,7 @@
     PkgName: libexpat
     PkgIdentifier:
       PURL: pkg:apk/alpine/libexpat@2.9.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: f82f4662e57daf87
+      UID: a69563bb6027d4dc
     InstalledVersion: 2.9.0-r0
     FixedVersion: 2.11.0-r0
     Status: fixed
@@ -3004,7 +3712,7 @@
     PkgName: libexpat
     PkgIdentifier:
       PURL: pkg:apk/alpine/libexpat@2.9.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: f82f4662e57daf87
+      UID: a69563bb6027d4dc
     InstalledVersion: 2.9.0-r0
     FixedVersion: 2.11.0-r0
     Status: fixed
@@ -3033,12 +3741,162 @@
     - https://www.vulncheck.com/advisories/libexpat-through-2.10.0-isolated-high-surrogate-via-utf-16-conversion
     PublishedDate: '2026-11-22T02:17:09.447Z'
     LastModifiedDate: '2026-11-23T21:17:01.093Z'
+  - VulnerabilityID: CVE-2026-107494
+    PkgID: libssl3@3.5.9-r0
+    PkgName: libssl3
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: abc3589264ed552b
+    InstalledVersion: 3.5.9-r0
+    FixedVersion: 3.5.10-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-107494
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:49ab4b5c84bbb669af24ce25bd6efc0b90da7e4a89a6c188f0b05a52edbc6293
+    Title: 'openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing'
+    Description: |-
+      Issue summary: The QUIC stack queues a RETIRE_CONNECTION_ID frame also for
+      retransmitted NEW_CONNECTION_ID frames. This allows a remote malicious
+      QUIC stack to queue an unlimited number of RETIRE_CONNECTION_ID frames.
+
+      Impact summary: A malicious remote QUIC peer can trigger an out-of-memory
+      condition causing a Denial of Service.
+
+      CWE: CWE-770: Allocation of Resources Without Limits or Throttling
+
+      Description: The earlier fix for CVE-2026-84784 was not complete. It
+      failed to ignore retransmissions of the NEW_CONNECTION_ID frame. The QUIC
+      implementation created and inserted a RETIRE_CONNECTION_ID frame for every
+      retransmitted NEW_CONNECTION_ID frame it received and there was no limit
+      on how many RETIRE_CONNECTION_ID frames were queued.
+
+      This issue allows a malicious remote QUIC stack to trigger an unbounded
+      allocation of memory and eventually an out-of-memory (OOM) condition.
+
+      FIPS impact: no
+      The FIPS module is not affected as the QUIC implementation is outside the
+      OpenSSL FIPS module boundary.
+    Severity: HIGH
+    CweIDs:
+    - CWE-770
+    VendorSeverity:
+      julia: 3
+      photon: 3
+      redhat: 3
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-107494
+    - https://github.com/advisories/GHSA-9x26-7724-x23j
+    - https://github.com/openssl/openssl/commit/734c6cd7444bdbf589bfec917e47598c1b21ddd3
+    - https://github.com/openssl/openssl/commit/c94e74a0d6273109ac86ad98ce42354c60499d1d
+    - https://github.com/openssl/openssl/commit/dec00b87a89e8f81cef0e50cbbecdfad4d377849
+    - https://github.com/openssl/openssl/pull/33544
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-107494
+    - https://openssl-library.org/news/secadv/20261124.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-107494
+    PublishedDate: '2026-11-18T12:17:01.347Z'
+    LastModifiedDate: '2026-11-24T12:17:15.133Z'
+  - VulnerabilityID: CVE-2026-124709
+    PkgID: libssl3@3.5.9-r0
+    PkgName: libssl3
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: abc3589264ed552b
+    InstalledVersion: 3.5.9-r0
+    FixedVersion: 3.5.9-r2
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124709
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:6903d59f1b1e61ca904c0e6df760e86253451d44f6bcb0b8cf6e6d5406b3251f
+    Title: 'openssl: openssl: Denial of Service via memory leak in QUIC stream handling'
+    Description: |-
+      Issue summary: A QUIC server that rejects a stream opened by the peer may
+      retain that stream's state for the lifetime of the connection if the peer
+      resets the stream before the rejection is signalled, even though the peer's
+      stream credit is returned.
+
+      Impact summary: A remote client that completes a QUIC handshake can repeatedly
+      open and reset streams, causing server memory to grow without bound until the
+      process runs out of memory and every connection on it is lost. This is a
+      Denial of Service.
+
+      CWE: CWE-401: Missing Release of Memory after Effective Lifetime
+
+      Description: QUIC servers track each stream the peer opens. When the incoming
+      stream policy rejects a stream, OpenSSL schedules a STOP_SENDING frame, marks
+      the stream deleted and returns the peer's stream credit. A deleted stream is
+      collected only once its receive part is fully drained, which for a rejected
+      stream means the STOP_SENDING has been acknowledged. If the peer sends
+      RESET_STREAM first, the reset cancels the pending STOP_SENDING, so it is never
+      sent or acknowledged and the stream is never collected.
+
+      The default configuration reaches this path. Once a connection has a default
+      stream, meaning the application has read from or written to the connection as
+      the tutorial server does, the effective incoming stream policy rejects streams
+      the application does not accept. Applications that set the REJECT policy
+      explicitly are affected too.
+
+      Each retained stream costs about 300 bytes, and the peer's stream credit
+      window paces how quickly they accumulate. A client that keeps the connection
+      open and keeps opening and resetting streams grows server memory without
+      bound. The severity is Low because growth is slow, needs a long-lived
+      connection, and causes no memory corruption or disclosure.
+
+      FIPS impact: no
+      The affected code is outside the FIPS module boundary.
+    Severity: HIGH
+    CweIDs:
+    - CWE-401
+    VendorSeverity:
+      julia: 3
+      photon: 3
+      redhat: 3
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-124709
+    - https://github.com/advisories/GHSA-v2xh-2vwr-xq7g
+    - https://github.com/openssl/openssl/commit/22291a6af12f158fbb13bfbd572a33dbdbf290d2
+    - https://github.com/openssl/openssl/commit/ead311df1037e7994a6d86c7e862d71ad59c52c7
+    - https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-124709
+    - https://openssl-library.org/news/secadv/20261117.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-124709
+    PublishedDate: '2026-11-17T09:17:27.227Z'
+    LastModifiedDate: '2026-11-17T22:17:22.377Z'
   - VulnerabilityID: CVE-2026-107496
     PkgID: libssl3@3.5.9-r0
     PkgName: libssl3
     PkgIdentifier:
       PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 52d21906cb1f954c
+      UID: abc3589264ed552b
     InstalledVersion: 3.5.9-r0
     FixedVersion: 3.5.9-r1
     Status: fixed
@@ -3095,28 +3953,195 @@
     CweIDs:
     - CWE-835
     VendorSeverity:
+      azure: 2
+      julia: 3
+      photon: 3
       redhat: 2
       ubuntu: 2
     CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 5.9
     References:
     - https://access.redhat.com/security/cve/CVE-2026-107496
+    - https://github.com/advisories/GHSA-vv67-6crp-mvmp
     - https://github.com/openssl/openssl/commit/36e15b618decdff1b116eead6747718e6e729ad2
     - https://github.com/openssl/openssl/commit/a0051cfe699bf5a047bc1c4faef65f80f7987366
     - https://github.com/openssl/openssl/commit/a8531368ddb1f86d2a2782a8b693926bb67b59e7
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107496
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-107496
     PublishedDate: '2026-11-10T19:18:02.583Z'
     LastModifiedDate: '2026-11-16T19:17:24.6Z'
+  - VulnerabilityID: CVE-2026-121482
+    PkgID: libssl3@3.5.9-r0
+    PkgName: libssl3
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: abc3589264ed552b
+    InstalledVersion: 3.5.9-r0
+    FixedVersion: 3.5.10-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-121482
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:2b70e40bd923df1ddb2afe3e263e6766c45a7b76a005736c41024a8b0a983ef4
+    Title: 'openssl: openssl: Denial of Service via crafted CMS or PKCS#7 SignedData message'
+    Description: |-
+      Issue summary: Verifying a maliciously crafted CMS or PKCS#7 SignedData
+      message with CRL checking enabled may consume excessive CPU time, growing with
+      the square of the message size.
+
+      Impact summary: An attacker who can submit a CMS or PKCS#7 SignedData message
+      to an application that verifies it with CRL checking enabled can occupy a CPU
+      core for seconds to minutes, causing Denial of Service. Applications that
+      leave CRL checking disabled are not affected.
+
+      CWE: CWE-407: Inefficient Algorithmic Complexity
+
+      Description: With CRL checking enabled, OpenSSL compares each CRL distribution
+      point of a certificate against the issuing distribution point of every
+      candidate CRL. For a nameRelativeToCRLIssuer distribution point, the full name
+      is the CRL issuer name with the relative name appended. Since the change that
+      deferred this computation, crl_crldp_check() rebuilds that full name for each
+      candidate CRL and frees it again.
+
+      CMS_verify() and PKCS7_verify() take both the distribution points and the
+      candidate CRLs from the message, and this scoring runs before any signature is
+      checked. An application is exposed only if it sets X509_V_FLAG_CRL_CHECK on
+      the store and does not pass CMS_NOCRL or PKCS7_NOCRL; CRL checking is off by
+      default. In TLS the CRLs come from the local store, so a peer controls only
+      the distribution point count.
+
+      The cost grows with the product of the distribution point count, the CRL count
+      and the issuer name length, all chosen by the message author; a few hundred
+      kilobytes can occupy a CPU core for tens of seconds. Verification still fails
+      as it should, with no crash, no incorrect result and no memory growth.
+      Requiring CRL checking is what limits the severity.
+
+      FIPS impact: no
+      The affected code is outside the FIPS module boundary.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-407
+    - CWE-400
+    VendorSeverity:
+      julia: 3
+      photon: 3
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L
+        V3Score: 5.3
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-121482
+    - https://github.com/advisories/GHSA-frqh-hqg8-j36v
+    - https://github.com/openssl/openssl/commit/14a9f9ad6e8a17437fb75545f33e4fc56e9d41f6
+    - https://github.com/openssl/openssl/commit/468c287cf451a834b370b69ab321b8ffdfac23aa
+    - https://github.com/openssl/openssl/commit/c37874e29c43e86f5ed94d02275f1c31cf68afb3
+    - https://github.com/openssl/openssl/pull/33546
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-121482
+    - https://openssl-library.org/news/secadv/20261124.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-121482
+    PublishedDate: '2026-11-18T12:17:04.423Z'
+    LastModifiedDate: '2026-11-24T12:17:17.953Z'
+  - VulnerabilityID: CVE-2026-84786
+    PkgID: libssl3@3.5.9-r0
+    PkgName: libssl3
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: abc3589264ed552b
+    InstalledVersion: 3.5.9-r0
+    FixedVersion: 3.5.10-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-84786
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:98f8436a2bc192368a637e8b04d7d0d570b0e696385c547ff1e2d948e8e5f8be
+    Title: 'openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing'
+    Description: |-
+      Issue summary: A DANE-enabled TLS client may crash by dereferencing a NULL
+      pointer when processing an unusual combination of certificate and TLSA
+      records.
+
+      Impact summary: The impact is limited to a client crash (potential Denial
+      of Service).
+
+      CWE: CWE-476: NULL Pointer Dereference
+
+      Description: A DANE-enabled TLS client that supports TLSA records with at
+      least one of the PKIX-TA(0) or PKIX-EE(1) usages alongside the DANE-TA(2)
+      usage may crash by dereferencing a NULL pointer if the server claims a trusted
+      CA's certificate to be its end-entity certificate and has an unusual mix of
+      associated TLSA records.
+
+      DANE SMTP clients should not be affected since only the
+      DANE-TA(2) and DANE-EE(3) TLSA record usages are specified applicable
+      in SMTP.  For example, the Postfix MTA is not affected, while the Exim
+      MTA does not at present use OpenSSL's DANE implementation.
+
+      Use of DANE in validation of RFC7250 raw public keys (RPKs) is also
+      unaffected, as these only use DANE-EE(3) TLSA records.
+
+      Only applications that support combining the DANE PKI with a traditional PKI
+      are potentially affected.  A DANE-enabled browser or similar, that uses
+      OpenSSL's DANE API could be affected.
+
+      FIPS impact: no
+      The DANE API is outside the FIPS module boundary.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-476
+    VendorSeverity:
+      julia: 3
+      photon: 3
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-84786
+    - https://github.com/advisories/GHSA-fwhc-6r4g-7gqw
+    - https://github.com/openssl/openssl/commit/1ad851363d5b8588b0d40edcc045fd633e93f0c2
+    - https://github.com/openssl/openssl/commit/a7e57082ccb27330a42f5f116a4e125b13bdcfef
+    - https://github.com/openssl/openssl/commit/fecc9ee387f3be48afdaced3aeef243dc1566aab
+    - https://github.com/openssl/openssl/pull/33634
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-84786
+    - https://openssl-library.org/news/secadv/20261124.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-84786
+    PublishedDate: '2026-11-18T12:17:23.473Z'
+    LastModifiedDate: '2026-11-24T12:17:26.13Z'
   - VulnerabilityID: CVE-2026-95691
     PkgID: libssl3@3.5.9-r0
     PkgName: libssl3
     PkgIdentifier:
       PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 52d21906cb1f954c
+      UID: abc3589264ed552b
     InstalledVersion: 3.5.9-r0
     FixedVersion: 3.5.9-r1
     Status: fixed
@@ -3160,19 +4185,25 @@
     CweIDs:
     - CWE-416
     VendorSeverity:
+      julia: 3
       redhat: 2
       ubuntu: 2
     CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H
+        V3Score: 8.1
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L
         V3Score: 5.4
     References:
     - https://access.redhat.com/security/cve/CVE-2026-95691
+    - https://github.com/advisories/GHSA-q8c3-jq6j-fc5f
     - https://github.com/openssl/openssl/commit/dd90ceb99a3c2ddba336bb4a00be9ebabd84c2a1
     - https://github.com/openssl/openssl/commit/ec9d4de9d03989b29db5a3d7efdb4c285deaf386
     - https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b206d95385bd42f
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95691
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-95691
     PublishedDate: '2026-11-10T19:21:39.377Z'
     LastModifiedDate: '2026-11-16T20:19:19.43Z'
@@ -3181,7 +4212,7 @@
     PkgName: libssl3
     PkgIdentifier:
       PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 52d21906cb1f954c
+      UID: abc3589264ed552b
     InstalledVersion: 3.5.9-r0
     FixedVersion: 3.5.9-r1
     Status: fixed
@@ -3236,28 +4267,281 @@
     CweIDs:
     - CWE-125
     VendorSeverity:
+      azure: 2
+      julia: 3
+      photon: 3
       redhat: 2
       ubuntu: 2
     CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L
         V3Score: 4.8
     References:
     - https://access.redhat.com/security/cve/CVE-2026-95692
+    - https://github.com/advisories/GHSA-529p-7xq5-2rq6
     - https://github.com/openssl/openssl/commit/257a3427aa0ef8d9dd2ef5b3e2d1c021a221b116
     - https://github.com/openssl/openssl/commit/510872388f5d145cf870868b3d288a23822cb776
     - https://github.com/openssl/openssl/commit/70a47ac78b6f3be1b22fb1551bd0bfcff4f29613
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95692
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-95692
     PublishedDate: '2026-11-10T19:21:39.53Z'
     LastModifiedDate: '2026-11-16T19:17:54.88Z'
+  - VulnerabilityID: CVE-2026-107493
+    PkgID: libssl3@3.5.9-r0
+    PkgName: libssl3
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: abc3589264ed552b
+    InstalledVersion: 3.5.9-r0
+    FixedVersion: 3.5.9-r2
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-107493
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:902a5c4b44d31d83c3ecaa4e9a9d1a9325a909b3b7caf4c137c1263901d33696
+    Title: 'openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex'
+    Description: |-
+      Issue summary: When an application passes a stack to
+      PEM_X509_INFO_read_bio_ex() to add entries to, and reading fails,
+      OpenSSL frees every entry in the stack, both the old ones and any new
+      ones, but leaves them in the stack.
+
+      Impact summary: An application that passes an existing stack to
+      PEM_X509_INFO_read_bio_ex() and keeps using it after a failed read may
+      use memory that was already freed. This can cause a crash or, in
+      principle, memory corruption. Malformed PEM data can make the read fail,
+      but only applications that pass an existing stack are affected, and
+      OpenSSL itself does not do this.
+
+      CWE: CWE-416: Use After Free
+
+      Description: PEM_X509_INFO_read_bio_ex() reads certificates, CRLs and
+      private keys from PEM data and adds them to a stack of X509_INFO
+      structures. If the application passes a stack that is not NULL, the
+      function adds the new entries to it and must leave the entries that are
+      already there unchanged.
+
+      If reading fails, the function frees every entry in the stack. This
+      includes the entries that were there before the call, and the entries
+      added by the call. It does not remove these entries from the stack, so
+      the stack keeps pointers to freed memory. The failure can happen at any
+      point, even before any entry was added. A PEM item with invalid content
+      is enough.  This also happens if the stack was empty: entries added
+      before the failure are freed but stay in the stack.
+
+      An application that then reads or frees the stack will use memory that
+      was already freed. This can crash the application or, in principle,
+      corrupt memory.
+
+      Only applications that pass a stack that is not NULL are affected.
+      OpenSSL itself never does this. Its own callers, including the code that
+      TLS uses to load CA certificates, always pass NULL. When the stack is
+      NULL, the function frees only the entries that it created itself, which
+      is safe. We expect that very few applications pass an existing stack. An
+      attacker can make the read fail with malformed PEM data, but cannot make
+      an application pass an existing stack.
+
+      The same problem affects PEM_X509_INFO_read_bio(), PEM_X509_INFO_read()
+      and PEM_X509_INFO_read_ex(), which use the same code. OpenSSL 1.1.1 and
+      1.0.2 have only the first two of these functions.
+
+      FIPS impact: no
+      The affected code is outside the FIPS module boundary.
+    Severity: LOW
+    CweIDs:
+    - CWE-416
+    VendorSeverity:
+      azure: 3
+      julia: 3
+      photon: 3
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H
+        V3Score: 7.7
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L
+        V3Score: 3.7
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-107493
+    - https://github.com/advisories/GHSA-jvvm-vvmf-jf3r
+    - https://github.com/openssl/openssl/commit/0486dfadfec558e1808f59d35a8d79e541c4e7d7
+    - https://github.com/openssl/openssl/commit/c57a5ccf0c060755b5494a6870922b7c6cdd7dd8
+    - https://github.com/openssl/openssl/commit/c8f6d04f8e6d40b1bf83334e4a2ec9daf5943a3d
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-107493
+    - https://openssl-library.org/news/secadv/20261117.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-107493
+    PublishedDate: '2026-11-17T09:17:25.87Z'
+    LastModifiedDate: '2026-11-17T22:17:20.83Z'
+  - VulnerabilityID: CVE-2026-120666
+    PkgID: libssl3@3.5.9-r0
+    PkgName: libssl3
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: abc3589264ed552b
+    InstalledVersion: 3.5.9-r0
+    FixedVersion: 3.5.10-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-120666
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:09b03c555fa82ee216c01498c2fd0cd3f13a86a35f8f827f9a5837599ad5719a
+    Title: 'openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV'
+    Description: |-
+      Issue summary: An application that passes additional authenticated data to
+      EVP_EncryptUpdate() or EVP_DecryptUpdate() after the plaintext when using
+      AES-SIV may have that data excluded from authentication, while the call still
+      reports success.
+
+      Impact summary: Data an application intended to authenticate within a message
+      is silently left unauthenticated. An attacker can forge the AAD in messages
+      sent or received by such an application.
+
+      CWE: CWE-345: Insufficient Verification of Data Authenticity
+
+      Description: AES-SIV in the default provider is an AEAD mode, and
+      EVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to fold every piece
+      of additional authenticated data (AAD) into the S2V state before the tag is
+      computed. When an application supplies AAD after the plaintext,
+      aes_siv_cipher() still hands it to ossl_siv128_aad(), but the tag has already
+      been computed and that state is never read again. The call returns success and
+      leaves nothing on the error queue.
+
+      Only applications that use AES-SIV through the default provider and pass AAD
+      in that order are exposed. The usual sequence, setting the tag and supplying
+      AAD before the ciphertext, is unaffected, and OpenSSL's own TLS, QUIC and CMS
+      implementations do not use AES-SIV this way. Other AEAD ciphers either reject
+      late AAD or authenticate it.
+
+      A signer that supplies AAD after the plaintext produces a tag covering only
+      the AAD sent before it, so an attacker can drop the later AAD and the message
+      still verifies. The severity is Low because the flaw depends on an unusual
+      call order chosen by the application.
+
+      FIPS impact: no
+      The AES-SIV algorithms are not FIPS validated.
+    Severity: LOW
+    CweIDs:
+    - CWE-345
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N
+        V3Score: 3.7
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-120666
+    - https://github.com/advisories/GHSA-jmxr-64pp-4vfg
+    - https://github.com/openssl/openssl/commit/429ed93eed02e337ac260d45a583353edab40070
+    - https://github.com/openssl/openssl/commit/a35cd3a5625b83643e4896115683cc12f39a8df6
+    - https://github.com/openssl/openssl/commit/d48c5f13ade12430eb6ada25224ba04261310c41
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-120666
+    - https://openssl-library.org/news/secadv/20261201.txt
+    - https://www.cve.org/CVERecord?id=CVE-2026-120666
+    PublishedDate: '2026-12-01T17:17:20.363Z'
+    LastModifiedDate: '2026-12-02T19:30:17.79Z'
+  - VulnerabilityID: CVE-2026-84785
+    PkgID: libssl3@3.5.9-r0
+    PkgName: libssl3
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: abc3589264ed552b
+    InstalledVersion: 3.5.9-r0
+    FixedVersion: 3.5.10-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-84785
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:e7b4274038c5c35477362896ee0deec30770475a063ec95cedb360bb39e46e97
+    Title: 'openssl: OpenSSL: Denial of Service via unbounded out-of-order QUIC stream fragment buffering'
+    Description: |-
+      Issue summary: A QUIC peer that sends many small out-of-order STREAM fragments
+      while withholding the first byte of the stream may cause OpenSSL to buffer
+      a large number of reassembly nodes occupying much larger memory than
+      the actual data sent.
+
+      Impact summary: A remote peer can pin large amounts of memory on a server that
+      accepts incoming QUIC streams, potentially exhausting memory and causing
+      Denial of Service.
+
+      CWE: CWE-770: Allocation of Resources Without Limits or Throttling
+
+      Description: QUIC receive flow control limits the highest byte offset a peer
+      may reach on a stream. It does not limit how many out-of-order fragments the
+      receiver buffers. OpenSSL allocates a reassembly node for each non-adjacent
+      STREAM fragment and never caps the count. A peer that opens a stream and sends
+      many one-byte fragments at increasing offsets, while withholding the first
+      byte, makes the receiver retain one node per fragment without delivering any
+      data.
+
+      Only applications that accept incoming streams are exposed. With the default
+      policy, which rejects peer-initiated streams, the stream is torn down before
+      state accumulates. Because the read side never advances past the missing
+      prefix, the flow control window never slides and the nodes stay pinned for the
+      life of the connection.
+
+      The per-stream window bounds the highest offset, so the memory one stream can
+      pin is finite, but it can reach tens of megabytes and, across many streams and
+      connections, drive memory pressure and Denial of Service. The severity is
+      limited because the exhaustion is bounded by flow control and requires a
+      non-default configuration.
+
+      FIPS impact: no
+      The affected code is outside the FIPS module boundary.
+    Severity: LOW
+    CweIDs:
+    - CWE-770
+    VendorSeverity:
+      julia: 2
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L
+        V3Score: 3.7
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-84785
+    - https://github.com/advisories/GHSA-p7pj-vwgw-498c
+    - https://github.com/openssl/openssl/commit/05bfccf68184665b989dc7001fc5f1f885f84194
+    - https://github.com/openssl/openssl/commit/7a14b6e410c881365881596231ea6f88e7d27c6e
+    - https://github.com/openssl/openssl/commit/fead004f52d6e5efffa62019ea451218c0aa79e9
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-84785
+    - https://openssl-library.org/news/secadv/20261124.txt
+    - https://www.cve.org/CVERecord?id=CVE-2026-84785
+    PublishedDate: '2026-11-24T12:17:25.983Z'
+    LastModifiedDate: '2026-11-30T17:18:57.517Z'
   - VulnerabilityID: CVE-2026-88822
     PkgID: libssl3@3.5.9-r0
     PkgName: libssl3
     PkgIdentifier:
       PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 52d21906cb1f954c
+      UID: abc3589264ed552b
     InstalledVersion: 3.5.9-r0
     FixedVersion: 3.5.9-r1
     Status: fixed
@@ -3301,14 +4585,20 @@
     CweIDs:
     - CWE-457
     VendorSeverity:
+      azure: 2
+      julia: 2
       redhat: 1
       ubuntu: 2
     CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+        V3Score: 6.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N
         V3Score: 3.7
     References:
     - https://access.redhat.com/security/cve/CVE-2026-88822
+    - https://github.com/advisories/GHSA-m2vh-6qf5-47p9
     - https://github.com/openssl/openssl/commit/1a73dc590cbad62d6f0329ea4779eadaa8d8fd75
     - https://github.com/openssl/openssl/commit/7b4f5344aa0401e7b777640050b5257ed2a70e88
     - https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3
@@ -3322,7 +4612,7 @@
     PkgName: libssl3
     PkgIdentifier:
       PURL: pkg:apk/alpine/libssl3@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 52d21906cb1f954c
+      UID: abc3589264ed552b
     InstalledVersion: 3.5.9-r0
     FixedVersion: 3.5.9-r1
     Status: fixed
@@ -3368,19 +4658,27 @@
     CweIDs:
     - CWE-325
     VendorSeverity:
+      azure: 2
+      julia: 3
+      photon: 3
       redhat: 1
       ubuntu: 2
     CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N
         V3Score: 3.7
     References:
     - https://access.redhat.com/security/cve/CVE-2026-88823
+    - https://github.com/advisories/GHSA-mwpv-32cf-mj9v
     - https://github.com/openssl/openssl/commit/159e1de0c448d7b9f09ad768c8e141def4aa1eb4
     - https://github.com/openssl/openssl/commit/2f5fc833ff9b5bfe00b32f8b5c74f73c5773c682
     - https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88823
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-88823
     PublishedDate: '2026-11-10T19:21:34.847Z'
     LastModifiedDate: '2026-11-16T20:19:17.89Z'
@@ -3389,7 +4687,7 @@
     PkgName: libxml2
     PkgIdentifier:
       PURL: pkg:apk/alpine/libxml2@2.13.9-r2?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 9f178a80be2c8448
+      UID: b9ded0745aa17ecb
     InstalledVersion: 2.13.9-r2
     FixedVersion: 2.13.9-r5
     Status: fixed
@@ -3417,7 +4715,7 @@
     CweIDs:
     - CWE-121
     VendorSeverity:
-      alma: 3
+      alma: 2
       amazon: 2
       nvd: 3
       oracle-oval: 3
@@ -3432,16 +4730,10 @@
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 5.9
     References:
+    - https://access.redhat.com/errata/RHSA-2026:61248
     - https://access.redhat.com/errata/RHSA-2026:98468
     - https://access.redhat.com/security/cve/CVE-2026-11979
-    - https://bugzilla.redhat.com/2491354
     - https://bugzilla.redhat.com/2494191
-    - https://bugzilla.redhat.com/2528986
-    - https://bugzilla.redhat.com/2528987
-    - https://bugzilla.redhat.com/2528989
-    - https://bugzilla.redhat.com/2528990
-    - https://bugzilla.redhat.com/2528992
-    - https://bugzilla.redhat.com/2529697
     - https://bugzilla.redhat.com/show_bug.cgi?id=2491354
     - https://bugzilla.redhat.com/show_bug.cgi?id=2494191
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528986
@@ -3460,7 +4752,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86142
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86143
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86144
-    - https://errata.almalinux.org/9/ALSA-2026-98468.html
+    - https://errata.almalinux.org/8/ALSA-2026-61248.html
     - https://errata.rockylinux.org/RLSA-2026:98468
     - https://gitlab.gnome.org/GNOME/libxml2/-/commit/c2e233fc1b341685fc99621b2768b503f777a72e
     - https://linux.oracle.com/cve/CVE-2026-11979.html
@@ -3474,7 +4766,7 @@
     PkgName: libxml2
     PkgIdentifier:
       PURL: pkg:apk/alpine/libxml2@2.13.9-r2?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 9f178a80be2c8448
+      UID: b9ded0745aa17ecb
     InstalledVersion: 2.13.9-r2
     FixedVersion: 2.13.9-r4
     Status: fixed
@@ -3515,14 +4807,12 @@
         V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L
         V3Score: 6.9
     References:
+    - https://access.redhat.com/errata/RHSA-2026:71641
     - https://access.redhat.com/errata/RHSA-2026:98468
     - https://access.redhat.com/security/cve/CVE-2026-86138
-    - https://bugzilla.redhat.com/2491354
-    - https://bugzilla.redhat.com/2494191
     - https://bugzilla.redhat.com/2528986
     - https://bugzilla.redhat.com/2528987
     - https://bugzilla.redhat.com/2528989
-    - https://bugzilla.redhat.com/2528990
     - https://bugzilla.redhat.com/2528992
     - https://bugzilla.redhat.com/2529697
     - https://bugzilla.redhat.com/show_bug.cgi?id=2491354
@@ -3542,7 +4832,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86142
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86143
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86144
-    - https://errata.almalinux.org/9/ALSA-2026-98468.html
+    - https://errata.almalinux.org/8/ALSA-2026-71641.html
     - https://errata.rockylinux.org/RLSA-2026:98468
     - https://github.com/GNOME/libxml2/commit/a4cba4b5b5a8c42e155ed42d2d2a44955465a2e4
     - https://github.com/GNOME/libxml2/compare/v2.15.3...v2.15.4
@@ -3559,7 +4849,7 @@
     PkgName: libxml2
     PkgIdentifier:
       PURL: pkg:apk/alpine/libxml2@2.13.9-r2?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 9f178a80be2c8448
+      UID: b9ded0745aa17ecb
     InstalledVersion: 2.13.9-r2
     FixedVersion: 2.13.9-r4
     Status: fixed
@@ -3609,7 +4899,7 @@
     PkgName: libxml2
     PkgIdentifier:
       PURL: pkg:apk/alpine/libxml2@2.13.9-r2?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 9f178a80be2c8448
+      UID: b9ded0745aa17ecb
     InstalledVersion: 2.13.9-r2
     FixedVersion: 2.13.9-r4
     Status: fixed
@@ -3650,14 +4940,12 @@
         V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H
         V3Score: 7.4
     References:
+    - https://access.redhat.com/errata/RHSA-2026:71641
     - https://access.redhat.com/errata/RHSA-2026:98468
     - https://access.redhat.com/security/cve/CVE-2026-86140
-    - https://bugzilla.redhat.com/2491354
-    - https://bugzilla.redhat.com/2494191
     - https://bugzilla.redhat.com/2528986
     - https://bugzilla.redhat.com/2528987
     - https://bugzilla.redhat.com/2528989
-    - https://bugzilla.redhat.com/2528990
     - https://bugzilla.redhat.com/2528992
     - https://bugzilla.redhat.com/2529697
     - https://bugzilla.redhat.com/show_bug.cgi?id=2491354
@@ -3677,7 +4965,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86142
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86143
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86144
-    - https://errata.almalinux.org/9/ALSA-2026-98468.html
+    - https://errata.almalinux.org/8/ALSA-2026-71641.html
     - https://errata.rockylinux.org/RLSA-2026:98468
     - https://github.com/GNOME/libxml2/commit/d1686f91dbda141a752200419d35639fd6b38340
     - https://github.com/GNOME/libxml2/compare/v2.15.3...v2.15.4
@@ -3694,7 +4982,7 @@
     PkgName: libxml2
     PkgIdentifier:
       PURL: pkg:apk/alpine/libxml2@2.13.9-r2?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 9f178a80be2c8448
+      UID: b9ded0745aa17ecb
     InstalledVersion: 2.13.9-r2
     FixedVersion: 2.13.9-r4
     Status: fixed
@@ -3714,7 +5002,7 @@
     CweIDs:
     - CWE-122
     VendorSeverity:
-      alma: 3
+      alma: 2
       amazon: 2
       azure: 2
       julia: 3
@@ -3735,16 +5023,10 @@
         V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L
         V3Score: 6.9
     References:
+    - https://access.redhat.com/errata/RHSA-2026:80675
     - https://access.redhat.com/errata/RHSA-2026:98468
     - https://access.redhat.com/security/cve/CVE-2026-86142
-    - https://bugzilla.redhat.com/2491354
-    - https://bugzilla.redhat.com/2494191
-    - https://bugzilla.redhat.com/2528986
-    - https://bugzilla.redhat.com/2528987
-    - https://bugzilla.redhat.com/2528989
     - https://bugzilla.redhat.com/2528990
-    - https://bugzilla.redhat.com/2528992
-    - https://bugzilla.redhat.com/2529697
     - https://bugzilla.redhat.com/show_bug.cgi?id=2491354
     - https://bugzilla.redhat.com/show_bug.cgi?id=2494191
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528986
@@ -3762,7 +5044,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86142
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86143
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86144
-    - https://errata.almalinux.org/9/ALSA-2026-98468.html
+    - https://errata.almalinux.org/8/ALSA-2026-80675.html
     - https://errata.rockylinux.org/RLSA-2026:98468
     - https://github.com/GNOME/libxml2/commit/6b3a736c0edc74ceec3d82f5252499d7911b3a58
     - https://github.com/GNOME/libxml2/compare/v2.15.3...v2.15.4
@@ -3780,7 +5062,7 @@
     PkgName: libxml2
     PkgIdentifier:
       PURL: pkg:apk/alpine/libxml2@2.13.9-r2?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 9f178a80be2c8448
+      UID: b9ded0745aa17ecb
     InstalledVersion: 2.13.9-r2
     FixedVersion: 2.13.9-r4
     Status: fixed
@@ -3821,14 +5103,12 @@
         V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L
         V3Score: 6.9
     References:
+    - https://access.redhat.com/errata/RHSA-2026:71641
     - https://access.redhat.com/errata/RHSA-2026:98468
     - https://access.redhat.com/security/cve/CVE-2026-86143
-    - https://bugzilla.redhat.com/2491354
-    - https://bugzilla.redhat.com/2494191
     - https://bugzilla.redhat.com/2528986
     - https://bugzilla.redhat.com/2528987
     - https://bugzilla.redhat.com/2528989
-    - https://bugzilla.redhat.com/2528990
     - https://bugzilla.redhat.com/2528992
     - https://bugzilla.redhat.com/2529697
     - https://bugzilla.redhat.com/show_bug.cgi?id=2491354
@@ -3848,7 +5128,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86142
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86143
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86144
-    - https://errata.almalinux.org/9/ALSA-2026-98468.html
+    - https://errata.almalinux.org/8/ALSA-2026-71641.html
     - https://errata.rockylinux.org/RLSA-2026:98468
     - https://github.com/GNOME/libxml2/commit/90f293ba74d28b1d570920382e707586f68ebf35
     - https://github.com/GNOME/libxml2/compare/v2.15.3...v2.15.4
@@ -3866,7 +5146,7 @@
     PkgName: libxml2
     PkgIdentifier:
       PURL: pkg:apk/alpine/libxml2@2.13.9-r2?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 9f178a80be2c8448
+      UID: b9ded0745aa17ecb
     InstalledVersion: 2.13.9-r2
     FixedVersion: 2.13.9-r3
     Status: fixed
@@ -3907,14 +5187,12 @@
         V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:L
         V3Score: 5.6
     References:
+    - https://access.redhat.com/errata/RHSA-2026:71641
     - https://access.redhat.com/errata/RHSA-2026:98468
     - https://access.redhat.com/security/cve/CVE-2026-86144
-    - https://bugzilla.redhat.com/2491354
-    - https://bugzilla.redhat.com/2494191
     - https://bugzilla.redhat.com/2528986
     - https://bugzilla.redhat.com/2528987
     - https://bugzilla.redhat.com/2528989
-    - https://bugzilla.redhat.com/2528990
     - https://bugzilla.redhat.com/2528992
     - https://bugzilla.redhat.com/2529697
     - https://bugzilla.redhat.com/show_bug.cgi?id=2491354
@@ -3934,7 +5212,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86142
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86143
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86144
-    - https://errata.almalinux.org/9/ALSA-2026-98468.html
+    - https://errata.almalinux.org/8/ALSA-2026-71641.html
     - https://errata.rockylinux.org/RLSA-2026:98468
     - https://github.com/GNOME/libxml2/commit/b63cd517afecb76582dd9488c55e54ceaf50de61
     - https://github.com/GNOME/libxml2/compare/v2.15.3...v2.15.4
@@ -3951,7 +5229,7 @@
     PkgName: libxml2
     PkgIdentifier:
       PURL: pkg:apk/alpine/libxml2@2.13.9-r2?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 9f178a80be2c8448
+      UID: b9ded0745aa17ecb
     InstalledVersion: 2.13.9-r2
     FixedVersion: 2.13.9-r4
     Status: fixed
@@ -3999,7 +5277,7 @@
     PkgName: libxml2
     PkgIdentifier:
       PURL: pkg:apk/alpine/libxml2@2.13.9-r2?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 9f178a80be2c8448
+      UID: b9ded0745aa17ecb
     InstalledVersion: 2.13.9-r2
     FixedVersion: 2.13.9-r5
     Status: fixed
@@ -4041,7 +5319,7 @@
     PkgName: libxml2
     PkgIdentifier:
       PURL: pkg:apk/alpine/libxml2@2.13.9-r2?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 9f178a80be2c8448
+      UID: b9ded0745aa17ecb
     InstalledVersion: 2.13.9-r2
     FixedVersion: 2.13.9-r4
     Status: fixed
@@ -4092,7 +5370,7 @@
     PkgName: libxml2
     PkgIdentifier:
       PURL: pkg:apk/alpine/libxml2@2.13.9-r2?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 9f178a80be2c8448
+      UID: b9ded0745aa17ecb
     InstalledVersion: 2.13.9-r2
     FixedVersion: 2.13.9-r5
     Status: fixed
@@ -4140,7 +5418,7 @@
     PkgName: libxml2
     PkgIdentifier:
       PURL: pkg:apk/alpine/libxml2@2.13.9-r2?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 9f178a80be2c8448
+      UID: b9ded0745aa17ecb
     InstalledVersion: 2.13.9-r2
     FixedVersion: 2.13.9-r4
     Status: fixed
@@ -4188,7 +5466,7 @@
     PkgName: libxml2
     PkgIdentifier:
       PURL: pkg:apk/alpine/libxml2@2.13.9-r2?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 9f178a80be2c8448
+      UID: b9ded0745aa17ecb
     InstalledVersion: 2.13.9-r2
     FixedVersion: 2.13.9-r4
     Status: fixed
@@ -4232,12 +5510,162 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-86141
     PublishedDate: '2026-09-05T05:17:13.007Z'
     LastModifiedDate: '2026-09-15T19:37:41.44Z'
+  - VulnerabilityID: CVE-2026-107494
+    PkgID: openssl@3.5.9-r0
+    PkgName: openssl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: c6b8e9173ceb3442
+    InstalledVersion: 3.5.9-r0
+    FixedVersion: 3.5.10-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-107494
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:8c5eb0352f9b0af3c2e97d1d296ad71ab1b6e925a9cdc66435cadd4d965b7e9e
+    Title: 'openssl: OpenSSL: Denial of Service via unbounded QUIC frame queueing'
+    Description: |-
+      Issue summary: The QUIC stack queues a RETIRE_CONNECTION_ID frame also for
+      retransmitted NEW_CONNECTION_ID frames. This allows a remote malicious
+      QUIC stack to queue an unlimited number of RETIRE_CONNECTION_ID frames.
+
+      Impact summary: A malicious remote QUIC peer can trigger an out-of-memory
+      condition causing a Denial of Service.
+
+      CWE: CWE-770: Allocation of Resources Without Limits or Throttling
+
+      Description: The earlier fix for CVE-2026-84784 was not complete. It
+      failed to ignore retransmissions of the NEW_CONNECTION_ID frame. The QUIC
+      implementation created and inserted a RETIRE_CONNECTION_ID frame for every
+      retransmitted NEW_CONNECTION_ID frame it received and there was no limit
+      on how many RETIRE_CONNECTION_ID frames were queued.
+
+      This issue allows a malicious remote QUIC stack to trigger an unbounded
+      allocation of memory and eventually an out-of-memory (OOM) condition.
+
+      FIPS impact: no
+      The FIPS module is not affected as the QUIC implementation is outside the
+      OpenSSL FIPS module boundary.
+    Severity: HIGH
+    CweIDs:
+    - CWE-770
+    VendorSeverity:
+      julia: 3
+      photon: 3
+      redhat: 3
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-107494
+    - https://github.com/advisories/GHSA-9x26-7724-x23j
+    - https://github.com/openssl/openssl/commit/734c6cd7444bdbf589bfec917e47598c1b21ddd3
+    - https://github.com/openssl/openssl/commit/c94e74a0d6273109ac86ad98ce42354c60499d1d
+    - https://github.com/openssl/openssl/commit/dec00b87a89e8f81cef0e50cbbecdfad4d377849
+    - https://github.com/openssl/openssl/pull/33544
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-107494
+    - https://openssl-library.org/news/secadv/20261124.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-107494
+    PublishedDate: '2026-11-18T12:17:01.347Z'
+    LastModifiedDate: '2026-11-24T12:17:15.133Z'
+  - VulnerabilityID: CVE-2026-124709
+    PkgID: openssl@3.5.9-r0
+    PkgName: openssl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: c6b8e9173ceb3442
+    InstalledVersion: 3.5.9-r0
+    FixedVersion: 3.5.9-r2
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124709
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:23292340bcacf16592359abe5f9c0495254d836f0f32080351a65e936acecf10
+    Title: 'openssl: openssl: Denial of Service via memory leak in QUIC stream handling'
+    Description: |-
+      Issue summary: A QUIC server that rejects a stream opened by the peer may
+      retain that stream's state for the lifetime of the connection if the peer
+      resets the stream before the rejection is signalled, even though the peer's
+      stream credit is returned.
+
+      Impact summary: A remote client that completes a QUIC handshake can repeatedly
+      open and reset streams, causing server memory to grow without bound until the
+      process runs out of memory and every connection on it is lost. This is a
+      Denial of Service.
+
+      CWE: CWE-401: Missing Release of Memory after Effective Lifetime
+
+      Description: QUIC servers track each stream the peer opens. When the incoming
+      stream policy rejects a stream, OpenSSL schedules a STOP_SENDING frame, marks
+      the stream deleted and returns the peer's stream credit. A deleted stream is
+      collected only once its receive part is fully drained, which for a rejected
+      stream means the STOP_SENDING has been acknowledged. If the peer sends
+      RESET_STREAM first, the reset cancels the pending STOP_SENDING, so it is never
+      sent or acknowledged and the stream is never collected.
+
+      The default configuration reaches this path. Once a connection has a default
+      stream, meaning the application has read from or written to the connection as
+      the tutorial server does, the effective incoming stream policy rejects streams
+      the application does not accept. Applications that set the REJECT policy
+      explicitly are affected too.
+
+      Each retained stream costs about 300 bytes, and the peer's stream credit
+      window paces how quickly they accumulate. A client that keeps the connection
+      open and keeps opening and resetting streams grows server memory without
+      bound. The severity is Low because growth is slow, needs a long-lived
+      connection, and causes no memory corruption or disclosure.
+
+      FIPS impact: no
+      The affected code is outside the FIPS module boundary.
+    Severity: HIGH
+    CweIDs:
+    - CWE-401
+    VendorSeverity:
+      julia: 3
+      photon: 3
+      redhat: 3
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-124709
+    - https://github.com/advisories/GHSA-v2xh-2vwr-xq7g
+    - https://github.com/openssl/openssl/commit/22291a6af12f158fbb13bfbd572a33dbdbf290d2
+    - https://github.com/openssl/openssl/commit/ead311df1037e7994a6d86c7e862d71ad59c52c7
+    - https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-124709
+    - https://openssl-library.org/news/secadv/20261117.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-124709
+    PublishedDate: '2026-11-17T09:17:27.227Z'
+    LastModifiedDate: '2026-11-17T22:17:22.377Z'
   - VulnerabilityID: CVE-2026-107496
     PkgID: openssl@3.5.9-r0
     PkgName: openssl
     PkgIdentifier:
       PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: bcd4238492a782c8
+      UID: c6b8e9173ceb3442
     InstalledVersion: 3.5.9-r0
     FixedVersion: 3.5.9-r1
     Status: fixed
@@ -4294,28 +5722,195 @@
     CweIDs:
     - CWE-835
     VendorSeverity:
+      azure: 2
+      julia: 3
+      photon: 3
       redhat: 2
       ubuntu: 2
     CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 5.9
     References:
     - https://access.redhat.com/security/cve/CVE-2026-107496
+    - https://github.com/advisories/GHSA-vv67-6crp-mvmp
     - https://github.com/openssl/openssl/commit/36e15b618decdff1b116eead6747718e6e729ad2
     - https://github.com/openssl/openssl/commit/a0051cfe699bf5a047bc1c4faef65f80f7987366
     - https://github.com/openssl/openssl/commit/a8531368ddb1f86d2a2782a8b693926bb67b59e7
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107496
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-107496
     PublishedDate: '2026-11-10T19:18:02.583Z'
     LastModifiedDate: '2026-11-16T19:17:24.6Z'
+  - VulnerabilityID: CVE-2026-121482
+    PkgID: openssl@3.5.9-r0
+    PkgName: openssl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: c6b8e9173ceb3442
+    InstalledVersion: 3.5.9-r0
+    FixedVersion: 3.5.10-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-121482
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:54c712c2ed600bdf663a4898c32fe02a63412d5f3cf298e40c3685c97ac3ec08
+    Title: 'openssl: openssl: Denial of Service via crafted CMS or PKCS#7 SignedData message'
+    Description: |-
+      Issue summary: Verifying a maliciously crafted CMS or PKCS#7 SignedData
+      message with CRL checking enabled may consume excessive CPU time, growing with
+      the square of the message size.
+
+      Impact summary: An attacker who can submit a CMS or PKCS#7 SignedData message
+      to an application that verifies it with CRL checking enabled can occupy a CPU
+      core for seconds to minutes, causing Denial of Service. Applications that
+      leave CRL checking disabled are not affected.
+
+      CWE: CWE-407: Inefficient Algorithmic Complexity
+
+      Description: With CRL checking enabled, OpenSSL compares each CRL distribution
+      point of a certificate against the issuing distribution point of every
+      candidate CRL. For a nameRelativeToCRLIssuer distribution point, the full name
+      is the CRL issuer name with the relative name appended. Since the change that
+      deferred this computation, crl_crldp_check() rebuilds that full name for each
+      candidate CRL and frees it again.
+
+      CMS_verify() and PKCS7_verify() take both the distribution points and the
+      candidate CRLs from the message, and this scoring runs before any signature is
+      checked. An application is exposed only if it sets X509_V_FLAG_CRL_CHECK on
+      the store and does not pass CMS_NOCRL or PKCS7_NOCRL; CRL checking is off by
+      default. In TLS the CRLs come from the local store, so a peer controls only
+      the distribution point count.
+
+      The cost grows with the product of the distribution point count, the CRL count
+      and the issuer name length, all chosen by the message author; a few hundred
+      kilobytes can occupy a CPU core for tens of seconds. Verification still fails
+      as it should, with no crash, no incorrect result and no memory growth.
+      Requiring CRL checking is what limits the severity.
+
+      FIPS impact: no
+      The affected code is outside the FIPS module boundary.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-407
+    - CWE-400
+    VendorSeverity:
+      julia: 3
+      photon: 3
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L
+        V3Score: 5.3
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-121482
+    - https://github.com/advisories/GHSA-frqh-hqg8-j36v
+    - https://github.com/openssl/openssl/commit/14a9f9ad6e8a17437fb75545f33e4fc56e9d41f6
+    - https://github.com/openssl/openssl/commit/468c287cf451a834b370b69ab321b8ffdfac23aa
+    - https://github.com/openssl/openssl/commit/c37874e29c43e86f5ed94d02275f1c31cf68afb3
+    - https://github.com/openssl/openssl/pull/33546
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-121482
+    - https://openssl-library.org/news/secadv/20261124.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-121482
+    PublishedDate: '2026-11-18T12:17:04.423Z'
+    LastModifiedDate: '2026-11-24T12:17:17.953Z'
+  - VulnerabilityID: CVE-2026-84786
+    PkgID: openssl@3.5.9-r0
+    PkgName: openssl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: c6b8e9173ceb3442
+    InstalledVersion: 3.5.9-r0
+    FixedVersion: 3.5.10-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-84786
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:d4c277492b62a57192020fef180595108d62255dc5f03148e21d4259c1f9a23e
+    Title: 'openssl: OpenSSL: Denial of Service via NULL pointer dereference during DANE TLSA record processing'
+    Description: |-
+      Issue summary: A DANE-enabled TLS client may crash by dereferencing a NULL
+      pointer when processing an unusual combination of certificate and TLSA
+      records.
+
+      Impact summary: The impact is limited to a client crash (potential Denial
+      of Service).
+
+      CWE: CWE-476: NULL Pointer Dereference
+
+      Description: A DANE-enabled TLS client that supports TLSA records with at
+      least one of the PKIX-TA(0) or PKIX-EE(1) usages alongside the DANE-TA(2)
+      usage may crash by dereferencing a NULL pointer if the server claims a trusted
+      CA's certificate to be its end-entity certificate and has an unusual mix of
+      associated TLSA records.
+
+      DANE SMTP clients should not be affected since only the
+      DANE-TA(2) and DANE-EE(3) TLSA record usages are specified applicable
+      in SMTP.  For example, the Postfix MTA is not affected, while the Exim
+      MTA does not at present use OpenSSL's DANE implementation.
+
+      Use of DANE in validation of RFC7250 raw public keys (RPKs) is also
+      unaffected, as these only use DANE-EE(3) TLSA records.
+
+      Only applications that support combining the DANE PKI with a traditional PKI
+      are potentially affected.  A DANE-enabled browser or similar, that uses
+      OpenSSL's DANE API could be affected.
+
+      FIPS impact: no
+      The DANE API is outside the FIPS module boundary.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-476
+    VendorSeverity:
+      julia: 3
+      photon: 3
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-84786
+    - https://github.com/advisories/GHSA-fwhc-6r4g-7gqw
+    - https://github.com/openssl/openssl/commit/1ad851363d5b8588b0d40edcc045fd633e93f0c2
+    - https://github.com/openssl/openssl/commit/a7e57082ccb27330a42f5f116a4e125b13bdcfef
+    - https://github.com/openssl/openssl/commit/fecc9ee387f3be48afdaced3aeef243dc1566aab
+    - https://github.com/openssl/openssl/pull/33634
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-84786
+    - https://openssl-library.org/news/secadv/20261124.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-84786
+    PublishedDate: '2026-11-18T12:17:23.473Z'
+    LastModifiedDate: '2026-11-24T12:17:26.13Z'
   - VulnerabilityID: CVE-2026-95691
     PkgID: openssl@3.5.9-r0
     PkgName: openssl
     PkgIdentifier:
       PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: bcd4238492a782c8
+      UID: c6b8e9173ceb3442
     InstalledVersion: 3.5.9-r0
     FixedVersion: 3.5.9-r1
     Status: fixed
@@ -4359,19 +5954,25 @@
     CweIDs:
     - CWE-416
     VendorSeverity:
+      julia: 3
       redhat: 2
       ubuntu: 2
     CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H
+        V3Score: 8.1
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:N/A:L
         V3Score: 5.4
     References:
     - https://access.redhat.com/security/cve/CVE-2026-95691
+    - https://github.com/advisories/GHSA-q8c3-jq6j-fc5f
     - https://github.com/openssl/openssl/commit/dd90ceb99a3c2ddba336bb4a00be9ebabd84c2a1
     - https://github.com/openssl/openssl/commit/ec9d4de9d03989b29db5a3d7efdb4c285deaf386
     - https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b206d95385bd42f
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95691
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-95691
     PublishedDate: '2026-11-10T19:21:39.377Z'
     LastModifiedDate: '2026-11-16T20:19:19.43Z'
@@ -4380,7 +5981,7 @@
     PkgName: openssl
     PkgIdentifier:
       PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: bcd4238492a782c8
+      UID: c6b8e9173ceb3442
     InstalledVersion: 3.5.9-r0
     FixedVersion: 3.5.9-r1
     Status: fixed
@@ -4435,28 +6036,281 @@
     CweIDs:
     - CWE-125
     VendorSeverity:
+      azure: 2
+      julia: 3
+      photon: 3
       redhat: 2
       ubuntu: 2
     CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:L
         V3Score: 4.8
     References:
     - https://access.redhat.com/security/cve/CVE-2026-95692
+    - https://github.com/advisories/GHSA-529p-7xq5-2rq6
     - https://github.com/openssl/openssl/commit/257a3427aa0ef8d9dd2ef5b3e2d1c021a221b116
     - https://github.com/openssl/openssl/commit/510872388f5d145cf870868b3d288a23822cb776
     - https://github.com/openssl/openssl/commit/70a47ac78b6f3be1b22fb1551bd0bfcff4f29613
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95692
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-95692
     PublishedDate: '2026-11-10T19:21:39.53Z'
     LastModifiedDate: '2026-11-16T19:17:54.88Z'
+  - VulnerabilityID: CVE-2026-107493
+    PkgID: openssl@3.5.9-r0
+    PkgName: openssl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: c6b8e9173ceb3442
+    InstalledVersion: 3.5.9-r0
+    FixedVersion: 3.5.9-r2
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-107493
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:18bcfb7bd34976e4d57e951626ad462eeb9cda9143ac3ba15afc92a7bde73275
+    Title: 'openssl: openssl: Denial of Service via malformed PEM data in PEM_X509_INFO_read_bio_ex'
+    Description: |-
+      Issue summary: When an application passes a stack to
+      PEM_X509_INFO_read_bio_ex() to add entries to, and reading fails,
+      OpenSSL frees every entry in the stack, both the old ones and any new
+      ones, but leaves them in the stack.
+
+      Impact summary: An application that passes an existing stack to
+      PEM_X509_INFO_read_bio_ex() and keeps using it after a failed read may
+      use memory that was already freed. This can cause a crash or, in
+      principle, memory corruption. Malformed PEM data can make the read fail,
+      but only applications that pass an existing stack are affected, and
+      OpenSSL itself does not do this.
+
+      CWE: CWE-416: Use After Free
+
+      Description: PEM_X509_INFO_read_bio_ex() reads certificates, CRLs and
+      private keys from PEM data and adds them to a stack of X509_INFO
+      structures. If the application passes a stack that is not NULL, the
+      function adds the new entries to it and must leave the entries that are
+      already there unchanged.
+
+      If reading fails, the function frees every entry in the stack. This
+      includes the entries that were there before the call, and the entries
+      added by the call. It does not remove these entries from the stack, so
+      the stack keeps pointers to freed memory. The failure can happen at any
+      point, even before any entry was added. A PEM item with invalid content
+      is enough.  This also happens if the stack was empty: entries added
+      before the failure are freed but stay in the stack.
+
+      An application that then reads or frees the stack will use memory that
+      was already freed. This can crash the application or, in principle,
+      corrupt memory.
+
+      Only applications that pass a stack that is not NULL are affected.
+      OpenSSL itself never does this. Its own callers, including the code that
+      TLS uses to load CA certificates, always pass NULL. When the stack is
+      NULL, the function frees only the entries that it created itself, which
+      is safe. We expect that very few applications pass an existing stack. An
+      attacker can make the read fail with malformed PEM data, but cannot make
+      an application pass an existing stack.
+
+      The same problem affects PEM_X509_INFO_read_bio(), PEM_X509_INFO_read()
+      and PEM_X509_INFO_read_ex(), which use the same code. OpenSSL 1.1.1 and
+      1.0.2 have only the first two of these functions.
+
+      FIPS impact: no
+      The affected code is outside the FIPS module boundary.
+    Severity: LOW
+    CweIDs:
+    - CWE-416
+    VendorSeverity:
+      azure: 3
+      julia: 3
+      photon: 3
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:H
+        V3Score: 7.7
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L
+        V3Score: 3.7
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-107493
+    - https://github.com/advisories/GHSA-jvvm-vvmf-jf3r
+    - https://github.com/openssl/openssl/commit/0486dfadfec558e1808f59d35a8d79e541c4e7d7
+    - https://github.com/openssl/openssl/commit/c57a5ccf0c060755b5494a6870922b7c6cdd7dd8
+    - https://github.com/openssl/openssl/commit/c8f6d04f8e6d40b1bf83334e4a2ec9daf5943a3d
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-107493
+    - https://openssl-library.org/news/secadv/20261117.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
+    - https://www.cve.org/CVERecord?id=CVE-2026-107493
+    PublishedDate: '2026-11-17T09:17:25.87Z'
+    LastModifiedDate: '2026-11-17T22:17:20.83Z'
+  - VulnerabilityID: CVE-2026-120666
+    PkgID: openssl@3.5.9-r0
+    PkgName: openssl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: c6b8e9173ceb3442
+    InstalledVersion: 3.5.9-r0
+    FixedVersion: 3.5.10-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-120666
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:c0160c9cb8e74abe9bc099e05e56733afb549a1966b5bce1eb1d10c56f83fd51
+    Title: 'openssl: openssl: Message forgery via improper processing of additional authenticated data in AES-SIV'
+    Description: |-
+      Issue summary: An application that passes additional authenticated data to
+      EVP_EncryptUpdate() or EVP_DecryptUpdate() after the plaintext when using
+      AES-SIV may have that data excluded from authentication, while the call still
+      reports success.
+
+      Impact summary: Data an application intended to authenticate within a message
+      is silently left unauthenticated. An attacker can forge the AAD in messages
+      sent or received by such an application.
+
+      CWE: CWE-345: Insufficient Verification of Data Authenticity
+
+      Description: AES-SIV in the default provider is an AEAD mode, and
+      EVP_EncryptUpdate() and EVP_DecryptUpdate() are expected to fold every piece
+      of additional authenticated data (AAD) into the S2V state before the tag is
+      computed. When an application supplies AAD after the plaintext,
+      aes_siv_cipher() still hands it to ossl_siv128_aad(), but the tag has already
+      been computed and that state is never read again. The call returns success and
+      leaves nothing on the error queue.
+
+      Only applications that use AES-SIV through the default provider and pass AAD
+      in that order are exposed. The usual sequence, setting the tag and supplying
+      AAD before the ciphertext, is unaffected, and OpenSSL's own TLS, QUIC and CMS
+      implementations do not use AES-SIV this way. Other AEAD ciphers either reject
+      late AAD or authenticate it.
+
+      A signer that supplies AAD after the plaintext produces a tag covering only
+      the AAD sent before it, so an attacker can drop the later AAD and the message
+      still verifies. The severity is Low because the flaw depends on an unusual
+      call order chosen by the application.
+
+      FIPS impact: no
+      The AES-SIV algorithms are not FIPS validated.
+    Severity: LOW
+    CweIDs:
+    - CWE-345
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N
+        V3Score: 3.7
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-120666
+    - https://github.com/advisories/GHSA-jmxr-64pp-4vfg
+    - https://github.com/openssl/openssl/commit/429ed93eed02e337ac260d45a583353edab40070
+    - https://github.com/openssl/openssl/commit/a35cd3a5625b83643e4896115683cc12f39a8df6
+    - https://github.com/openssl/openssl/commit/d48c5f13ade12430eb6ada25224ba04261310c41
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-120666
+    - https://openssl-library.org/news/secadv/20261201.txt
+    - https://www.cve.org/CVERecord?id=CVE-2026-120666
+    PublishedDate: '2026-12-01T17:17:20.363Z'
+    LastModifiedDate: '2026-12-02T19:30:17.79Z'
+  - VulnerabilityID: CVE-2026-84785
+    PkgID: openssl@3.5.9-r0
+    PkgName: openssl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: c6b8e9173ceb3442
+    InstalledVersion: 3.5.9-r0
+    FixedVersion: 3.5.10-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-84785
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:4d9e217ec3dbab9f055ae79fc24ea6d2f2fa3da27890ef6fa3993e0c9f9d757c
+    Title: 'openssl: OpenSSL: Denial of Service via unbounded out-of-order QUIC stream fragment buffering'
+    Description: |-
+      Issue summary: A QUIC peer that sends many small out-of-order STREAM fragments
+      while withholding the first byte of the stream may cause OpenSSL to buffer
+      a large number of reassembly nodes occupying much larger memory than
+      the actual data sent.
+
+      Impact summary: A remote peer can pin large amounts of memory on a server that
+      accepts incoming QUIC streams, potentially exhausting memory and causing
+      Denial of Service.
+
+      CWE: CWE-770: Allocation of Resources Without Limits or Throttling
+
+      Description: QUIC receive flow control limits the highest byte offset a peer
+      may reach on a stream. It does not limit how many out-of-order fragments the
+      receiver buffers. OpenSSL allocates a reassembly node for each non-adjacent
+      STREAM fragment and never caps the count. A peer that opens a stream and sends
+      many one-byte fragments at increasing offsets, while withholding the first
+      byte, makes the receiver retain one node per fragment without delivering any
+      data.
+
+      Only applications that accept incoming streams are exposed. With the default
+      policy, which rejects peer-initiated streams, the stream is torn down before
+      state accumulates. Because the read side never advances past the missing
+      prefix, the flow control window never slides and the nodes stay pinned for the
+      life of the connection.
+
+      The per-stream window bounds the highest offset, so the memory one stream can
+      pin is finite, but it can reach tens of megabytes and, across many streams and
+      connections, drive memory pressure and Denial of Service. The severity is
+      limited because the exhaustion is bounded by flow control and requires a
+      non-default configuration.
+
+      FIPS impact: no
+      The affected code is outside the FIPS module boundary.
+    Severity: LOW
+    CweIDs:
+    - CWE-770
+    VendorSeverity:
+      julia: 2
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 6.5
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L
+        V3Score: 3.7
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-84785
+    - https://github.com/advisories/GHSA-p7pj-vwgw-498c
+    - https://github.com/openssl/openssl/commit/05bfccf68184665b989dc7001fc5f1f885f84194
+    - https://github.com/openssl/openssl/commit/7a14b6e410c881365881596231ea6f88e7d27c6e
+    - https://github.com/openssl/openssl/commit/fead004f52d6e5efffa62019ea451218c0aa79e9
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-84785
+    - https://openssl-library.org/news/secadv/20261124.txt
+    - https://www.cve.org/CVERecord?id=CVE-2026-84785
+    PublishedDate: '2026-11-24T12:17:25.983Z'
+    LastModifiedDate: '2026-11-30T17:18:57.517Z'
   - VulnerabilityID: CVE-2026-88822
     PkgID: openssl@3.5.9-r0
     PkgName: openssl
     PkgIdentifier:
       PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: bcd4238492a782c8
+      UID: c6b8e9173ceb3442
     InstalledVersion: 3.5.9-r0
     FixedVersion: 3.5.9-r1
     Status: fixed
@@ -4500,14 +6354,20 @@
     CweIDs:
     - CWE-457
     VendorSeverity:
+      azure: 2
+      julia: 2
       redhat: 1
       ubuntu: 2
     CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:A/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+        V3Score: 6.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N
         V3Score: 3.7
     References:
     - https://access.redhat.com/security/cve/CVE-2026-88822
+    - https://github.com/advisories/GHSA-m2vh-6qf5-47p9
     - https://github.com/openssl/openssl/commit/1a73dc590cbad62d6f0329ea4779eadaa8d8fd75
     - https://github.com/openssl/openssl/commit/7b4f5344aa0401e7b777640050b5257ed2a70e88
     - https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3
@@ -4521,7 +6381,7 @@
     PkgName: openssl
     PkgIdentifier:
       PURL: pkg:apk/alpine/openssl@3.5.9-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: bcd4238492a782c8
+      UID: c6b8e9173ceb3442
     InstalledVersion: 3.5.9-r0
     FixedVersion: 3.5.9-r1
     Status: fixed
@@ -4567,19 +6427,27 @@
     CweIDs:
     - CWE-325
     VendorSeverity:
+      azure: 2
+      julia: 3
+      photon: 3
       redhat: 1
       ubuntu: 2
     CVSS:
+      julia:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N
+        V3Score: 7.5
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N
         V3Score: 3.7
     References:
     - https://access.redhat.com/security/cve/CVE-2026-88823
+    - https://github.com/advisories/GHSA-mwpv-32cf-mj9v
     - https://github.com/openssl/openssl/commit/159e1de0c448d7b9f09ad768c8e141def4aa1eb4
     - https://github.com/openssl/openssl/commit/2f5fc833ff9b5bfe00b32f8b5c74f73c5773c682
     - https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88823
     - https://openssl-library.org/news/secadv/20261110.txt
+    - https://ubuntu.com/security/notices/USN-9466-1
     - https://www.cve.org/CVERecord?id=CVE-2026-88823
     PublishedDate: '2026-11-10T19:21:34.847Z'
     LastModifiedDate: '2026-11-16T20:19:17.89Z'
@@ -4588,7 +6456,7 @@
     PkgName: pyc
     PkgIdentifier:
       PURL: pkg:apk/alpine/pyc@3.14.8-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 8165f8c9ea5cf734
+      UID: f39f15741c12b13a
     InstalledVersion: 3.14.8-r0
     FixedVersion: 3.14.10-r0
     Status: fixed
@@ -4618,6 +6486,7 @@
       photon: 2
       redhat: 2
       rocky: 2
+      ubuntu: 2
     CVSS:
       bitnami:
         V40Vector: CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N
@@ -4628,6 +6497,7 @@
     References:
     - https://access.redhat.com/errata/RHSA-2026:99691
     - https://access.redhat.com/security/cve/CVE-2026-114583
+    - https://advisory.echohq.com/cve/cve-2026-114583
     - https://bugzilla.redhat.com/2559388
     - https://bugzilla.redhat.com/2563615
     - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
@@ -4639,6 +6509,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
     - https://errata.almalinux.org/8/ALSA-2026-99691.html
     - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://github.com/cveproject/cvelistv5/tree/main/cves/2026/114xxx/cve-2026-114583.json
+    - https://github.com/python/cpython
     - https://github.com/python/cpython/commit/04d8fca7da2cf3ebc0881fec8a53a1330c3b665d
     - https://github.com/python/cpython/commit/0901ad4ffb22605f12b705d1c1197f0a01f0ba0b
     - https://github.com/python/cpython/commit/bc93f8ad4c4a0f92d184ec8fccc8ff8a651dcec2
@@ -4647,10 +6519,16 @@
     - https://github.com/python/cpython/commit/f4401da82e2baec5dab06cf070fbca77d53220f0
     - https://github.com/python/cpython/issues/160097
     - https://github.com/python/cpython/pull/160098
+    - https://github.com/python/cpython/pull/160341
+    - https://github.com/python/cpython/pull/160343
     - https://linux.oracle.com/cve/CVE-2026-114583.html
     - https://linux.oracle.com/errata/ELSA-2026-99691.html
     - https://mail.python.org/archives/list/security-announce@python.org/thread/43JOWPRAV5DI3VZ4FUEUAZOHCATXXOCK/
+    - https://mail.python.org/archives/list/security-announce@python.org/thread/43jowprav5di3vz4fueuazohcatxxock
     - https://nvd.nist.gov/vuln/detail/CVE-2026-114583
+    - https://nvd.nist.gov/vuln/detail/cve-2026-114583
+    - https://security-tracker.debian.org/tracker/cve-2026-114583
+    - https://security.alpinelinux.org/vuln/cve-2026-114583
     - https://www.cve.org/CVERecord?id=CVE-2026-114583
     PublishedDate: '2026-10-22T21:17:16.543Z'
     LastModifiedDate: '2026-11-02T13:17:35.597Z'
@@ -4659,7 +6537,7 @@
     PkgName: pyc
     PkgIdentifier:
       PURL: pkg:apk/alpine/pyc@3.14.8-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 8165f8c9ea5cf734
+      UID: f39f15741c12b13a
     InstalledVersion: 3.14.8-r0
     FixedVersion: 3.14.10-r0
     Status: fixed
@@ -4686,6 +6564,7 @@
       photon: 3
       redhat: 2
       rocky: 2
+      ubuntu: 2
     CVSS:
       bitnami:
         V40Vector: CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H
@@ -4725,6 +6604,7 @@
     - https://linux.oracle.com/errata/ELSA-2026-98533.html
     - https://mail.python.org/archives/list/security-announce@python.org/thread/FNAJMZV6XQYLVPABNINDMF3VF66AYLW4/
     - https://nvd.nist.gov/vuln/detail/CVE-2026-115557
+    - https://ubuntu.com/security/notices/USN-9293-1
     - https://www.cve.org/CVERecord?id=CVE-2026-115557
     PublishedDate: '2026-10-24T15:17:33.6Z'
     LastModifiedDate: '2026-11-02T15:17:15Z'
@@ -4733,7 +6613,7 @@
     PkgName: pyc
     PkgIdentifier:
       PURL: pkg:apk/alpine/pyc@3.14.8-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 8165f8c9ea5cf734
+      UID: f39f15741c12b13a
     InstalledVersion: 3.14.8-r0
     FixedVersion: 3.14.9-r2
     Status: fixed
@@ -4769,6 +6649,7 @@
         V3Score: 6.3
     References:
     - http://www.openwall.com/lists/oss-security/2026/09/29/40
+    - https://access.redhat.com/errata/RHSA-2026:85239
     - https://access.redhat.com/errata/RHSA-2026:89742
     - https://access.redhat.com/security/cve/CVE-2026-12345
     - https://bugzilla.redhat.com/2543492
@@ -4781,16 +6662,19 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19445
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19553
-    - https://errata.almalinux.org/9/ALSA-2026-89742.html
+    - https://errata.almalinux.org/8/ALSA-2026-85239.html
     - https://errata.rockylinux.org/RLSA-2026:89742
     - https://github.com/python/cpython/commit/0478b52788117db4b831b3efd648f56b777628aa
     - https://github.com/python/cpython/commit/06ef3d43fdaf4da97af12fa694b4886092c4b970
     - https://github.com/python/cpython/commit/458e7134a5af7f86aee9d21b51cf499b41aa4420
     - https://github.com/python/cpython/commit/58ed0259cae509a19138795df302fe60b544dc74
     - https://github.com/python/cpython/commit/5c20517a4fc56683efe63a7751020db9573f538d
+    - https://github.com/python/cpython/commit/8fa0152f7dbd65b6341a7b00a56227127dc2ec99
     - https://github.com/python/cpython/commit/aa17c688d2c160969f2c8963f4454cdd139808e7
+    - https://github.com/python/cpython/commit/ac0487e42060a39ce648e40f0a63e37391b2d816
     - https://github.com/python/cpython/commit/c39b52d00b42200aaadff679e2fe3f1006d57c58
     - https://github.com/python/cpython/commit/e1f3590f155c6d66007e958c98c9d69316551993
+    - https://github.com/python/cpython/commit/e82a65ade532d4204e9c507e462dbcce8815fb93
     - https://github.com/python/cpython/issues/157579
     - https://github.com/python/cpython/pull/157580
     - https://linux.oracle.com/cve/CVE-2026-12345.html
@@ -4798,13 +6682,13 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-12345
     - https://www.cve.org/CVERecord?id=CVE-2026-12345
     PublishedDate: '2026-09-29T18:17:14.707Z'
-    LastModifiedDate: '2026-11-19T01:16:48.603Z'
+    LastModifiedDate: '2026-12-01T01:17:09.857Z'
   - VulnerabilityID: CVE-2026-114583
     PkgID: python3@3.14.8-r0
     PkgName: python3
     PkgIdentifier:
       PURL: pkg:apk/alpine/python3@3.14.8-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: aedecb761ac500db
+      UID: 7d1b689cfbdfe34
     InstalledVersion: 3.14.8-r0
     FixedVersion: 3.14.10-r0
     Status: fixed
@@ -4834,6 +6718,7 @@
       photon: 2
       redhat: 2
       rocky: 2
+      ubuntu: 2
     CVSS:
       bitnami:
         V40Vector: CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N
@@ -4844,6 +6729,7 @@
     References:
     - https://access.redhat.com/errata/RHSA-2026:99691
     - https://access.redhat.com/security/cve/CVE-2026-114583
+    - https://advisory.echohq.com/cve/cve-2026-114583
     - https://bugzilla.redhat.com/2559388
     - https://bugzilla.redhat.com/2563615
     - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
@@ -4855,6 +6741,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
     - https://errata.almalinux.org/8/ALSA-2026-99691.html
     - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://github.com/cveproject/cvelistv5/tree/main/cves/2026/114xxx/cve-2026-114583.json
+    - https://github.com/python/cpython
     - https://github.com/python/cpython/commit/04d8fca7da2cf3ebc0881fec8a53a1330c3b665d
     - https://github.com/python/cpython/commit/0901ad4ffb22605f12b705d1c1197f0a01f0ba0b
     - https://github.com/python/cpython/commit/bc93f8ad4c4a0f92d184ec8fccc8ff8a651dcec2
@@ -4863,10 +6751,16 @@
     - https://github.com/python/cpython/commit/f4401da82e2baec5dab06cf070fbca77d53220f0
     - https://github.com/python/cpython/issues/160097
     - https://github.com/python/cpython/pull/160098
+    - https://github.com/python/cpython/pull/160341
+    - https://github.com/python/cpython/pull/160343
     - https://linux.oracle.com/cve/CVE-2026-114583.html
     - https://linux.oracle.com/errata/ELSA-2026-99691.html
     - https://mail.python.org/archives/list/security-announce@python.org/thread/43JOWPRAV5DI3VZ4FUEUAZOHCATXXOCK/
+    - https://mail.python.org/archives/list/security-announce@python.org/thread/43jowprav5di3vz4fueuazohcatxxock
     - https://nvd.nist.gov/vuln/detail/CVE-2026-114583
+    - https://nvd.nist.gov/vuln/detail/cve-2026-114583
+    - https://security-tracker.debian.org/tracker/cve-2026-114583
+    - https://security.alpinelinux.org/vuln/cve-2026-114583
     - https://www.cve.org/CVERecord?id=CVE-2026-114583
     PublishedDate: '2026-10-22T21:17:16.543Z'
     LastModifiedDate: '2026-11-02T13:17:35.597Z'
@@ -4875,7 +6769,7 @@
     PkgName: python3
     PkgIdentifier:
       PURL: pkg:apk/alpine/python3@3.14.8-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: aedecb761ac500db
+      UID: 7d1b689cfbdfe34
     InstalledVersion: 3.14.8-r0
     FixedVersion: 3.14.10-r0
     Status: fixed
@@ -4902,6 +6796,7 @@
       photon: 3
       redhat: 2
       rocky: 2
+      ubuntu: 2
     CVSS:
       bitnami:
         V40Vector: CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H
@@ -4941,6 +6836,7 @@
     - https://linux.oracle.com/errata/ELSA-2026-98533.html
     - https://mail.python.org/archives/list/security-announce@python.org/thread/FNAJMZV6XQYLVPABNINDMF3VF66AYLW4/
     - https://nvd.nist.gov/vuln/detail/CVE-2026-115557
+    - https://ubuntu.com/security/notices/USN-9293-1
     - https://www.cve.org/CVERecord?id=CVE-2026-115557
     PublishedDate: '2026-10-24T15:17:33.6Z'
     LastModifiedDate: '2026-11-02T15:17:15Z'
@@ -4949,7 +6845,7 @@
     PkgName: python3
     PkgIdentifier:
       PURL: pkg:apk/alpine/python3@3.14.8-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: aedecb761ac500db
+      UID: 7d1b689cfbdfe34
     InstalledVersion: 3.14.8-r0
     FixedVersion: 3.14.9-r2
     Status: fixed
@@ -4985,6 +6881,7 @@
         V3Score: 6.3
     References:
     - http://www.openwall.com/lists/oss-security/2026/09/29/40
+    - https://access.redhat.com/errata/RHSA-2026:85239
     - https://access.redhat.com/errata/RHSA-2026:89742
     - https://access.redhat.com/security/cve/CVE-2026-12345
     - https://bugzilla.redhat.com/2543492
@@ -4997,16 +6894,19 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19445
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19553
-    - https://errata.almalinux.org/9/ALSA-2026-89742.html
+    - https://errata.almalinux.org/8/ALSA-2026-85239.html
     - https://errata.rockylinux.org/RLSA-2026:89742
     - https://github.com/python/cpython/commit/0478b52788117db4b831b3efd648f56b777628aa
     - https://github.com/python/cpython/commit/06ef3d43fdaf4da97af12fa694b4886092c4b970
     - https://github.com/python/cpython/commit/458e7134a5af7f86aee9d21b51cf499b41aa4420
     - https://github.com/python/cpython/commit/58ed0259cae509a19138795df302fe60b544dc74
     - https://github.com/python/cpython/commit/5c20517a4fc56683efe63a7751020db9573f538d
+    - https://github.com/python/cpython/commit/8fa0152f7dbd65b6341a7b00a56227127dc2ec99
     - https://github.com/python/cpython/commit/aa17c688d2c160969f2c8963f4454cdd139808e7
+    - https://github.com/python/cpython/commit/ac0487e42060a39ce648e40f0a63e37391b2d816
     - https://github.com/python/cpython/commit/c39b52d00b42200aaadff679e2fe3f1006d57c58
     - https://github.com/python/cpython/commit/e1f3590f155c6d66007e958c98c9d69316551993
+    - https://github.com/python/cpython/commit/e82a65ade532d4204e9c507e462dbcce8815fb93
     - https://github.com/python/cpython/issues/157579
     - https://github.com/python/cpython/pull/157580
     - https://linux.oracle.com/cve/CVE-2026-12345.html
@@ -5014,13 +6914,13 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-12345
     - https://www.cve.org/CVERecord?id=CVE-2026-12345
     PublishedDate: '2026-09-29T18:17:14.707Z'
-    LastModifiedDate: '2026-11-19T01:16:48.603Z'
+    LastModifiedDate: '2026-12-01T01:17:09.857Z'
   - VulnerabilityID: CVE-2026-114583
     PkgID: python3-pyc@3.14.8-r0
     PkgName: python3-pyc
     PkgIdentifier:
       PURL: pkg:apk/alpine/python3-pyc@3.14.8-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 264f009a68490993
+      UID: e46287aff07cc345
     InstalledVersion: 3.14.8-r0
     FixedVersion: 3.14.10-r0
     Status: fixed
@@ -5050,6 +6950,7 @@
       photon: 2
       redhat: 2
       rocky: 2
+      ubuntu: 2
     CVSS:
       bitnami:
         V40Vector: CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N
@@ -5060,6 +6961,7 @@
     References:
     - https://access.redhat.com/errata/RHSA-2026:99691
     - https://access.redhat.com/security/cve/CVE-2026-114583
+    - https://advisory.echohq.com/cve/cve-2026-114583
     - https://bugzilla.redhat.com/2559388
     - https://bugzilla.redhat.com/2563615
     - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
@@ -5071,6 +6973,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
     - https://errata.almalinux.org/8/ALSA-2026-99691.html
     - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://github.com/cveproject/cvelistv5/tree/main/cves/2026/114xxx/cve-2026-114583.json
+    - https://github.com/python/cpython
     - https://github.com/python/cpython/commit/04d8fca7da2cf3ebc0881fec8a53a1330c3b665d
     - https://github.com/python/cpython/commit/0901ad4ffb22605f12b705d1c1197f0a01f0ba0b
     - https://github.com/python/cpython/commit/bc93f8ad4c4a0f92d184ec8fccc8ff8a651dcec2
@@ -5079,10 +6983,16 @@
     - https://github.com/python/cpython/commit/f4401da82e2baec5dab06cf070fbca77d53220f0
     - https://github.com/python/cpython/issues/160097
     - https://github.com/python/cpython/pull/160098
+    - https://github.com/python/cpython/pull/160341
+    - https://github.com/python/cpython/pull/160343
     - https://linux.oracle.com/cve/CVE-2026-114583.html
     - https://linux.oracle.com/errata/ELSA-2026-99691.html
     - https://mail.python.org/archives/list/security-announce@python.org/thread/43JOWPRAV5DI3VZ4FUEUAZOHCATXXOCK/
+    - https://mail.python.org/archives/list/security-announce@python.org/thread/43jowprav5di3vz4fueuazohcatxxock
     - https://nvd.nist.gov/vuln/detail/CVE-2026-114583
+    - https://nvd.nist.gov/vuln/detail/cve-2026-114583
+    - https://security-tracker.debian.org/tracker/cve-2026-114583
+    - https://security.alpinelinux.org/vuln/cve-2026-114583
     - https://www.cve.org/CVERecord?id=CVE-2026-114583
     PublishedDate: '2026-10-22T21:17:16.543Z'
     LastModifiedDate: '2026-11-02T13:17:35.597Z'
@@ -5091,7 +7001,7 @@
     PkgName: python3-pyc
     PkgIdentifier:
       PURL: pkg:apk/alpine/python3-pyc@3.14.8-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 264f009a68490993
+      UID: e46287aff07cc345
     InstalledVersion: 3.14.8-r0
     FixedVersion: 3.14.10-r0
     Status: fixed
@@ -5118,6 +7028,7 @@
       photon: 3
       redhat: 2
       rocky: 2
+      ubuntu: 2
     CVSS:
       bitnami:
         V40Vector: CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H
@@ -5157,6 +7068,7 @@
     - https://linux.oracle.com/errata/ELSA-2026-98533.html
     - https://mail.python.org/archives/list/security-announce@python.org/thread/FNAJMZV6XQYLVPABNINDMF3VF66AYLW4/
     - https://nvd.nist.gov/vuln/detail/CVE-2026-115557
+    - https://ubuntu.com/security/notices/USN-9293-1
     - https://www.cve.org/CVERecord?id=CVE-2026-115557
     PublishedDate: '2026-10-24T15:17:33.6Z'
     LastModifiedDate: '2026-11-02T15:17:15Z'
@@ -5165,7 +7077,7 @@
     PkgName: python3-pyc
     PkgIdentifier:
       PURL: pkg:apk/alpine/python3-pyc@3.14.8-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 264f009a68490993
+      UID: e46287aff07cc345
     InstalledVersion: 3.14.8-r0
     FixedVersion: 3.14.9-r2
     Status: fixed
@@ -5201,6 +7113,7 @@
         V3Score: 6.3
     References:
     - http://www.openwall.com/lists/oss-security/2026/09/29/40
+    - https://access.redhat.com/errata/RHSA-2026:85239
     - https://access.redhat.com/errata/RHSA-2026:89742
     - https://access.redhat.com/security/cve/CVE-2026-12345
     - https://bugzilla.redhat.com/2543492
@@ -5213,16 +7126,19 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19445
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19553
-    - https://errata.almalinux.org/9/ALSA-2026-89742.html
+    - https://errata.almalinux.org/8/ALSA-2026-85239.html
     - https://errata.rockylinux.org/RLSA-2026:89742
     - https://github.com/python/cpython/commit/0478b52788117db4b831b3efd648f56b777628aa
     - https://github.com/python/cpython/commit/06ef3d43fdaf4da97af12fa694b4886092c4b970
     - https://github.com/python/cpython/commit/458e7134a5af7f86aee9d21b51cf499b41aa4420
     - https://github.com/python/cpython/commit/58ed0259cae509a19138795df302fe60b544dc74
     - https://github.com/python/cpython/commit/5c20517a4fc56683efe63a7751020db9573f538d
+    - https://github.com/python/cpython/commit/8fa0152f7dbd65b6341a7b00a56227127dc2ec99
     - https://github.com/python/cpython/commit/aa17c688d2c160969f2c8963f4454cdd139808e7
+    - https://github.com/python/cpython/commit/ac0487e42060a39ce648e40f0a63e37391b2d816
     - https://github.com/python/cpython/commit/c39b52d00b42200aaadff679e2fe3f1006d57c58
     - https://github.com/python/cpython/commit/e1f3590f155c6d66007e958c98c9d69316551993
+    - https://github.com/python/cpython/commit/e82a65ade532d4204e9c507e462dbcce8815fb93
     - https://github.com/python/cpython/issues/157579
     - https://github.com/python/cpython/pull/157580
     - https://linux.oracle.com/cve/CVE-2026-12345.html
@@ -5230,13 +7146,13 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-12345
     - https://www.cve.org/CVERecord?id=CVE-2026-12345
     PublishedDate: '2026-09-29T18:17:14.707Z'
-    LastModifiedDate: '2026-11-19T01:16:48.603Z'
+    LastModifiedDate: '2026-12-01T01:17:09.857Z'
   - VulnerabilityID: CVE-2026-114583
     PkgID: python3-pycache-pyc0@3.14.8-r0
     PkgName: python3-pycache-pyc0
     PkgIdentifier:
       PURL: pkg:apk/alpine/python3-pycache-pyc0@3.14.8-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: ee5752011416038f
+      UID: ada12408a183761f
     InstalledVersion: 3.14.8-r0
     FixedVersion: 3.14.10-r0
     Status: fixed
@@ -5266,6 +7182,7 @@
       photon: 2
       redhat: 2
       rocky: 2
+      ubuntu: 2
     CVSS:
       bitnami:
         V40Vector: CVSS:4.0/AV:L/AC:L/AT:N/PR:N/UI:N/VC:N/VI:H/VA:N/SC:N/SI:N/SA:N
@@ -5276,6 +7193,7 @@
     References:
     - https://access.redhat.com/errata/RHSA-2026:99691
     - https://access.redhat.com/security/cve/CVE-2026-114583
+    - https://advisory.echohq.com/cve/cve-2026-114583
     - https://bugzilla.redhat.com/2559388
     - https://bugzilla.redhat.com/2563615
     - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
@@ -5287,6 +7205,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
     - https://errata.almalinux.org/8/ALSA-2026-99691.html
     - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://github.com/cveproject/cvelistv5/tree/main/cves/2026/114xxx/cve-2026-114583.json
+    - https://github.com/python/cpython
     - https://github.com/python/cpython/commit/04d8fca7da2cf3ebc0881fec8a53a1330c3b665d
     - https://github.com/python/cpython/commit/0901ad4ffb22605f12b705d1c1197f0a01f0ba0b
     - https://github.com/python/cpython/commit/bc93f8ad4c4a0f92d184ec8fccc8ff8a651dcec2
@@ -5295,10 +7215,16 @@
     - https://github.com/python/cpython/commit/f4401da82e2baec5dab06cf070fbca77d53220f0
     - https://github.com/python/cpython/issues/160097
     - https://github.com/python/cpython/pull/160098
+    - https://github.com/python/cpython/pull/160341
+    - https://github.com/python/cpython/pull/160343
     - https://linux.oracle.com/cve/CVE-2026-114583.html
     - https://linux.oracle.com/errata/ELSA-2026-99691.html
     - https://mail.python.org/archives/list/security-announce@python.org/thread/43JOWPRAV5DI3VZ4FUEUAZOHCATXXOCK/
+    - https://mail.python.org/archives/list/security-announce@python.org/thread/43jowprav5di3vz4fueuazohcatxxock
     - https://nvd.nist.gov/vuln/detail/CVE-2026-114583
+    - https://nvd.nist.gov/vuln/detail/cve-2026-114583
+    - https://security-tracker.debian.org/tracker/cve-2026-114583
+    - https://security.alpinelinux.org/vuln/cve-2026-114583
     - https://www.cve.org/CVERecord?id=CVE-2026-114583
     PublishedDate: '2026-10-22T21:17:16.543Z'
     LastModifiedDate: '2026-11-02T13:17:35.597Z'
@@ -5307,7 +7233,7 @@
     PkgName: python3-pycache-pyc0
     PkgIdentifier:
       PURL: pkg:apk/alpine/python3-pycache-pyc0@3.14.8-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: ee5752011416038f
+      UID: ada12408a183761f
     InstalledVersion: 3.14.8-r0
     FixedVersion: 3.14.10-r0
     Status: fixed
@@ -5334,6 +7260,7 @@
       photon: 3
       redhat: 2
       rocky: 2
+      ubuntu: 2
     CVSS:
       bitnami:
         V40Vector: CVSS:4.0/AV:N/AC:L/AT:N/PR:N/UI:P/VC:H/VI:H/VA:H/SC:H/SI:H/SA:H
@@ -5373,6 +7300,7 @@
     - https://linux.oracle.com/errata/ELSA-2026-98533.html
     - https://mail.python.org/archives/list/security-announce@python.org/thread/FNAJMZV6XQYLVPABNINDMF3VF66AYLW4/
     - https://nvd.nist.gov/vuln/detail/CVE-2026-115557
+    - https://ubuntu.com/security/notices/USN-9293-1
     - https://www.cve.org/CVERecord?id=CVE-2026-115557
     PublishedDate: '2026-10-24T15:17:33.6Z'
     LastModifiedDate: '2026-11-02T15:17:15Z'
@@ -5381,7 +7309,7 @@
     PkgName: python3-pycache-pyc0
     PkgIdentifier:
       PURL: pkg:apk/alpine/python3-pycache-pyc0@3.14.8-r0?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: ee5752011416038f
+      UID: ada12408a183761f
     InstalledVersion: 3.14.8-r0
     FixedVersion: 3.14.9-r2
     Status: fixed
@@ -5417,6 +7345,7 @@
         V3Score: 6.3
     References:
     - http://www.openwall.com/lists/oss-security/2026/09/29/40
+    - https://access.redhat.com/errata/RHSA-2026:85239
     - https://access.redhat.com/errata/RHSA-2026:89742
     - https://access.redhat.com/security/cve/CVE-2026-12345
     - https://bugzilla.redhat.com/2543492
@@ -5429,16 +7358,19 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19445
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19553
-    - https://errata.almalinux.org/9/ALSA-2026-89742.html
+    - https://errata.almalinux.org/8/ALSA-2026-85239.html
     - https://errata.rockylinux.org/RLSA-2026:89742
     - https://github.com/python/cpython/commit/0478b52788117db4b831b3efd648f56b777628aa
     - https://github.com/python/cpython/commit/06ef3d43fdaf4da97af12fa694b4886092c4b970
     - https://github.com/python/cpython/commit/458e7134a5af7f86aee9d21b51cf499b41aa4420
     - https://github.com/python/cpython/commit/58ed0259cae509a19138795df302fe60b544dc74
     - https://github.com/python/cpython/commit/5c20517a4fc56683efe63a7751020db9573f538d
+    - https://github.com/python/cpython/commit/8fa0152f7dbd65b6341a7b00a56227127dc2ec99
     - https://github.com/python/cpython/commit/aa17c688d2c160969f2c8963f4454cdd139808e7
+    - https://github.com/python/cpython/commit/ac0487e42060a39ce648e40f0a63e37391b2d816
     - https://github.com/python/cpython/commit/c39b52d00b42200aaadff679e2fe3f1006d57c58
     - https://github.com/python/cpython/commit/e1f3590f155c6d66007e958c98c9d69316551993
+    - https://github.com/python/cpython/commit/e82a65ade532d4204e9c507e462dbcce8815fb93
     - https://github.com/python/cpython/issues/157579
     - https://github.com/python/cpython/pull/157580
     - https://linux.oracle.com/cve/CVE-2026-12345.html
@@ -5446,13 +7378,52 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-12345
     - https://www.cve.org/CVERecord?id=CVE-2026-12345
     PublishedDate: '2026-09-29T18:17:14.707Z'
-    LastModifiedDate: '2026-11-19T01:16:48.603Z'
+    LastModifiedDate: '2026-12-01T01:17:09.857Z'
+  - VulnerabilityID: CVE-2026-140044
+    PkgID: ssl_client@1.38.0-r7
+    PkgName: ssl_client
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/ssl_client@1.38.0-r7?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: 207fcb95ac5d81d1
+    InstalledVersion: 1.38.0-r7
+    FixedVersion: 1.38.0-r9
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-140044
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:4be9ca77e392fd621e2cebad4e914463c755a96007510c181babc778ed2f04f8
+    Title: 'busybox: BusyBox: Information disclosure via unconfigured HTTP daemon document root'
+    Description: Alpine Linux busybox-extras-openrc 1.38.0-r8 starts BusyBox httpd without an explicit document root or reduced-privilege user when HTTPD_OPTS is unset. In the validated standard OpenRC boot path, the service runs as UID/GID 0 with / as its working directory and listens on port 80. Because BusyBox uses its current directory as the default HTTP home, an unauthenticated network client can retrieve URL-addressable files and special filesystem objects that the root process can open.
+    Severity: HIGH
+    CweIDs:
+    - CWE-552
+    VendorSeverity:
+      redhat: 3
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N
+        V3Score: 7.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-140044
+    - https://fluidattacks.com/advisories/pulp
+    - https://gitlab.alpinelinux.org/alpine/aports/-/blob/06463674236653aa3ba0795479b04675c29e668c/main/busybox/httpd.initd
+    - https://gitlab.alpinelinux.org/alpine/aports/-/commit/670c4c332e98ff2e88db95867c088c82161d1cf5
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-140044
+    - https://pkgs.alpinelinux.org/package/edge/main/x86_64/busybox-extras-openrc
+    - https://www.cve.org/CVERecord?id=CVE-2026-140044
+    PublishedDate: '2026-12-01T18:17:26.577Z'
+    LastModifiedDate: '2026-12-01T22:17:59.123Z'
   - VulnerabilityID: CVE-2026-4738
     PkgID: zlib@1.3.2-r1
     PkgName: zlib
     PkgIdentifier:
       PURL: pkg:apk/alpine/zlib@1.3.2-r1?arch=x86_64&distro=3.25.0_alpha20260805
-      UID: 4d4212c9cc5778eb
+      UID: 3169599ef260190d
     InstalledVersion: 1.3.2-r1
     FixedVersion: 1.4-r0
     Status: fixed
@@ -5488,6 +7459,7 @@
     - https://github.com/OSGeo/gdal/pull/12244
     - https://github.com/advisories/GHSA-hp6p-5qh5-w9fj
     - https://nvd.nist.gov/vuln/detail/CVE-2026-4738
+    - https://ubuntu.com/security/notices/USN-9224-1
     - https://www.cve.org/CVERecord?id=CVE-2026-4738
     PublishedDate: '2026-03-24T04:17:29Z'
     LastModifiedDate: '2026-06-17T10:57:09.03Z'
