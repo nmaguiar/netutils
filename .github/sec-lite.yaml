@@ -216,8 +216,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
     References:
-    - https://access.redhat.com/errata/RHSA-2026:104755
-    - https://access.redhat.com/errata/RHSA-2026:99715
+    - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/security/cve/CVE-2026-107364
     - https://bugzilla.redhat.com/2478440
     - https://bugzilla.redhat.com/2478445
@@ -252,12 +251,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -275,9 +276,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.almalinux.org/10/ALSA-2026-99624.html
+    - https://errata.rockylinux.org/RLSA-2026:99624
     - https://linux.oracle.com/cve/CVE-2026-107364.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/000212.html
@@ -336,6 +336,7 @@
     - https://access.redhat.com/errata/RHSA-2026:109647
     - https://access.redhat.com/errata/RHSA-2026:110509
     - https://access.redhat.com/errata/RHSA-2026:110511
+    - https://access.redhat.com/errata/RHSA-2026:111862
     - https://access.redhat.com/errata/RHSA-2026:97811
     - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99625
@@ -375,12 +376,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -398,9 +401,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.almalinux.org/10/ALSA-2026-99624.html
+    - https://errata.rockylinux.org/RLSA-2026:99624
     - https://linux.oracle.com/cve/CVE-2026-112315.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-112315
@@ -408,7 +410,7 @@
     - https://ubuntu.com/security/notices/USN-9591-1
     - https://www.cve.org/CVERecord?id=CVE-2026-112315
     PublishedDate: '2026-11-09T19:16:40.077Z'
-    LastModifiedDate: '2026-12-08T11:17:29.907Z'
+    LastModifiedDate: '2026-12-10T05:19:22.247Z'
   - VulnerabilityID: CVE-2026-112316
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
@@ -460,6 +462,7 @@
     - https://access.redhat.com/errata/RHSA-2026:109647
     - https://access.redhat.com/errata/RHSA-2026:110509
     - https://access.redhat.com/errata/RHSA-2026:110511
+    - https://access.redhat.com/errata/RHSA-2026:111862
     - https://access.redhat.com/errata/RHSA-2026:97811
     - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99625
@@ -499,12 +502,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -522,9 +527,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.almalinux.org/10/ALSA-2026-99624.html
+    - https://errata.rockylinux.org/RLSA-2026:99624
     - https://linux.oracle.com/cve/CVE-2026-112316.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-112316
@@ -532,7 +536,7 @@
     - https://ubuntu.com/security/notices/USN-9591-1
     - https://www.cve.org/CVERecord?id=CVE-2026-112316
     PublishedDate: '2026-11-09T19:16:40.243Z'
-    LastModifiedDate: '2026-12-08T11:17:30.207Z'
+    LastModifiedDate: '2026-12-10T05:19:22.773Z'
   - VulnerabilityID: CVE-2026-112317
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
@@ -584,6 +588,7 @@
     - https://access.redhat.com/errata/RHSA-2026:109647
     - https://access.redhat.com/errata/RHSA-2026:110509
     - https://access.redhat.com/errata/RHSA-2026:110511
+    - https://access.redhat.com/errata/RHSA-2026:111862
     - https://access.redhat.com/errata/RHSA-2026:97811
     - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99625
@@ -623,12 +628,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -646,9 +653,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.almalinux.org/10/ALSA-2026-99624.html
+    - https://errata.rockylinux.org/RLSA-2026:99624
     - https://linux.oracle.com/cve/CVE-2026-112317.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-112317
@@ -656,7 +662,7 @@
     - https://ubuntu.com/security/notices/USN-9591-1
     - https://www.cve.org/CVERecord?id=CVE-2026-112317
     PublishedDate: '2026-11-09T19:16:40.407Z'
-    LastModifiedDate: '2026-12-08T11:17:30.503Z'
+    LastModifiedDate: '2026-12-10T05:19:23.12Z'
   - VulnerabilityID: CVE-2026-112318
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
@@ -708,6 +714,7 @@
     - https://access.redhat.com/errata/RHSA-2026:109647
     - https://access.redhat.com/errata/RHSA-2026:110509
     - https://access.redhat.com/errata/RHSA-2026:110511
+    - https://access.redhat.com/errata/RHSA-2026:111862
     - https://access.redhat.com/errata/RHSA-2026:97811
     - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99625
@@ -747,12 +754,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -770,9 +779,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.almalinux.org/10/ALSA-2026-99624.html
+    - https://errata.rockylinux.org/RLSA-2026:99624
     - https://linux.oracle.com/cve/CVE-2026-112318.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-112318
@@ -780,7 +788,7 @@
     - https://ubuntu.com/security/notices/USN-9591-1
     - https://www.cve.org/CVERecord?id=CVE-2026-112318
     PublishedDate: '2026-11-09T19:16:40.56Z'
-    LastModifiedDate: '2026-12-08T11:17:30.793Z'
+    LastModifiedDate: '2026-12-10T05:19:23.473Z'
   - VulnerabilityID: CVE-2026-112319
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
@@ -833,6 +841,7 @@
     - https://access.redhat.com/errata/RHSA-2026:109647
     - https://access.redhat.com/errata/RHSA-2026:110509
     - https://access.redhat.com/errata/RHSA-2026:110511
+    - https://access.redhat.com/errata/RHSA-2026:111862
     - https://access.redhat.com/errata/RHSA-2026:97811
     - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99625
@@ -872,12 +881,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -895,9 +906,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.almalinux.org/10/ALSA-2026-99624.html
+    - https://errata.rockylinux.org/RLSA-2026:99624
     - https://linux.oracle.com/cve/CVE-2026-112319.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-112319
@@ -905,7 +915,7 @@
     - https://ubuntu.com/security/notices/USN-9591-1
     - https://www.cve.org/CVERecord?id=CVE-2026-112319
     PublishedDate: '2026-11-09T19:16:40.727Z'
-    LastModifiedDate: '2026-12-08T11:17:31.083Z'
+    LastModifiedDate: '2026-12-10T05:19:24.773Z'
   - VulnerabilityID: CVE-2026-112320
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
@@ -958,6 +968,7 @@
     - https://access.redhat.com/errata/RHSA-2026:109647
     - https://access.redhat.com/errata/RHSA-2026:110509
     - https://access.redhat.com/errata/RHSA-2026:110511
+    - https://access.redhat.com/errata/RHSA-2026:111862
     - https://access.redhat.com/errata/RHSA-2026:97811
     - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99625
@@ -997,12 +1008,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -1020,9 +1033,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.almalinux.org/10/ALSA-2026-99624.html
+    - https://errata.rockylinux.org/RLSA-2026:99624
     - https://linux.oracle.com/cve/CVE-2026-112320.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-112320
@@ -1030,7 +1042,7 @@
     - https://ubuntu.com/security/notices/USN-9591-1
     - https://www.cve.org/CVERecord?id=CVE-2026-112320
     PublishedDate: '2026-11-09T19:16:40.887Z'
-    LastModifiedDate: '2026-12-08T11:17:31.38Z'
+    LastModifiedDate: '2026-12-10T05:19:25.45Z'
   - VulnerabilityID: CVE-2026-112321
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
@@ -1084,6 +1096,7 @@
     - https://access.redhat.com/errata/RHSA-2026:109647
     - https://access.redhat.com/errata/RHSA-2026:110509
     - https://access.redhat.com/errata/RHSA-2026:110511
+    - https://access.redhat.com/errata/RHSA-2026:111862
     - https://access.redhat.com/errata/RHSA-2026:97811
     - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99625
@@ -1123,12 +1136,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -1146,9 +1161,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.almalinux.org/10/ALSA-2026-99624.html
+    - https://errata.rockylinux.org/RLSA-2026:99624
     - https://linux.oracle.com/cve/CVE-2026-112321.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-112321
@@ -1157,7 +1171,7 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-112321
     - security-tracker.debian.org/tracker/cve-2026-112321
     PublishedDate: '2026-11-09T19:16:41.05Z'
-    LastModifiedDate: '2026-12-08T11:17:31.673Z'
+    LastModifiedDate: '2026-12-10T05:19:25.773Z'
   - VulnerabilityID: CVE-2026-112322
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
@@ -1212,6 +1226,7 @@
     - https://access.redhat.com/errata/RHSA-2026:109647
     - https://access.redhat.com/errata/RHSA-2026:110509
     - https://access.redhat.com/errata/RHSA-2026:110511
+    - https://access.redhat.com/errata/RHSA-2026:111862
     - https://access.redhat.com/errata/RHSA-2026:97811
     - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99625
@@ -1251,12 +1266,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -1274,9 +1291,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.almalinux.org/10/ALSA-2026-99624.html
+    - https://errata.rockylinux.org/RLSA-2026:99624
     - https://linux.oracle.com/cve/CVE-2026-112322.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-112322
@@ -1285,7 +1301,7 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-112322
     - security-tracker.debian.org/tracker/cve-2026-112322
     PublishedDate: '2026-11-09T19:16:41.207Z'
-    LastModifiedDate: '2026-12-08T11:17:32Z'
+    LastModifiedDate: '2026-12-10T05:19:26.87Z'
   - VulnerabilityID: CVE-2026-112323
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
@@ -1340,6 +1356,7 @@
     - https://access.redhat.com/errata/RHSA-2026:109647
     - https://access.redhat.com/errata/RHSA-2026:110509
     - https://access.redhat.com/errata/RHSA-2026:110511
+    - https://access.redhat.com/errata/RHSA-2026:111862
     - https://access.redhat.com/errata/RHSA-2026:97811
     - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99625
@@ -1379,12 +1396,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -1402,9 +1421,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.almalinux.org/10/ALSA-2026-99624.html
+    - https://errata.rockylinux.org/RLSA-2026:99624
     - https://linux.oracle.com/cve/CVE-2026-112323.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-112323
@@ -1413,7 +1431,7 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-112323
     - security-tracker.debian.org/tracker/cve-2026-112323
     PublishedDate: '2026-11-09T19:16:41.36Z'
-    LastModifiedDate: '2026-12-08T11:17:32.3Z'
+    LastModifiedDate: '2026-12-10T05:19:27.483Z'
   - VulnerabilityID: CVE-2026-118380
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
@@ -1446,8 +1464,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N
         V3Score: 7.4
     References:
-    - https://access.redhat.com/errata/RHSA-2026:104755
-    - https://access.redhat.com/errata/RHSA-2026:99715
+    - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/security/cve/CVE-2026-118380
     - https://bugzilla.redhat.com/2478440
     - https://bugzilla.redhat.com/2478445
@@ -1482,12 +1499,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -1505,9 +1524,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.almalinux.org/10/ALSA-2026-99624.html
+    - https://errata.rockylinux.org/RLSA-2026:99624
     - https://linux.oracle.com/cve/CVE-2026-118380.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/000212.html
@@ -1569,6 +1587,7 @@
     - https://access.redhat.com/errata/RHSA-2026:109647
     - https://access.redhat.com/errata/RHSA-2026:110509
     - https://access.redhat.com/errata/RHSA-2026:110511
+    - https://access.redhat.com/errata/RHSA-2026:111862
     - https://access.redhat.com/errata/RHSA-2026:97811
     - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99625
@@ -1608,12 +1627,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -1631,9 +1652,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.almalinux.org/10/ALSA-2026-99624.html
+    - https://errata.rockylinux.org/RLSA-2026:99624
     - https://linux.oracle.com/cve/CVE-2026-119079.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-119079
@@ -1642,7 +1662,7 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-119079
     - security-tracker.debian.org/tracker/cve-2026-119079
     PublishedDate: '2026-11-09T19:16:43.023Z'
-    LastModifiedDate: '2026-12-08T11:17:34.13Z'
+    LastModifiedDate: '2026-12-10T05:19:28.183Z'
   - VulnerabilityID: CVE-2026-40355
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
@@ -1689,8 +1709,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 5.9
     References:
-    - https://access.redhat.com/errata/RHSA-2026:16799
-    - https://access.redhat.com/errata/RHSA-2026:19357
+    - https://access.redhat.com/errata/RHSA-2026:19145
     - https://access.redhat.com/security/cve/CVE-2026-40355
     - https://bugzilla.redhat.com/2463368
     - https://bugzilla.redhat.com/2463370
@@ -1703,8 +1722,8 @@
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-40355
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-40356
-    - https://errata.almalinux.org/9/ALSA-2026-19357.html
-    - https://errata.rockylinux.org/RLSA-2026:16799
+    - https://errata.almalinux.org/10/ALSA-2026-19145.html
+    - https://errata.rockylinux.org/RLSA-2026:19145
     - https://github.com/advisories/GHSA-8qgv-wm66-hrmc
     - https://github.com/krb5/krb5/commit/2e75f0d9362fb979f5fc92829431a590a130929f
     - https://linux.oracle.com/cve/CVE-2026-40355.html
@@ -1762,8 +1781,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 5.9
     References:
-    - https://access.redhat.com/errata/RHSA-2026:16799
-    - https://access.redhat.com/errata/RHSA-2026:19357
+    - https://access.redhat.com/errata/RHSA-2026:19145
     - https://access.redhat.com/security/cve/CVE-2026-40356
     - https://bugzilla.redhat.com/2463368
     - https://bugzilla.redhat.com/2463370
@@ -1773,8 +1791,8 @@
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-40355
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-40356
-    - https://errata.almalinux.org/9/ALSA-2026-19357.html
-    - https://errata.rockylinux.org/RLSA-2026:16799
+    - https://errata.almalinux.org/10/ALSA-2026-19145.html
+    - https://errata.rockylinux.org/RLSA-2026:19145
     - https://github.com/advisories/GHSA-f7p3-6rhj-p7jv
     - https://github.com/krb5/krb5/commit/2e75f0d9362fb979f5fc92829431a590a130929f
     - https://linux.oracle.com/cve/CVE-2026-40356.html
@@ -1819,8 +1837,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N
         V3Score: 8.1
     References:
-    - https://access.redhat.com/errata/RHSA-2026:104755
-    - https://access.redhat.com/errata/RHSA-2026:99715
+    - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/security/cve/CVE-2026-71199
     - https://bugzilla.redhat.com/2478440
     - https://bugzilla.redhat.com/2478445
@@ -1855,12 +1872,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -1878,9 +1897,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.almalinux.org/10/ALSA-2026-99624.html
+    - https://errata.rockylinux.org/RLSA-2026:99624
     - https://linux.oracle.com/cve/CVE-2026-71199.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/000212.html
@@ -1921,8 +1939,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
     References:
-    - https://access.redhat.com/errata/RHSA-2026:104755
-    - https://access.redhat.com/errata/RHSA-2026:99715
+    - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/security/cve/CVE-2026-71200
     - https://bugzilla.redhat.com/2478440
     - https://bugzilla.redhat.com/2478445
@@ -1957,12 +1974,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -1980,9 +1999,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.almalinux.org/10/ALSA-2026-99624.html
+    - https://errata.rockylinux.org/RLSA-2026:99624
     - https://linux.oracle.com/cve/CVE-2026-71200.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/000212.html
@@ -2026,7 +2044,6 @@
         V3Score: 4.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:99624
-    - https://access.redhat.com/errata/RHSA-2026:99715
     - https://access.redhat.com/security/cve/CVE-2026-107708
     - https://bugzilla.redhat.com/2478440
     - https://bugzilla.redhat.com/2478445
@@ -2086,7 +2103,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
+    - https://errata.almalinux.org/10/ALSA-2026-99624.html
     - https://errata.rockylinux.org/RLSA-2026:99624
     - https://github.com/krb5/krb5
     - https://github.com/krb5/krb5/blob/krb5-1.22.2-final/src/kdc/kdc_util.c#L639-L676
@@ -2137,8 +2154,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H
         V3Score: 6.5
     References:
-    - https://access.redhat.com/errata/RHSA-2026:104755
-    - https://access.redhat.com/errata/RHSA-2026:99715
+    - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/security/cve/CVE-2026-107778
     - https://bugzilla.redhat.com/2478440
     - https://bugzilla.redhat.com/2478445
@@ -2173,12 +2189,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -2196,14 +2214,13 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
+    - https://errata.almalinux.org/10/ALSA-2026-99624.html
+    - https://errata.rockylinux.org/RLSA-2026:99624
     - https://github.com/krb5/krb5
     - https://github.com/krb5/krb5/blob/krb5-1.22.2-final/src/lib/krb5/krb/rd_cred.c#L77-L112
     - https://github.com/krb5/krb5/commit/48afa9abb89ab2176bb20624d87d010b9984fc08
     - https://github.com/krb5/krb5/commit/62196e2b269159a5465f5b8d0ed7cf6f29c3282a
     - https://github.com/krb5/krb5/pull/1511
-    - https://issues.redhat.com/browse/RHEL-142575
     - https://linux.oracle.com/cve/CVE-2026-107778.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107778
@@ -2244,8 +2261,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:L
         V3Score: 6.7
     References:
-    - https://access.redhat.com/errata/RHSA-2026:104755
-    - https://access.redhat.com/errata/RHSA-2026:99715
+    - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/security/cve/CVE-2026-107884
     - https://bugzilla.redhat.com/2478440
     - https://bugzilla.redhat.com/2478445
@@ -2280,12 +2296,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -2303,9 +2321,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.almalinux.org/10/ALSA-2026-99624.html
+    - https://errata.rockylinux.org/RLSA-2026:99624
     - https://linux.oracle.com/cve/CVE-2026-107884.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/000212.html
@@ -2345,8 +2362,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:N
         V3Score: 4.2
     References:
-    - https://access.redhat.com/errata/RHSA-2026:104755
-    - https://access.redhat.com/errata/RHSA-2026:99715
+    - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/security/cve/CVE-2026-111423
     - https://bugzilla.redhat.com/2478440
     - https://bugzilla.redhat.com/2478445
@@ -2381,12 +2397,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -2404,9 +2422,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.almalinux.org/10/ALSA-2026-99624.html
+    - https://errata.rockylinux.org/RLSA-2026:99624
     - https://linux.oracle.com/cve/CVE-2026-111423.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/000212.html
@@ -2465,6 +2482,7 @@
     - https://access.redhat.com/errata/RHSA-2026:109647
     - https://access.redhat.com/errata/RHSA-2026:110509
     - https://access.redhat.com/errata/RHSA-2026:110511
+    - https://access.redhat.com/errata/RHSA-2026:111862
     - https://access.redhat.com/errata/RHSA-2026:97811
     - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99625
@@ -2504,12 +2522,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -2527,9 +2547,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-119079
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
-    - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.almalinux.org/10/ALSA-2026-99624.html
+    - https://errata.rockylinux.org/RLSA-2026:99624
     - https://linux.oracle.com/cve/CVE-2026-112314.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-112314
@@ -2537,7 +2556,7 @@
     - https://ubuntu.com/security/notices/USN-9591-1
     - https://www.cve.org/CVERecord?id=CVE-2026-112314
     PublishedDate: '2026-11-09T19:16:39.867Z'
-    LastModifiedDate: '2026-12-08T11:17:28.117Z'
+    LastModifiedDate: '2026-12-10T07:17:57.72Z'
   - VulnerabilityID: CVE-2026-107494
     PkgID: libcrypto3@3.5.9-r0
     PkgName: libcrypto3
@@ -3536,8 +3555,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 5.9
     References:
-    - https://access.redhat.com/errata/RHSA-2026:100671
-    - https://access.redhat.com/errata/RHSA-2026:100679
+    - https://access.redhat.com/errata/RHSA-2026:100681
     - https://access.redhat.com/security/cve/CVE-2026-113351
     - https://advisory.echohq.com/cve/cve-2026-113351
     - https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1151840
@@ -3554,8 +3572,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-117610
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-118370
     - https://docs.bell-sw.com/security/cves/cve-2026-113351
-    - https://errata.almalinux.org/9/ALSA-2026-100679.html
-    - https://errata.rockylinux.org/RLSA-2026:100671
+    - https://errata.almalinux.org/10/ALSA-2026-100681.html
+    - https://errata.rockylinux.org/RLSA-2026:100681
     - https://github.com/cveproject/cvelistv5/tree/main/cves/2026/113xxx/cve-2026-113351.json
     - https://github.com/libexpat/libexpat
     - https://github.com/libexpat/libexpat/blob/a76b1174c1ea52abb639a4c69d52b630a8a106a2/expat/lib/xmlparse.c#L1560
@@ -3616,34 +3634,87 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
     References:
-    - https://access.redhat.com/errata/RHSA-2026:100671
-    - https://access.redhat.com/errata/RHSA-2026:106200
+    - https://access.redhat.com/errata/RHSA-2026:100681
+    - https://access.redhat.com/errata/RHSA-2026:106862
     - https://access.redhat.com/security/cve/CVE-2026-115506
     - https://bugzilla.redhat.com/2559312
     - https://bugzilla.redhat.com/2562538
     - https://bugzilla.redhat.com/2562544
+    - https://bugzilla.redhat.com/2583261
+    - https://bugzilla.redhat.com/2583262
+    - https://bugzilla.redhat.com/2583263
+    - https://bugzilla.redhat.com/2583264
+    - https://bugzilla.redhat.com/2583265
+    - https://bugzilla.redhat.com/2583268
+    - https://bugzilla.redhat.com/2583269
+    - https://bugzilla.redhat.com/2583272
     - https://bugzilla.redhat.com/2583276
     - https://bugzilla.redhat.com/2583278
     - https://bugzilla.redhat.com/2583280
+    - https://bugzilla.redhat.com/2583281
     - https://bugzilla.redhat.com/2583283
+    - https://bugzilla.redhat.com/2583284
+    - https://bugzilla.redhat.com/2583286
+    - https://bugzilla.redhat.com/2583287
+    - https://bugzilla.redhat.com/2583289
     - https://bugzilla.redhat.com/2583290
+    - https://bugzilla.redhat.com/2583291
+    - https://bugzilla.redhat.com/2583292
     - https://bugzilla.redhat.com/2583293
+    - https://bugzilla.redhat.com/2583294
+    - https://bugzilla.redhat.com/2583295
+    - https://bugzilla.redhat.com/2583297
+    - https://bugzilla.redhat.com/2583299
+    - https://bugzilla.redhat.com/2583301
     - https://bugzilla.redhat.com/2583302
+    - https://bugzilla.redhat.com/2583304
     - https://bugzilla.redhat.com/2583307
+    - https://bugzilla.redhat.com/2583309
+    - https://bugzilla.redhat.com/2583313
     - https://bugzilla.redhat.com/2583314
+    - https://bugzilla.redhat.com/2583317
+    - https://bugzilla.redhat.com/2583319
+    - https://bugzilla.redhat.com/2583320
+    - https://bugzilla.redhat.com/2583322
     - https://bugzilla.redhat.com/2583323
+    - https://bugzilla.redhat.com/2583324
+    - https://bugzilla.redhat.com/2583325
+    - https://bugzilla.redhat.com/2583326
     - https://bugzilla.redhat.com/2583327
+    - https://bugzilla.redhat.com/2583329
     - https://bugzilla.redhat.com/2583331
     - https://bugzilla.redhat.com/2583332
+    - https://bugzilla.redhat.com/2583334
+    - https://bugzilla.redhat.com/2583335
+    - https://bugzilla.redhat.com/2583337
+    - https://bugzilla.redhat.com/2583338
     - https://bugzilla.redhat.com/2583339
     - https://bugzilla.redhat.com/2583340
+    - https://bugzilla.redhat.com/2583341
+    - https://bugzilla.redhat.com/2583342
+    - https://bugzilla.redhat.com/2583344
+    - https://bugzilla.redhat.com/2583345
+    - https://bugzilla.redhat.com/2583347
     - https://bugzilla.redhat.com/2583348
     - https://bugzilla.redhat.com/2583349
     - https://bugzilla.redhat.com/2583351
+    - https://bugzilla.redhat.com/2583353
+    - https://bugzilla.redhat.com/2583354
+    - https://bugzilla.redhat.com/2583355
+    - https://bugzilla.redhat.com/2583356
+    - https://bugzilla.redhat.com/2583358
+    - https://bugzilla.redhat.com/2583359
     - https://bugzilla.redhat.com/2583361
+    - https://bugzilla.redhat.com/2583362
     - https://bugzilla.redhat.com/2583363
+    - https://bugzilla.redhat.com/2583364
     - https://bugzilla.redhat.com/2583365
+    - https://bugzilla.redhat.com/2583366
+    - https://bugzilla.redhat.com/2583367
     - https://bugzilla.redhat.com/2583368
+    - https://bugzilla.redhat.com/2583369
+    - https://bugzilla.redhat.com/2583370
+    - https://bugzilla.redhat.com/2583373
     - https://bugzilla.redhat.com/2583460
     - https://bugzilla.redhat.com/2583462
     - https://bugzilla.redhat.com/2583463
@@ -3659,8 +3730,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115506
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-117610
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-118370
-    - https://errata.almalinux.org/9/ALSA-2026-106200.html
-    - https://errata.rockylinux.org/RLSA-2026:100671
+    - https://errata.almalinux.org/10/ALSA-2026-106862.html
+    - https://errata.rockylinux.org/RLSA-2026:100681
     - https://github.com/hannob/lololol
     - https://github.com/libexpat/libexpat
     - https://github.com/libexpat/libexpat/issues/1160
@@ -3721,34 +3792,87 @@
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 5.9
     References:
-    - https://access.redhat.com/errata/RHSA-2026:100671
-    - https://access.redhat.com/errata/RHSA-2026:106200
+    - https://access.redhat.com/errata/RHSA-2026:100681
+    - https://access.redhat.com/errata/RHSA-2026:106862
     - https://access.redhat.com/security/cve/CVE-2026-117610
     - https://bugzilla.redhat.com/2559312
     - https://bugzilla.redhat.com/2562538
     - https://bugzilla.redhat.com/2562544
+    - https://bugzilla.redhat.com/2583261
+    - https://bugzilla.redhat.com/2583262
+    - https://bugzilla.redhat.com/2583263
+    - https://bugzilla.redhat.com/2583264
+    - https://bugzilla.redhat.com/2583265
+    - https://bugzilla.redhat.com/2583268
+    - https://bugzilla.redhat.com/2583269
+    - https://bugzilla.redhat.com/2583272
     - https://bugzilla.redhat.com/2583276
     - https://bugzilla.redhat.com/2583278
     - https://bugzilla.redhat.com/2583280
+    - https://bugzilla.redhat.com/2583281
     - https://bugzilla.redhat.com/2583283
+    - https://bugzilla.redhat.com/2583284
+    - https://bugzilla.redhat.com/2583286
+    - https://bugzilla.redhat.com/2583287
+    - https://bugzilla.redhat.com/2583289
     - https://bugzilla.redhat.com/2583290
+    - https://bugzilla.redhat.com/2583291
+    - https://bugzilla.redhat.com/2583292
     - https://bugzilla.redhat.com/2583293
+    - https://bugzilla.redhat.com/2583294
+    - https://bugzilla.redhat.com/2583295
+    - https://bugzilla.redhat.com/2583297
+    - https://bugzilla.redhat.com/2583299
+    - https://bugzilla.redhat.com/2583301
     - https://bugzilla.redhat.com/2583302
+    - https://bugzilla.redhat.com/2583304
     - https://bugzilla.redhat.com/2583307
+    - https://bugzilla.redhat.com/2583309
+    - https://bugzilla.redhat.com/2583313
     - https://bugzilla.redhat.com/2583314
+    - https://bugzilla.redhat.com/2583317
+    - https://bugzilla.redhat.com/2583319
+    - https://bugzilla.redhat.com/2583320
+    - https://bugzilla.redhat.com/2583322
     - https://bugzilla.redhat.com/2583323
+    - https://bugzilla.redhat.com/2583324
+    - https://bugzilla.redhat.com/2583325
+    - https://bugzilla.redhat.com/2583326
     - https://bugzilla.redhat.com/2583327
+    - https://bugzilla.redhat.com/2583329
     - https://bugzilla.redhat.com/2583331
     - https://bugzilla.redhat.com/2583332
+    - https://bugzilla.redhat.com/2583334
+    - https://bugzilla.redhat.com/2583335
+    - https://bugzilla.redhat.com/2583337
+    - https://bugzilla.redhat.com/2583338
     - https://bugzilla.redhat.com/2583339
     - https://bugzilla.redhat.com/2583340
+    - https://bugzilla.redhat.com/2583341
+    - https://bugzilla.redhat.com/2583342
+    - https://bugzilla.redhat.com/2583344
+    - https://bugzilla.redhat.com/2583345
+    - https://bugzilla.redhat.com/2583347
     - https://bugzilla.redhat.com/2583348
     - https://bugzilla.redhat.com/2583349
     - https://bugzilla.redhat.com/2583351
+    - https://bugzilla.redhat.com/2583353
+    - https://bugzilla.redhat.com/2583354
+    - https://bugzilla.redhat.com/2583355
+    - https://bugzilla.redhat.com/2583356
+    - https://bugzilla.redhat.com/2583358
+    - https://bugzilla.redhat.com/2583359
     - https://bugzilla.redhat.com/2583361
+    - https://bugzilla.redhat.com/2583362
     - https://bugzilla.redhat.com/2583363
+    - https://bugzilla.redhat.com/2583364
     - https://bugzilla.redhat.com/2583365
+    - https://bugzilla.redhat.com/2583366
+    - https://bugzilla.redhat.com/2583367
     - https://bugzilla.redhat.com/2583368
+    - https://bugzilla.redhat.com/2583369
+    - https://bugzilla.redhat.com/2583370
+    - https://bugzilla.redhat.com/2583373
     - https://bugzilla.redhat.com/2583460
     - https://bugzilla.redhat.com/2583462
     - https://bugzilla.redhat.com/2583463
@@ -3764,8 +3888,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115506
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-117610
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-118370
-    - https://errata.almalinux.org/9/ALSA-2026-106200.html
-    - https://errata.rockylinux.org/RLSA-2026:100671
+    - https://errata.almalinux.org/10/ALSA-2026-106862.html
+    - https://errata.rockylinux.org/RLSA-2026:100681
     - https://github.com/libexpat/libexpat
     - https://github.com/libexpat/libexpat/blob/a76b1174c1ea52abb639a4c69d52b630a8a106a2/expat/lib/xmlparse.c#L3468-L3510
     - https://github.com/libexpat/libexpat/commit/7b0d50e4b1d16fafd55876260701e04279a7489d
@@ -3828,34 +3952,87 @@
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 5.9
     References:
-    - https://access.redhat.com/errata/RHSA-2026:100671
-    - https://access.redhat.com/errata/RHSA-2026:106200
+    - https://access.redhat.com/errata/RHSA-2026:100681
+    - https://access.redhat.com/errata/RHSA-2026:106862
     - https://access.redhat.com/security/cve/CVE-2026-118370
     - https://bugzilla.redhat.com/2559312
     - https://bugzilla.redhat.com/2562538
     - https://bugzilla.redhat.com/2562544
+    - https://bugzilla.redhat.com/2583261
+    - https://bugzilla.redhat.com/2583262
+    - https://bugzilla.redhat.com/2583263
+    - https://bugzilla.redhat.com/2583264
+    - https://bugzilla.redhat.com/2583265
+    - https://bugzilla.redhat.com/2583268
+    - https://bugzilla.redhat.com/2583269
+    - https://bugzilla.redhat.com/2583272
     - https://bugzilla.redhat.com/2583276
     - https://bugzilla.redhat.com/2583278
     - https://bugzilla.redhat.com/2583280
+    - https://bugzilla.redhat.com/2583281
     - https://bugzilla.redhat.com/2583283
+    - https://bugzilla.redhat.com/2583284
+    - https://bugzilla.redhat.com/2583286
+    - https://bugzilla.redhat.com/2583287
+    - https://bugzilla.redhat.com/2583289
     - https://bugzilla.redhat.com/2583290
+    - https://bugzilla.redhat.com/2583291
+    - https://bugzilla.redhat.com/2583292
     - https://bugzilla.redhat.com/2583293
+    - https://bugzilla.redhat.com/2583294
+    - https://bugzilla.redhat.com/2583295
+    - https://bugzilla.redhat.com/2583297
+    - https://bugzilla.redhat.com/2583299
+    - https://bugzilla.redhat.com/2583301
     - https://bugzilla.redhat.com/2583302
+    - https://bugzilla.redhat.com/2583304
     - https://bugzilla.redhat.com/2583307
+    - https://bugzilla.redhat.com/2583309
+    - https://bugzilla.redhat.com/2583313
     - https://bugzilla.redhat.com/2583314
+    - https://bugzilla.redhat.com/2583317
+    - https://bugzilla.redhat.com/2583319
+    - https://bugzilla.redhat.com/2583320
+    - https://bugzilla.redhat.com/2583322
     - https://bugzilla.redhat.com/2583323
+    - https://bugzilla.redhat.com/2583324
+    - https://bugzilla.redhat.com/2583325
+    - https://bugzilla.redhat.com/2583326
     - https://bugzilla.redhat.com/2583327
+    - https://bugzilla.redhat.com/2583329
     - https://bugzilla.redhat.com/2583331
     - https://bugzilla.redhat.com/2583332
+    - https://bugzilla.redhat.com/2583334
+    - https://bugzilla.redhat.com/2583335
+    - https://bugzilla.redhat.com/2583337
+    - https://bugzilla.redhat.com/2583338
     - https://bugzilla.redhat.com/2583339
     - https://bugzilla.redhat.com/2583340
+    - https://bugzilla.redhat.com/2583341
+    - https://bugzilla.redhat.com/2583342
+    - https://bugzilla.redhat.com/2583344
+    - https://bugzilla.redhat.com/2583345
+    - https://bugzilla.redhat.com/2583347
     - https://bugzilla.redhat.com/2583348
     - https://bugzilla.redhat.com/2583349
     - https://bugzilla.redhat.com/2583351
+    - https://bugzilla.redhat.com/2583353
+    - https://bugzilla.redhat.com/2583354
+    - https://bugzilla.redhat.com/2583355
+    - https://bugzilla.redhat.com/2583356
+    - https://bugzilla.redhat.com/2583358
+    - https://bugzilla.redhat.com/2583359
     - https://bugzilla.redhat.com/2583361
+    - https://bugzilla.redhat.com/2583362
     - https://bugzilla.redhat.com/2583363
+    - https://bugzilla.redhat.com/2583364
     - https://bugzilla.redhat.com/2583365
+    - https://bugzilla.redhat.com/2583366
+    - https://bugzilla.redhat.com/2583367
     - https://bugzilla.redhat.com/2583368
+    - https://bugzilla.redhat.com/2583369
+    - https://bugzilla.redhat.com/2583370
+    - https://bugzilla.redhat.com/2583373
     - https://bugzilla.redhat.com/2583460
     - https://bugzilla.redhat.com/2583462
     - https://bugzilla.redhat.com/2583463
@@ -3871,8 +4048,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115506
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-117610
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-118370
-    - https://errata.almalinux.org/9/ALSA-2026-106200.html
-    - https://errata.rockylinux.org/RLSA-2026:100671
+    - https://errata.almalinux.org/10/ALSA-2026-106862.html
+    - https://errata.rockylinux.org/RLSA-2026:100681
     - https://github.com/libexpat/libexpat
     - https://github.com/libexpat/libexpat/blob/a76b1174c1ea52abb639a4c69d52b630a8a106a2/expat/lib/xmlparse.c#L4138-L4140
     - https://github.com/libexpat/libexpat/commit/1bac53c4fc460a03cd9860f39501c7979f6750ae
@@ -4989,7 +5166,7 @@
       oracle-oval: 3
       photon: 3
       redhat: 2
-      rocky: 2
+      rocky: 3
     CVSS:
       nvd:
         V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H
@@ -4998,23 +5175,30 @@
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 5.9
     References:
-    - https://access.redhat.com/errata/RHSA-2026:61248
-    - https://access.redhat.com/errata/RHSA-2026:98468
+    - https://access.redhat.com/errata/RHSA-2026:98572
     - https://access.redhat.com/security/cve/CVE-2026-11979
-    - https://bugzilla.redhat.com/2491354
     - https://bugzilla.redhat.com/2494191
-    - https://bugzilla.redhat.com/2528986
     - https://bugzilla.redhat.com/2528987
     - https://bugzilla.redhat.com/2528989
     - https://bugzilla.redhat.com/2528990
     - https://bugzilla.redhat.com/2528992
     - https://bugzilla.redhat.com/2529697
     - https://bugzilla.redhat.com/show_bug.cgi?id=2494191
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528987
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528989
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528990
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528992
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2529697
     - https://cert.pl/en/posts/2026/06/CVE-2026-11979
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11979
-    - https://errata.almalinux.org/9/ALSA-2026-98468.html
-    - https://errata.rockylinux.org/RLSA-2026:61248
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74860
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86140
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86142
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86143
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86144
+    - https://errata.almalinux.org/10/ALSA-2026-98572.html
+    - https://errata.rockylinux.org/RLSA-2026:98572
     - https://gitlab.gnome.org/GNOME/libxml2/-/commit/c2e233fc1b341685fc99621b2768b503f777a72e
     - https://linux.oracle.com/cve/CVE-2026-11979.html
     - https://linux.oracle.com/errata/ELSA-2026-98572.html
@@ -5068,11 +5252,8 @@
         V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L
         V3Score: 6.9
     References:
-    - https://access.redhat.com/errata/RHSA-2026:71641
-    - https://access.redhat.com/errata/RHSA-2026:98468
+    - https://access.redhat.com/errata/RHSA-2026:71586
     - https://access.redhat.com/security/cve/CVE-2026-86138
-    - https://bugzilla.redhat.com/2491354
-    - https://bugzilla.redhat.com/2494191
     - https://bugzilla.redhat.com/2528986
     - https://bugzilla.redhat.com/2528987
     - https://bugzilla.redhat.com/2528989
@@ -5082,16 +5263,18 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528986
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528987
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528989
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528990
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528992
     - https://bugzilla.redhat.com/show_bug.cgi?id=2529697
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74860
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86138
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86140
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86142
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86143
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86144
-    - https://errata.almalinux.org/9/ALSA-2026-98468.html
-    - https://errata.rockylinux.org/RLSA-2026:71641
+    - https://errata.almalinux.org/10/ALSA-2026-71586.html
+    - https://errata.rockylinux.org/RLSA-2026:71586
     - https://github.com/GNOME/libxml2/commit/a4cba4b5b5a8c42e155ed42d2d2a44955465a2e4
     - https://github.com/GNOME/libxml2/compare/v2.15.3...v2.15.4
     - https://github.com/advisories/GHSA-v4gg-2cxp-fc23
@@ -5198,30 +5381,29 @@
         V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H
         V3Score: 7.4
     References:
-    - https://access.redhat.com/errata/RHSA-2026:71641
-    - https://access.redhat.com/errata/RHSA-2026:98468
+    - https://access.redhat.com/errata/RHSA-2026:98572
     - https://access.redhat.com/security/cve/CVE-2026-86140
-    - https://bugzilla.redhat.com/2491354
     - https://bugzilla.redhat.com/2494191
-    - https://bugzilla.redhat.com/2528986
     - https://bugzilla.redhat.com/2528987
     - https://bugzilla.redhat.com/2528989
     - https://bugzilla.redhat.com/2528990
     - https://bugzilla.redhat.com/2528992
     - https://bugzilla.redhat.com/2529697
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2528986
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2494191
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528987
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528989
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528990
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528992
     - https://bugzilla.redhat.com/show_bug.cgi?id=2529697
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11979
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74860
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86138
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86140
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86142
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86143
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86144
-    - https://errata.almalinux.org/9/ALSA-2026-98468.html
-    - https://errata.rockylinux.org/RLSA-2026:71641
+    - https://errata.almalinux.org/10/ALSA-2026-98572.html
+    - https://errata.rockylinux.org/RLSA-2026:98572
     - https://github.com/GNOME/libxml2/commit/d1686f91dbda141a752200419d35639fd6b38340
     - https://github.com/GNOME/libxml2/compare/v2.15.3...v2.15.4
     - https://github.com/advisories/GHSA-6wmc-mmch-49h7
@@ -5265,7 +5447,7 @@
       oracle-oval: 3
       photon: 3
       redhat: 2
-      rocky: 2
+      rocky: 3
       ubuntu: 2
     CVSS:
       julia:
@@ -5278,22 +5460,29 @@
         V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L
         V3Score: 6.9
     References:
-    - https://access.redhat.com/errata/RHSA-2026:80675
-    - https://access.redhat.com/errata/RHSA-2026:98468
+    - https://access.redhat.com/errata/RHSA-2026:98572
     - https://access.redhat.com/security/cve/CVE-2026-86142
-    - https://bugzilla.redhat.com/2491354
     - https://bugzilla.redhat.com/2494191
-    - https://bugzilla.redhat.com/2528986
     - https://bugzilla.redhat.com/2528987
     - https://bugzilla.redhat.com/2528989
     - https://bugzilla.redhat.com/2528990
     - https://bugzilla.redhat.com/2528992
     - https://bugzilla.redhat.com/2529697
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2494191
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528987
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528989
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528990
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528992
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2529697
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11979
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74860
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86140
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86142
-    - https://errata.almalinux.org/9/ALSA-2026-98468.html
-    - https://errata.rockylinux.org/RLSA-2026:80675
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86143
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86144
+    - https://errata.almalinux.org/10/ALSA-2026-98572.html
+    - https://errata.rockylinux.org/RLSA-2026:98572
     - https://github.com/GNOME/libxml2/commit/6b3a736c0edc74ceec3d82f5252499d7911b3a58
     - https://github.com/GNOME/libxml2/compare/v2.15.3...v2.15.4
     - https://github.com/advisories/GHSA-499q-6rmh-w6p7
@@ -5351,30 +5540,29 @@
         V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L
         V3Score: 6.9
     References:
-    - https://access.redhat.com/errata/RHSA-2026:71641
-    - https://access.redhat.com/errata/RHSA-2026:98468
+    - https://access.redhat.com/errata/RHSA-2026:98572
     - https://access.redhat.com/security/cve/CVE-2026-86143
-    - https://bugzilla.redhat.com/2491354
     - https://bugzilla.redhat.com/2494191
-    - https://bugzilla.redhat.com/2528986
     - https://bugzilla.redhat.com/2528987
     - https://bugzilla.redhat.com/2528989
     - https://bugzilla.redhat.com/2528990
     - https://bugzilla.redhat.com/2528992
     - https://bugzilla.redhat.com/2529697
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2528986
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2494191
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528987
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528989
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528990
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528992
     - https://bugzilla.redhat.com/show_bug.cgi?id=2529697
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11979
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74860
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86138
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86140
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86142
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86143
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86144
-    - https://errata.almalinux.org/9/ALSA-2026-98468.html
-    - https://errata.rockylinux.org/RLSA-2026:71641
+    - https://errata.almalinux.org/10/ALSA-2026-98572.html
+    - https://errata.rockylinux.org/RLSA-2026:98572
     - https://github.com/GNOME/libxml2/commit/90f293ba74d28b1d570920382e707586f68ebf35
     - https://github.com/GNOME/libxml2/compare/v2.15.3...v2.15.4
     - https://github.com/advisories/GHSA-r2q6-6v35-773j
@@ -5432,30 +5620,29 @@
         V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:L
         V3Score: 5.6
     References:
-    - https://access.redhat.com/errata/RHSA-2026:71641
-    - https://access.redhat.com/errata/RHSA-2026:98468
+    - https://access.redhat.com/errata/RHSA-2026:98572
     - https://access.redhat.com/security/cve/CVE-2026-86144
-    - https://bugzilla.redhat.com/2491354
     - https://bugzilla.redhat.com/2494191
-    - https://bugzilla.redhat.com/2528986
     - https://bugzilla.redhat.com/2528987
     - https://bugzilla.redhat.com/2528989
     - https://bugzilla.redhat.com/2528990
     - https://bugzilla.redhat.com/2528992
     - https://bugzilla.redhat.com/2529697
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2528986
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2494191
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528987
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528989
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528990
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528992
     - https://bugzilla.redhat.com/show_bug.cgi?id=2529697
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11979
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74860
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86138
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86140
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86142
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86143
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86144
-    - https://errata.almalinux.org/9/ALSA-2026-98468.html
-    - https://errata.rockylinux.org/RLSA-2026:71641
+    - https://errata.almalinux.org/10/ALSA-2026-98572.html
+    - https://errata.rockylinux.org/RLSA-2026:98572
     - https://github.com/GNOME/libxml2/commit/b63cd517afecb76582dd9488c55e54ceaf50de61
     - https://github.com/GNOME/libxml2/compare/v2.15.3...v2.15.4
     - https://github.com/advisories/GHSA-h6w8-m27h-f268
@@ -6787,8 +6974,12 @@
     - CWE-22
     - CWE-59
     VendorSeverity:
+      bitnami: 2
       redhat: 2
     CVSS:
+      bitnami:
+        V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N
+        V40Score: 6.3
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N
         V3Score: 5.3
@@ -6846,20 +7037,17 @@
         V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N
         V3Score: 6.2
     References:
-    - https://access.redhat.com/errata/RHSA-2026:99691
+    - https://access.redhat.com/errata/RHSA-2026:98615
     - https://access.redhat.com/security/cve/CVE-2026-114583
     - https://advisory.echohq.com/cve/cve-2026-114583
-    - https://bugzilla.redhat.com/2559388
-    - https://bugzilla.redhat.com/2563615
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2563615
+    - https://bugzilla.redhat.com/2543492
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2543492
     - https://creativecommons.org/licenses/by/4.0/
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
-    - https://errata.almalinux.org/8/ALSA-2026-99691.html
-    - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115557
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
+    - https://errata.almalinux.org/10/ALSA-2026-98615.html
+    - https://errata.rockylinux.org/RLSA-2026:98615
     - https://github.com/cveproject/cvelistv5/tree/main/cves/2026/114xxx/cve-2026-114583.json
     - https://github.com/python/cpython
     - https://github.com/python/cpython/commit/04d8fca7da2cf3ebc0881fec8a53a1330c3b665d
@@ -6914,7 +7102,7 @@
       oracle-oval: 2
       photon: 3
       redhat: 2
-      rocky: 3
+      rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
@@ -6926,18 +7114,17 @@
     References:
     - http://www.openwall.com/lists/oss-security/2026/10/20/29
     - http://www.openwall.com/lists/oss-security/2026/10/24/5
-    - https://access.redhat.com/errata/RHSA-2026:106698
-    - https://access.redhat.com/errata/RHSA-2026:98533
+    - https://access.redhat.com/errata/RHSA-2026:98615
     - https://access.redhat.com/security/cve/CVE-2026-115557
-    - https://bugzilla.redhat.com/2560301
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2533296
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2560301
+    - https://bugzilla.redhat.com/2543492
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2543492
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115557
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-82049
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
     - https://emudhra.we-have-a-problem.com/
-    - https://errata.almalinux.org/9/ALSA-2026-98533.html
-    - https://errata.rockylinux.org/RLSA-2026:106698
+    - https://errata.almalinux.org/10/ALSA-2026-98615.html
+    - https://errata.rockylinux.org/RLSA-2026:98615
     - https://github.com/python/cpython/commit/21a50891ab4be2e9955239e625ae2b40c6b1854d
     - https://github.com/python/cpython/commit/36cd295f32fc9ba19399e01abee91231440a41dd
     - https://github.com/python/cpython/commit/48d9b2712cd52206c7a5882d0fdca4863ed65e93
@@ -7001,18 +7188,13 @@
     References:
     - http://www.openwall.com/lists/oss-security/2026/10/29/4
     - https://access.redhat.com/errata/RHSA-2026:104736
-    - https://access.redhat.com/errata/RHSA-2026:99691
     - https://access.redhat.com/security/cve/CVE-2026-116566
     - https://bugzilla.redhat.com/2563615
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563615
     - https://creativecommons.org/licenses/by/4.0/
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
     - https://errata.almalinux.org/9/ALSA-2026-104736.html
-    - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://errata.rockylinux.org/RLSA-2026:104736
     - https://github.com/python/cpython/commit/131a3a66c5f400b588f9fd2732a5ed4e89623ee3
     - https://github.com/python/cpython/issues/160898
     - https://github.com/python/cpython/pull/160899
@@ -7091,13 +7273,13 @@
     CweIDs:
     - CWE-59
     VendorSeverity:
-      alma: 3
+      alma: 2
       amazon: 2
       azure: 1
       bitnami: 2
       oracle-oval: 2
       redhat: 2
-      rocky: 3
+      rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
@@ -7108,25 +7290,21 @@
         V3Score: 6.3
     References:
     - http://www.openwall.com/lists/oss-security/2026/09/29/40
-    - https://access.redhat.com/errata/RHSA-2026:85239
-    - https://access.redhat.com/errata/RHSA-2026:89742
+    - https://access.redhat.com/errata/RHSA-2026:98615
     - https://access.redhat.com/security/cve/CVE-2026-12345
     - https://bugzilla.redhat.com/2543492
-    - https://bugzilla.redhat.com/2544127
-    - https://bugzilla.redhat.com/2544138
     - https://bugzilla.redhat.com/show_bug.cgi?id=2543492
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2544127
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2544138
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115557
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19445
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19553
-    - https://errata.almalinux.org/9/ALSA-2026-89742.html
-    - https://errata.rockylinux.org/RLSA-2026:85239
+    - https://errata.almalinux.org/10/ALSA-2026-98615.html
+    - https://errata.rockylinux.org/RLSA-2026:98615
     - https://github.com/python/cpython/commit/0478b52788117db4b831b3efd648f56b777628aa
     - https://github.com/python/cpython/commit/06ef3d43fdaf4da97af12fa694b4886092c4b970
     - https://github.com/python/cpython/commit/458e7134a5af7f86aee9d21b51cf499b41aa4420
     - https://github.com/python/cpython/commit/58ed0259cae509a19138795df302fe60b544dc74
+    - https://github.com/python/cpython/commit/5b3dd2a4e0b8bf5e998dca62d12db78877c21f57
     - https://github.com/python/cpython/commit/5c20517a4fc56683efe63a7751020db9573f538d
     - https://github.com/python/cpython/commit/8fa0152f7dbd65b6341a7b00a56227127dc2ec99
     - https://github.com/python/cpython/commit/aa17c688d2c160969f2c8963f4454cdd139808e7
@@ -7141,7 +7319,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-12345
     - https://www.cve.org/CVERecord?id=CVE-2026-12345
     PublishedDate: '2026-09-29T18:17:14.707Z'
-    LastModifiedDate: '2026-12-01T01:17:09.857Z'
+    LastModifiedDate: '2026-12-10T01:17:36.28Z'
   - VulnerabilityID: CVE-2026-124249
     PkgID: pyc@3.14.8-r0
     PkgName: pyc
@@ -7173,12 +7351,9 @@
     CweIDs:
     - CWE-346
     VendorSeverity:
-      bitnami: 2
+      amazon: 2
       redhat: 2
     CVSS:
-      bitnami:
-        V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N
-        V40Score: 6.3
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N
         V3Score: 5.3
@@ -7186,15 +7361,17 @@
     - http://www.openwall.com/lists/oss-security/2026/11/09/24
     - https://access.redhat.com/security/cve/CVE-2026-124249
     - https://github.com/python/cpython/commit/4e9d037f1cfc8e29efcb1f67bc668e06ff2b6643
+    - https://github.com/python/cpython/commit/56d893d8d44b75f2bd70d41d4a943346247d4603
     - https://github.com/python/cpython/commit/8eb3d2c1c41ca7ce628554413981c1eb763a1494
     - https://github.com/python/cpython/commit/ac1d49f4fbb33941475c5aa3cb663ab39d64cb73
+    - https://github.com/python/cpython/commit/c43d8adf46d7a73d9d8d4a671aa8d3f15467aca4
     - https://github.com/python/cpython/issues/161569
     - https://github.com/python/cpython/pull/161570
     - https://mail.python.org/archives/list/security-announce@python.org/thread/Y6IKNZ2VZUS2L6CLQICSFUEMCLT7OLTY/
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124249
     - https://www.cve.org/CVERecord?id=CVE-2026-124249
     PublishedDate: '2026-11-09T15:17:14.963Z'
-    LastModifiedDate: '2026-11-12T17:17:30.29Z'
+    LastModifiedDate: '2026-12-10T01:17:36.107Z'
   - VulnerabilityID: CVE-2026-16052
     PkgID: pyc@3.14.8-r0
     PkgName: pyc
@@ -7225,6 +7402,7 @@
     CweIDs:
     - CWE-74
     VendorSeverity:
+      amazon: 2
       bitnami: 1
       redhat: 2
     CVSS:
@@ -7267,6 +7445,7 @@
     CweIDs:
     - CWE-319
     VendorSeverity:
+      amazon: 2
       azure: 2
       bitnami: 2
       redhat: 1
@@ -7370,8 +7549,12 @@
     - CWE-22
     - CWE-59
     VendorSeverity:
+      bitnami: 2
       redhat: 2
     CVSS:
+      bitnami:
+        V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N
+        V40Score: 6.3
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N
         V3Score: 5.3
@@ -7429,20 +7612,17 @@
         V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N
         V3Score: 6.2
     References:
-    - https://access.redhat.com/errata/RHSA-2026:99691
+    - https://access.redhat.com/errata/RHSA-2026:98615
     - https://access.redhat.com/security/cve/CVE-2026-114583
     - https://advisory.echohq.com/cve/cve-2026-114583
-    - https://bugzilla.redhat.com/2559388
-    - https://bugzilla.redhat.com/2563615
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2563615
+    - https://bugzilla.redhat.com/2543492
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2543492
     - https://creativecommons.org/licenses/by/4.0/
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
-    - https://errata.almalinux.org/8/ALSA-2026-99691.html
-    - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115557
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
+    - https://errata.almalinux.org/10/ALSA-2026-98615.html
+    - https://errata.rockylinux.org/RLSA-2026:98615
     - https://github.com/cveproject/cvelistv5/tree/main/cves/2026/114xxx/cve-2026-114583.json
     - https://github.com/python/cpython
     - https://github.com/python/cpython/commit/04d8fca7da2cf3ebc0881fec8a53a1330c3b665d
@@ -7497,7 +7677,7 @@
       oracle-oval: 2
       photon: 3
       redhat: 2
-      rocky: 3
+      rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
@@ -7509,18 +7689,17 @@
     References:
     - http://www.openwall.com/lists/oss-security/2026/10/20/29
     - http://www.openwall.com/lists/oss-security/2026/10/24/5
-    - https://access.redhat.com/errata/RHSA-2026:106698
-    - https://access.redhat.com/errata/RHSA-2026:98533
+    - https://access.redhat.com/errata/RHSA-2026:98615
     - https://access.redhat.com/security/cve/CVE-2026-115557
-    - https://bugzilla.redhat.com/2560301
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2533296
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2560301
+    - https://bugzilla.redhat.com/2543492
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2543492
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115557
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-82049
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
     - https://emudhra.we-have-a-problem.com/
-    - https://errata.almalinux.org/9/ALSA-2026-98533.html
-    - https://errata.rockylinux.org/RLSA-2026:106698
+    - https://errata.almalinux.org/10/ALSA-2026-98615.html
+    - https://errata.rockylinux.org/RLSA-2026:98615
     - https://github.com/python/cpython/commit/21a50891ab4be2e9955239e625ae2b40c6b1854d
     - https://github.com/python/cpython/commit/36cd295f32fc9ba19399e01abee91231440a41dd
     - https://github.com/python/cpython/commit/48d9b2712cd52206c7a5882d0fdca4863ed65e93
@@ -7584,18 +7763,13 @@
     References:
     - http://www.openwall.com/lists/oss-security/2026/10/29/4
     - https://access.redhat.com/errata/RHSA-2026:104736
-    - https://access.redhat.com/errata/RHSA-2026:99691
     - https://access.redhat.com/security/cve/CVE-2026-116566
     - https://bugzilla.redhat.com/2563615
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563615
     - https://creativecommons.org/licenses/by/4.0/
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
     - https://errata.almalinux.org/9/ALSA-2026-104736.html
-    - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://errata.rockylinux.org/RLSA-2026:104736
     - https://github.com/python/cpython/commit/131a3a66c5f400b588f9fd2732a5ed4e89623ee3
     - https://github.com/python/cpython/issues/160898
     - https://github.com/python/cpython/pull/160899
@@ -7674,13 +7848,13 @@
     CweIDs:
     - CWE-59
     VendorSeverity:
-      alma: 3
+      alma: 2
       amazon: 2
       azure: 1
       bitnami: 2
       oracle-oval: 2
       redhat: 2
-      rocky: 3
+      rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
@@ -7691,25 +7865,21 @@
         V3Score: 6.3
     References:
     - http://www.openwall.com/lists/oss-security/2026/09/29/40
-    - https://access.redhat.com/errata/RHSA-2026:85239
-    - https://access.redhat.com/errata/RHSA-2026:89742
+    - https://access.redhat.com/errata/RHSA-2026:98615
     - https://access.redhat.com/security/cve/CVE-2026-12345
     - https://bugzilla.redhat.com/2543492
-    - https://bugzilla.redhat.com/2544127
-    - https://bugzilla.redhat.com/2544138
     - https://bugzilla.redhat.com/show_bug.cgi?id=2543492
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2544127
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2544138
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115557
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19445
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19553
-    - https://errata.almalinux.org/9/ALSA-2026-89742.html
-    - https://errata.rockylinux.org/RLSA-2026:85239
+    - https://errata.almalinux.org/10/ALSA-2026-98615.html
+    - https://errata.rockylinux.org/RLSA-2026:98615
     - https://github.com/python/cpython/commit/0478b52788117db4b831b3efd648f56b777628aa
     - https://github.com/python/cpython/commit/06ef3d43fdaf4da97af12fa694b4886092c4b970
     - https://github.com/python/cpython/commit/458e7134a5af7f86aee9d21b51cf499b41aa4420
     - https://github.com/python/cpython/commit/58ed0259cae509a19138795df302fe60b544dc74
+    - https://github.com/python/cpython/commit/5b3dd2a4e0b8bf5e998dca62d12db78877c21f57
     - https://github.com/python/cpython/commit/5c20517a4fc56683efe63a7751020db9573f538d
     - https://github.com/python/cpython/commit/8fa0152f7dbd65b6341a7b00a56227127dc2ec99
     - https://github.com/python/cpython/commit/aa17c688d2c160969f2c8963f4454cdd139808e7
@@ -7724,7 +7894,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-12345
     - https://www.cve.org/CVERecord?id=CVE-2026-12345
     PublishedDate: '2026-09-29T18:17:14.707Z'
-    LastModifiedDate: '2026-12-01T01:17:09.857Z'
+    LastModifiedDate: '2026-12-10T01:17:36.28Z'
   - VulnerabilityID: CVE-2026-124249
     PkgID: python3@3.14.8-r0
     PkgName: python3
@@ -7756,12 +7926,9 @@
     CweIDs:
     - CWE-346
     VendorSeverity:
-      bitnami: 2
+      amazon: 2
       redhat: 2
     CVSS:
-      bitnami:
-        V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N
-        V40Score: 6.3
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N
         V3Score: 5.3
@@ -7769,15 +7936,17 @@
     - http://www.openwall.com/lists/oss-security/2026/11/09/24
     - https://access.redhat.com/security/cve/CVE-2026-124249
     - https://github.com/python/cpython/commit/4e9d037f1cfc8e29efcb1f67bc668e06ff2b6643
+    - https://github.com/python/cpython/commit/56d893d8d44b75f2bd70d41d4a943346247d4603
     - https://github.com/python/cpython/commit/8eb3d2c1c41ca7ce628554413981c1eb763a1494
     - https://github.com/python/cpython/commit/ac1d49f4fbb33941475c5aa3cb663ab39d64cb73
+    - https://github.com/python/cpython/commit/c43d8adf46d7a73d9d8d4a671aa8d3f15467aca4
     - https://github.com/python/cpython/issues/161569
     - https://github.com/python/cpython/pull/161570
     - https://mail.python.org/archives/list/security-announce@python.org/thread/Y6IKNZ2VZUS2L6CLQICSFUEMCLT7OLTY/
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124249
     - https://www.cve.org/CVERecord?id=CVE-2026-124249
     PublishedDate: '2026-11-09T15:17:14.963Z'
-    LastModifiedDate: '2026-11-12T17:17:30.29Z'
+    LastModifiedDate: '2026-12-10T01:17:36.107Z'
   - VulnerabilityID: CVE-2026-16052
     PkgID: python3@3.14.8-r0
     PkgName: python3
@@ -7808,6 +7977,7 @@
     CweIDs:
     - CWE-74
     VendorSeverity:
+      amazon: 2
       bitnami: 1
       redhat: 2
     CVSS:
@@ -7850,6 +8020,7 @@
     CweIDs:
     - CWE-319
     VendorSeverity:
+      amazon: 2
       azure: 2
       bitnami: 2
       redhat: 1
@@ -7953,8 +8124,12 @@
     - CWE-22
     - CWE-59
     VendorSeverity:
+      bitnami: 2
       redhat: 2
     CVSS:
+      bitnami:
+        V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N
+        V40Score: 6.3
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N
         V3Score: 5.3
@@ -8012,20 +8187,17 @@
         V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N
         V3Score: 6.2
     References:
-    - https://access.redhat.com/errata/RHSA-2026:99691
+    - https://access.redhat.com/errata/RHSA-2026:98615
     - https://access.redhat.com/security/cve/CVE-2026-114583
     - https://advisory.echohq.com/cve/cve-2026-114583
-    - https://bugzilla.redhat.com/2559388
-    - https://bugzilla.redhat.com/2563615
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2563615
+    - https://bugzilla.redhat.com/2543492
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2543492
     - https://creativecommons.org/licenses/by/4.0/
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
-    - https://errata.almalinux.org/8/ALSA-2026-99691.html
-    - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115557
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
+    - https://errata.almalinux.org/10/ALSA-2026-98615.html
+    - https://errata.rockylinux.org/RLSA-2026:98615
     - https://github.com/cveproject/cvelistv5/tree/main/cves/2026/114xxx/cve-2026-114583.json
     - https://github.com/python/cpython
     - https://github.com/python/cpython/commit/04d8fca7da2cf3ebc0881fec8a53a1330c3b665d
@@ -8080,7 +8252,7 @@
       oracle-oval: 2
       photon: 3
       redhat: 2
-      rocky: 3
+      rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
@@ -8092,18 +8264,17 @@
     References:
     - http://www.openwall.com/lists/oss-security/2026/10/20/29
     - http://www.openwall.com/lists/oss-security/2026/10/24/5
-    - https://access.redhat.com/errata/RHSA-2026:106698
-    - https://access.redhat.com/errata/RHSA-2026:98533
+    - https://access.redhat.com/errata/RHSA-2026:98615
     - https://access.redhat.com/security/cve/CVE-2026-115557
-    - https://bugzilla.redhat.com/2560301
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2533296
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2560301
+    - https://bugzilla.redhat.com/2543492
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2543492
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115557
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-82049
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
     - https://emudhra.we-have-a-problem.com/
-    - https://errata.almalinux.org/9/ALSA-2026-98533.html
-    - https://errata.rockylinux.org/RLSA-2026:106698
+    - https://errata.almalinux.org/10/ALSA-2026-98615.html
+    - https://errata.rockylinux.org/RLSA-2026:98615
     - https://github.com/python/cpython/commit/21a50891ab4be2e9955239e625ae2b40c6b1854d
     - https://github.com/python/cpython/commit/36cd295f32fc9ba19399e01abee91231440a41dd
     - https://github.com/python/cpython/commit/48d9b2712cd52206c7a5882d0fdca4863ed65e93
@@ -8167,18 +8338,13 @@
     References:
     - http://www.openwall.com/lists/oss-security/2026/10/29/4
     - https://access.redhat.com/errata/RHSA-2026:104736
-    - https://access.redhat.com/errata/RHSA-2026:99691
     - https://access.redhat.com/security/cve/CVE-2026-116566
     - https://bugzilla.redhat.com/2563615
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563615
     - https://creativecommons.org/licenses/by/4.0/
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
     - https://errata.almalinux.org/9/ALSA-2026-104736.html
-    - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://errata.rockylinux.org/RLSA-2026:104736
     - https://github.com/python/cpython/commit/131a3a66c5f400b588f9fd2732a5ed4e89623ee3
     - https://github.com/python/cpython/issues/160898
     - https://github.com/python/cpython/pull/160899
@@ -8257,13 +8423,13 @@
     CweIDs:
     - CWE-59
     VendorSeverity:
-      alma: 3
+      alma: 2
       amazon: 2
       azure: 1
       bitnami: 2
       oracle-oval: 2
       redhat: 2
-      rocky: 3
+      rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
@@ -8274,25 +8440,21 @@
         V3Score: 6.3
     References:
     - http://www.openwall.com/lists/oss-security/2026/09/29/40
-    - https://access.redhat.com/errata/RHSA-2026:85239
-    - https://access.redhat.com/errata/RHSA-2026:89742
+    - https://access.redhat.com/errata/RHSA-2026:98615
     - https://access.redhat.com/security/cve/CVE-2026-12345
     - https://bugzilla.redhat.com/2543492
-    - https://bugzilla.redhat.com/2544127
-    - https://bugzilla.redhat.com/2544138
     - https://bugzilla.redhat.com/show_bug.cgi?id=2543492
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2544127
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2544138
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115557
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19445
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19553
-    - https://errata.almalinux.org/9/ALSA-2026-89742.html
-    - https://errata.rockylinux.org/RLSA-2026:85239
+    - https://errata.almalinux.org/10/ALSA-2026-98615.html
+    - https://errata.rockylinux.org/RLSA-2026:98615
     - https://github.com/python/cpython/commit/0478b52788117db4b831b3efd648f56b777628aa
     - https://github.com/python/cpython/commit/06ef3d43fdaf4da97af12fa694b4886092c4b970
     - https://github.com/python/cpython/commit/458e7134a5af7f86aee9d21b51cf499b41aa4420
     - https://github.com/python/cpython/commit/58ed0259cae509a19138795df302fe60b544dc74
+    - https://github.com/python/cpython/commit/5b3dd2a4e0b8bf5e998dca62d12db78877c21f57
     - https://github.com/python/cpython/commit/5c20517a4fc56683efe63a7751020db9573f538d
     - https://github.com/python/cpython/commit/8fa0152f7dbd65b6341a7b00a56227127dc2ec99
     - https://github.com/python/cpython/commit/aa17c688d2c160969f2c8963f4454cdd139808e7
@@ -8307,7 +8469,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-12345
     - https://www.cve.org/CVERecord?id=CVE-2026-12345
     PublishedDate: '2026-09-29T18:17:14.707Z'
-    LastModifiedDate: '2026-12-01T01:17:09.857Z'
+    LastModifiedDate: '2026-12-10T01:17:36.28Z'
   - VulnerabilityID: CVE-2026-124249
     PkgID: python3-pyc@3.14.8-r0
     PkgName: python3-pyc
@@ -8339,12 +8501,9 @@
     CweIDs:
     - CWE-346
     VendorSeverity:
-      bitnami: 2
+      amazon: 2
       redhat: 2
     CVSS:
-      bitnami:
-        V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N
-        V40Score: 6.3
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N
         V3Score: 5.3
@@ -8352,15 +8511,17 @@
     - http://www.openwall.com/lists/oss-security/2026/11/09/24
     - https://access.redhat.com/security/cve/CVE-2026-124249
     - https://github.com/python/cpython/commit/4e9d037f1cfc8e29efcb1f67bc668e06ff2b6643
+    - https://github.com/python/cpython/commit/56d893d8d44b75f2bd70d41d4a943346247d4603
     - https://github.com/python/cpython/commit/8eb3d2c1c41ca7ce628554413981c1eb763a1494
     - https://github.com/python/cpython/commit/ac1d49f4fbb33941475c5aa3cb663ab39d64cb73
+    - https://github.com/python/cpython/commit/c43d8adf46d7a73d9d8d4a671aa8d3f15467aca4
     - https://github.com/python/cpython/issues/161569
     - https://github.com/python/cpython/pull/161570
     - https://mail.python.org/archives/list/security-announce@python.org/thread/Y6IKNZ2VZUS2L6CLQICSFUEMCLT7OLTY/
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124249
     - https://www.cve.org/CVERecord?id=CVE-2026-124249
     PublishedDate: '2026-11-09T15:17:14.963Z'
-    LastModifiedDate: '2026-11-12T17:17:30.29Z'
+    LastModifiedDate: '2026-12-10T01:17:36.107Z'
   - VulnerabilityID: CVE-2026-16052
     PkgID: python3-pyc@3.14.8-r0
     PkgName: python3-pyc
@@ -8391,6 +8552,7 @@
     CweIDs:
     - CWE-74
     VendorSeverity:
+      amazon: 2
       bitnami: 1
       redhat: 2
     CVSS:
@@ -8433,6 +8595,7 @@
     CweIDs:
     - CWE-319
     VendorSeverity:
+      amazon: 2
       azure: 2
       bitnami: 2
       redhat: 1
@@ -8536,8 +8699,12 @@
     - CWE-22
     - CWE-59
     VendorSeverity:
+      bitnami: 2
       redhat: 2
     CVSS:
+      bitnami:
+        V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N
+        V40Score: 6.3
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N
         V3Score: 5.3
@@ -8595,20 +8762,17 @@
         V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N
         V3Score: 6.2
     References:
-    - https://access.redhat.com/errata/RHSA-2026:99691
+    - https://access.redhat.com/errata/RHSA-2026:98615
     - https://access.redhat.com/security/cve/CVE-2026-114583
     - https://advisory.echohq.com/cve/cve-2026-114583
-    - https://bugzilla.redhat.com/2559388
-    - https://bugzilla.redhat.com/2563615
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2563615
+    - https://bugzilla.redhat.com/2543492
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2543492
     - https://creativecommons.org/licenses/by/4.0/
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
-    - https://errata.almalinux.org/8/ALSA-2026-99691.html
-    - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115557
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
+    - https://errata.almalinux.org/10/ALSA-2026-98615.html
+    - https://errata.rockylinux.org/RLSA-2026:98615
     - https://github.com/cveproject/cvelistv5/tree/main/cves/2026/114xxx/cve-2026-114583.json
     - https://github.com/python/cpython
     - https://github.com/python/cpython/commit/04d8fca7da2cf3ebc0881fec8a53a1330c3b665d
@@ -8663,7 +8827,7 @@
       oracle-oval: 2
       photon: 3
       redhat: 2
-      rocky: 3
+      rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
@@ -8675,18 +8839,17 @@
     References:
     - http://www.openwall.com/lists/oss-security/2026/10/20/29
     - http://www.openwall.com/lists/oss-security/2026/10/24/5
-    - https://access.redhat.com/errata/RHSA-2026:106698
-    - https://access.redhat.com/errata/RHSA-2026:98533
+    - https://access.redhat.com/errata/RHSA-2026:98615
     - https://access.redhat.com/security/cve/CVE-2026-115557
-    - https://bugzilla.redhat.com/2560301
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2533296
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2560301
+    - https://bugzilla.redhat.com/2543492
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2543492
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115557
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-82049
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
     - https://emudhra.we-have-a-problem.com/
-    - https://errata.almalinux.org/9/ALSA-2026-98533.html
-    - https://errata.rockylinux.org/RLSA-2026:106698
+    - https://errata.almalinux.org/10/ALSA-2026-98615.html
+    - https://errata.rockylinux.org/RLSA-2026:98615
     - https://github.com/python/cpython/commit/21a50891ab4be2e9955239e625ae2b40c6b1854d
     - https://github.com/python/cpython/commit/36cd295f32fc9ba19399e01abee91231440a41dd
     - https://github.com/python/cpython/commit/48d9b2712cd52206c7a5882d0fdca4863ed65e93
@@ -8750,18 +8913,13 @@
     References:
     - http://www.openwall.com/lists/oss-security/2026/10/29/4
     - https://access.redhat.com/errata/RHSA-2026:104736
-    - https://access.redhat.com/errata/RHSA-2026:99691
     - https://access.redhat.com/security/cve/CVE-2026-116566
     - https://bugzilla.redhat.com/2563615
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563615
     - https://creativecommons.org/licenses/by/4.0/
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
     - https://errata.almalinux.org/9/ALSA-2026-104736.html
-    - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://errata.rockylinux.org/RLSA-2026:104736
     - https://github.com/python/cpython/commit/131a3a66c5f400b588f9fd2732a5ed4e89623ee3
     - https://github.com/python/cpython/issues/160898
     - https://github.com/python/cpython/pull/160899
@@ -8840,13 +8998,13 @@
     CweIDs:
     - CWE-59
     VendorSeverity:
-      alma: 3
+      alma: 2
       amazon: 2
       azure: 1
       bitnami: 2
       oracle-oval: 2
       redhat: 2
-      rocky: 3
+      rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
@@ -8857,25 +9015,21 @@
         V3Score: 6.3
     References:
     - http://www.openwall.com/lists/oss-security/2026/09/29/40
-    - https://access.redhat.com/errata/RHSA-2026:85239
-    - https://access.redhat.com/errata/RHSA-2026:89742
+    - https://access.redhat.com/errata/RHSA-2026:98615
     - https://access.redhat.com/security/cve/CVE-2026-12345
     - https://bugzilla.redhat.com/2543492
-    - https://bugzilla.redhat.com/2544127
-    - https://bugzilla.redhat.com/2544138
     - https://bugzilla.redhat.com/show_bug.cgi?id=2543492
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2544127
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2544138
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115557
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19445
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19553
-    - https://errata.almalinux.org/9/ALSA-2026-89742.html
-    - https://errata.rockylinux.org/RLSA-2026:85239
+    - https://errata.almalinux.org/10/ALSA-2026-98615.html
+    - https://errata.rockylinux.org/RLSA-2026:98615
     - https://github.com/python/cpython/commit/0478b52788117db4b831b3efd648f56b777628aa
     - https://github.com/python/cpython/commit/06ef3d43fdaf4da97af12fa694b4886092c4b970
     - https://github.com/python/cpython/commit/458e7134a5af7f86aee9d21b51cf499b41aa4420
     - https://github.com/python/cpython/commit/58ed0259cae509a19138795df302fe60b544dc74
+    - https://github.com/python/cpython/commit/5b3dd2a4e0b8bf5e998dca62d12db78877c21f57
     - https://github.com/python/cpython/commit/5c20517a4fc56683efe63a7751020db9573f538d
     - https://github.com/python/cpython/commit/8fa0152f7dbd65b6341a7b00a56227127dc2ec99
     - https://github.com/python/cpython/commit/aa17c688d2c160969f2c8963f4454cdd139808e7
@@ -8890,7 +9044,7 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-12345
     - https://www.cve.org/CVERecord?id=CVE-2026-12345
     PublishedDate: '2026-09-29T18:17:14.707Z'
-    LastModifiedDate: '2026-12-01T01:17:09.857Z'
+    LastModifiedDate: '2026-12-10T01:17:36.28Z'
   - VulnerabilityID: CVE-2026-124249
     PkgID: python3-pycache-pyc0@3.14.8-r0
     PkgName: python3-pycache-pyc0
@@ -8922,12 +9076,9 @@
     CweIDs:
     - CWE-346
     VendorSeverity:
-      bitnami: 2
+      amazon: 2
       redhat: 2
     CVSS:
-      bitnami:
-        V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N
-        V40Score: 6.3
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N
         V3Score: 5.3
@@ -8935,15 +9086,17 @@
     - http://www.openwall.com/lists/oss-security/2026/11/09/24
     - https://access.redhat.com/security/cve/CVE-2026-124249
     - https://github.com/python/cpython/commit/4e9d037f1cfc8e29efcb1f67bc668e06ff2b6643
+    - https://github.com/python/cpython/commit/56d893d8d44b75f2bd70d41d4a943346247d4603
     - https://github.com/python/cpython/commit/8eb3d2c1c41ca7ce628554413981c1eb763a1494
     - https://github.com/python/cpython/commit/ac1d49f4fbb33941475c5aa3cb663ab39d64cb73
+    - https://github.com/python/cpython/commit/c43d8adf46d7a73d9d8d4a671aa8d3f15467aca4
     - https://github.com/python/cpython/issues/161569
     - https://github.com/python/cpython/pull/161570
     - https://mail.python.org/archives/list/security-announce@python.org/thread/Y6IKNZ2VZUS2L6CLQICSFUEMCLT7OLTY/
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124249
     - https://www.cve.org/CVERecord?id=CVE-2026-124249
     PublishedDate: '2026-11-09T15:17:14.963Z'
-    LastModifiedDate: '2026-11-12T17:17:30.29Z'
+    LastModifiedDate: '2026-12-10T01:17:36.107Z'
   - VulnerabilityID: CVE-2026-16052
     PkgID: python3-pycache-pyc0@3.14.8-r0
     PkgName: python3-pycache-pyc0
@@ -8974,6 +9127,7 @@
     CweIDs:
     - CWE-74
     VendorSeverity:
+      amazon: 2
       bitnami: 1
       redhat: 2
     CVSS:
@@ -9016,6 +9170,7 @@
     CweIDs:
     - CWE-319
     VendorSeverity:
+      amazon: 2
       azure: 2
       bitnami: 2
       redhat: 1
