@@ -87,8 +87,12 @@
     - CWE-22
     - CWE-59
     VendorSeverity:
+      bitnami: 2
       redhat: 2
     CVSS:
+      bitnami:
+        V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N
+        V40Score: 6.3
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N
         V3Score: 5.3
@@ -142,18 +146,13 @@
     References:
     - http://www.openwall.com/lists/oss-security/2026/10/29/4
     - https://access.redhat.com/errata/RHSA-2026:104736
-    - https://access.redhat.com/errata/RHSA-2026:99691
     - https://access.redhat.com/security/cve/CVE-2026-116566
     - https://bugzilla.redhat.com/2563615
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563615
     - https://creativecommons.org/licenses/by/4.0/
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
     - https://errata.almalinux.org/9/ALSA-2026-104736.html
-    - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://errata.rockylinux.org/RLSA-2026:104736
     - https://github.com/python/cpython/commit/131a3a66c5f400b588f9fd2732a5ed4e89623ee3
     - https://github.com/python/cpython/issues/160898
     - https://github.com/python/cpython/pull/160899
@@ -239,12 +238,9 @@
     CweIDs:
     - CWE-346
     VendorSeverity:
-      bitnami: 2
+      amazon: 2
       redhat: 2
     CVSS:
-      bitnami:
-        V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N
-        V40Score: 6.3
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N
         V3Score: 5.3
@@ -252,15 +248,17 @@
     - http://www.openwall.com/lists/oss-security/2026/11/09/24
     - https://access.redhat.com/security/cve/CVE-2026-124249
     - https://github.com/python/cpython/commit/4e9d037f1cfc8e29efcb1f67bc668e06ff2b6643
+    - https://github.com/python/cpython/commit/56d893d8d44b75f2bd70d41d4a943346247d4603
     - https://github.com/python/cpython/commit/8eb3d2c1c41ca7ce628554413981c1eb763a1494
     - https://github.com/python/cpython/commit/ac1d49f4fbb33941475c5aa3cb663ab39d64cb73
+    - https://github.com/python/cpython/commit/c43d8adf46d7a73d9d8d4a671aa8d3f15467aca4
     - https://github.com/python/cpython/issues/161569
     - https://github.com/python/cpython/pull/161570
     - https://mail.python.org/archives/list/security-announce@python.org/thread/Y6IKNZ2VZUS2L6CLQICSFUEMCLT7OLTY/
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124249
     - https://www.cve.org/CVERecord?id=CVE-2026-124249
     PublishedDate: '2026-11-09T15:17:14.963Z'
-    LastModifiedDate: '2026-11-12T17:17:30.29Z'
+    LastModifiedDate: '2026-12-10T01:17:36.107Z'
   - VulnerabilityID: CVE-2026-16052
     PkgID: pyc@3.14.10-r1
     PkgName: pyc
@@ -291,6 +289,7 @@
     CweIDs:
     - CWE-74
     VendorSeverity:
+      amazon: 2
       bitnami: 1
       redhat: 2
     CVSS:
@@ -333,6 +332,7 @@
     CweIDs:
     - CWE-319
     VendorSeverity:
+      amazon: 2
       azure: 2
       bitnami: 2
       redhat: 1
@@ -436,8 +436,12 @@
     - CWE-22
     - CWE-59
     VendorSeverity:
+      bitnami: 2
       redhat: 2
     CVSS:
+      bitnami:
+        V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N
+        V40Score: 6.3
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N
         V3Score: 5.3
@@ -491,18 +495,13 @@
     References:
     - http://www.openwall.com/lists/oss-security/2026/10/29/4
     - https://access.redhat.com/errata/RHSA-2026:104736
-    - https://access.redhat.com/errata/RHSA-2026:99691
     - https://access.redhat.com/security/cve/CVE-2026-116566
     - https://bugzilla.redhat.com/2563615
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563615
     - https://creativecommons.org/licenses/by/4.0/
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
     - https://errata.almalinux.org/9/ALSA-2026-104736.html
-    - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://errata.rockylinux.org/RLSA-2026:104736
     - https://github.com/python/cpython/commit/131a3a66c5f400b588f9fd2732a5ed4e89623ee3
     - https://github.com/python/cpython/issues/160898
     - https://github.com/python/cpython/pull/160899
@@ -588,12 +587,9 @@
     CweIDs:
     - CWE-346
     VendorSeverity:
-      bitnami: 2
+      amazon: 2
       redhat: 2
     CVSS:
-      bitnami:
-        V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N
-        V40Score: 6.3
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N
         V3Score: 5.3
@@ -601,15 +597,17 @@
     - http://www.openwall.com/lists/oss-security/2026/11/09/24
     - https://access.redhat.com/security/cve/CVE-2026-124249
     - https://github.com/python/cpython/commit/4e9d037f1cfc8e29efcb1f67bc668e06ff2b6643
+    - https://github.com/python/cpython/commit/56d893d8d44b75f2bd70d41d4a943346247d4603
     - https://github.com/python/cpython/commit/8eb3d2c1c41ca7ce628554413981c1eb763a1494
     - https://github.com/python/cpython/commit/ac1d49f4fbb33941475c5aa3cb663ab39d64cb73
+    - https://github.com/python/cpython/commit/c43d8adf46d7a73d9d8d4a671aa8d3f15467aca4
     - https://github.com/python/cpython/issues/161569
     - https://github.com/python/cpython/pull/161570
     - https://mail.python.org/archives/list/security-announce@python.org/thread/Y6IKNZ2VZUS2L6CLQICSFUEMCLT7OLTY/
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124249
     - https://www.cve.org/CVERecord?id=CVE-2026-124249
     PublishedDate: '2026-11-09T15:17:14.963Z'
-    LastModifiedDate: '2026-11-12T17:17:30.29Z'
+    LastModifiedDate: '2026-12-10T01:17:36.107Z'
   - VulnerabilityID: CVE-2026-16052
     PkgID: python3@3.14.10-r1
     PkgName: python3
@@ -640,6 +638,7 @@
     CweIDs:
     - CWE-74
     VendorSeverity:
+      amazon: 2
       bitnami: 1
       redhat: 2
     CVSS:
@@ -682,6 +681,7 @@
     CweIDs:
     - CWE-319
     VendorSeverity:
+      amazon: 2
       azure: 2
       bitnami: 2
       redhat: 1
@@ -785,8 +785,12 @@
     - CWE-22
     - CWE-59
     VendorSeverity:
+      bitnami: 2
       redhat: 2
     CVSS:
+      bitnami:
+        V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N
+        V40Score: 6.3
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N
         V3Score: 5.3
@@ -840,18 +844,13 @@
     References:
     - http://www.openwall.com/lists/oss-security/2026/10/29/4
     - https://access.redhat.com/errata/RHSA-2026:104736
-    - https://access.redhat.com/errata/RHSA-2026:99691
     - https://access.redhat.com/security/cve/CVE-2026-116566
     - https://bugzilla.redhat.com/2563615
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563615
     - https://creativecommons.org/licenses/by/4.0/
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
     - https://errata.almalinux.org/9/ALSA-2026-104736.html
-    - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://errata.rockylinux.org/RLSA-2026:104736
     - https://github.com/python/cpython/commit/131a3a66c5f400b588f9fd2732a5ed4e89623ee3
     - https://github.com/python/cpython/issues/160898
     - https://github.com/python/cpython/pull/160899
@@ -937,12 +936,9 @@
     CweIDs:
     - CWE-346
     VendorSeverity:
-      bitnami: 2
+      amazon: 2
       redhat: 2
     CVSS:
-      bitnami:
-        V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N
-        V40Score: 6.3
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N
         V3Score: 5.3
@@ -950,15 +946,17 @@
     - http://www.openwall.com/lists/oss-security/2026/11/09/24
     - https://access.redhat.com/security/cve/CVE-2026-124249
     - https://github.com/python/cpython/commit/4e9d037f1cfc8e29efcb1f67bc668e06ff2b6643
+    - https://github.com/python/cpython/commit/56d893d8d44b75f2bd70d41d4a943346247d4603
     - https://github.com/python/cpython/commit/8eb3d2c1c41ca7ce628554413981c1eb763a1494
     - https://github.com/python/cpython/commit/ac1d49f4fbb33941475c5aa3cb663ab39d64cb73
+    - https://github.com/python/cpython/commit/c43d8adf46d7a73d9d8d4a671aa8d3f15467aca4
     - https://github.com/python/cpython/issues/161569
     - https://github.com/python/cpython/pull/161570
     - https://mail.python.org/archives/list/security-announce@python.org/thread/Y6IKNZ2VZUS2L6CLQICSFUEMCLT7OLTY/
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124249
     - https://www.cve.org/CVERecord?id=CVE-2026-124249
     PublishedDate: '2026-11-09T15:17:14.963Z'
-    LastModifiedDate: '2026-11-12T17:17:30.29Z'
+    LastModifiedDate: '2026-12-10T01:17:36.107Z'
   - VulnerabilityID: CVE-2026-16052
     PkgID: python3-pyc@3.14.10-r1
     PkgName: python3-pyc
@@ -989,6 +987,7 @@
     CweIDs:
     - CWE-74
     VendorSeverity:
+      amazon: 2
       bitnami: 1
       redhat: 2
     CVSS:
@@ -1031,6 +1030,7 @@
     CweIDs:
     - CWE-319
     VendorSeverity:
+      amazon: 2
       azure: 2
       bitnami: 2
       redhat: 1
@@ -1134,8 +1134,12 @@
     - CWE-22
     - CWE-59
     VendorSeverity:
+      bitnami: 2
       redhat: 2
     CVSS:
+      bitnami:
+        V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N
+        V40Score: 6.3
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N
         V3Score: 5.3
@@ -1189,18 +1193,13 @@
     References:
     - http://www.openwall.com/lists/oss-security/2026/10/29/4
     - https://access.redhat.com/errata/RHSA-2026:104736
-    - https://access.redhat.com/errata/RHSA-2026:99691
     - https://access.redhat.com/security/cve/CVE-2026-116566
     - https://bugzilla.redhat.com/2563615
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563615
     - https://creativecommons.org/licenses/by/4.0/
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
     - https://errata.almalinux.org/9/ALSA-2026-104736.html
-    - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://errata.rockylinux.org/RLSA-2026:104736
     - https://github.com/python/cpython/commit/131a3a66c5f400b588f9fd2732a5ed4e89623ee3
     - https://github.com/python/cpython/issues/160898
     - https://github.com/python/cpython/pull/160899
@@ -1286,12 +1285,9 @@
     CweIDs:
     - CWE-346
     VendorSeverity:
-      bitnami: 2
+      amazon: 2
       redhat: 2
     CVSS:
-      bitnami:
-        V40Vector: CVSS:4.0/AV:N/AC:L/AT:P/PR:N/UI:N/VC:N/VI:L/VA:N/SC:N/SI:N/SA:N
-        V40Score: 6.3
       redhat:
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N
         V3Score: 5.3
@@ -1299,15 +1295,17 @@
     - http://www.openwall.com/lists/oss-security/2026/11/09/24
     - https://access.redhat.com/security/cve/CVE-2026-124249
     - https://github.com/python/cpython/commit/4e9d037f1cfc8e29efcb1f67bc668e06ff2b6643
+    - https://github.com/python/cpython/commit/56d893d8d44b75f2bd70d41d4a943346247d4603
     - https://github.com/python/cpython/commit/8eb3d2c1c41ca7ce628554413981c1eb763a1494
     - https://github.com/python/cpython/commit/ac1d49f4fbb33941475c5aa3cb663ab39d64cb73
+    - https://github.com/python/cpython/commit/c43d8adf46d7a73d9d8d4a671aa8d3f15467aca4
     - https://github.com/python/cpython/issues/161569
     - https://github.com/python/cpython/pull/161570
     - https://mail.python.org/archives/list/security-announce@python.org/thread/Y6IKNZ2VZUS2L6CLQICSFUEMCLT7OLTY/
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124249
     - https://www.cve.org/CVERecord?id=CVE-2026-124249
     PublishedDate: '2026-11-09T15:17:14.963Z'
-    LastModifiedDate: '2026-11-12T17:17:30.29Z'
+    LastModifiedDate: '2026-12-10T01:17:36.107Z'
   - VulnerabilityID: CVE-2026-16052
     PkgID: python3-pycache-pyc0@3.14.10-r1
     PkgName: python3-pycache-pyc0
@@ -1338,6 +1336,7 @@
     CweIDs:
     - CWE-74
     VendorSeverity:
+      amazon: 2
       bitnami: 1
       redhat: 2
     CVSS:
@@ -1380,6 +1379,7 @@
     CweIDs:
     - CWE-319
     VendorSeverity:
+      amazon: 2
       azure: 2
       bitnami: 2
       redhat: 1
