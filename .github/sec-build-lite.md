@@ -149,25 +149,27 @@
 │                       │      │                            ╰ V3Score : 5.3 
 │                       │      ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/10/29/4 
 │                       │      │                  ├ [1] : https://access.redhat.com/errata/RHSA-2026:104736 
-│                       │      │                  ├ [2] : https://access.redhat.com/security/cve/CVE-2026-116566 
-│                       │      │                  ├ [3] : https://bugzilla.redhat.com/2563615 
-│                       │      │                  ├ [4] : https://bugzilla.redhat.com/show_bug.cgi?id=2563615 
-│                       │      │                  ├ [5] : https://creativecommons.org/licenses/by/4.0/ 
-│                       │      │                  ├ [6] : https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
+│                       │      │                  ├ [2] : https://access.redhat.com/errata/RHSA-2026:99691 
+│                       │      │                  ├ [3] : https://access.redhat.com/security/cve/CVE-2026-116566 
+│                       │      │                  ├ [4] : https://bugzilla.redhat.com/2559388 
+│                       │      │                  ├ [5] : https://bugzilla.redhat.com/2563615 
+│                       │      │                  ├ [6] : https://bugzilla.redhat.com/show_bug.cgi?id=2563615 
+│                       │      │                  ├ [7] : https://creativecommons.org/licenses/by/4.0/ 
+│                       │      │                  ├ [8] : https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-116566 
-│                       │      │                  ├ [7] : https://errata.almalinux.org/9/ALSA-2026-104736.html 
-│                       │      │                  ├ [8] : https://errata.rockylinux.org/RLSA-2026:104736 
-│                       │      │                  ├ [9] : https://github.com/python/cpython/commit/131a3a66c5f4
+│                       │      │                  ├ [9] : https://errata.almalinux.org/8/ALSA-2026-99691.html 
+│                       │      │                  ├ [10]: https://errata.rockylinux.org/RLSA-2026:104736 
+│                       │      │                  ├ [11]: https://github.com/python/cpython/commit/131a3a66c5f4
 │                       │      │                  │       00b588f9fd2732a5ed4e89623ee3 
-│                       │      │                  ├ [10]: https://github.com/python/cpython/issues/160898 
-│                       │      │                  ├ [11]: https://github.com/python/cpython/pull/160899 
-│                       │      │                  ├ [12]: https://linux.oracle.com/cve/CVE-2026-116566.html 
-│                       │      │                  ├ [13]: https://linux.oracle.com/errata/ELSA-2026-99691.html 
-│                       │      │                  ├ [14]: https://mail.python.org/archives/list/security-announ
+│                       │      │                  ├ [12]: https://github.com/python/cpython/issues/160898 
+│                       │      │                  ├ [13]: https://github.com/python/cpython/pull/160899 
+│                       │      │                  ├ [14]: https://linux.oracle.com/cve/CVE-2026-116566.html 
+│                       │      │                  ├ [15]: https://linux.oracle.com/errata/ELSA-2026-99691.html 
+│                       │      │                  ├ [16]: https://mail.python.org/archives/list/security-announ
 │                       │      │                  │       ce@python.org/thread/HCHE62VYTPYI6WOPJQDWUBR4CINBPSM7
 │                       │      │                  │       / 
-│                       │      │                  ├ [15]: https://nvd.nist.gov/vuln/detail/CVE-2026-116566 
-│                       │      │                  ╰ [16]: https://www.cve.org/CVERecord?id=CVE-2026-116566 
+│                       │      │                  ├ [17]: https://nvd.nist.gov/vuln/detail/CVE-2026-116566 
+│                       │      │                  ╰ [18]: https://www.cve.org/CVERecord?id=CVE-2026-116566 
 │                       │      ├ PublishedDate   : 2026-10-29T18:17:24.667Z 
 │                       │      ╰ LastModifiedDate: 2026-10-30T18:17:23.903Z 
 │                       ├ [3]  ╭ VulnerabilityID : CVE-2026-119170 
@@ -531,25 +533,27 @@
 │                       │      │                            ╰ V3Score : 5.3 
 │                       │      ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/10/29/4 
 │                       │      │                  ├ [1] : https://access.redhat.com/errata/RHSA-2026:104736 
-│                       │      │                  ├ [2] : https://access.redhat.com/security/cve/CVE-2026-116566 
-│                       │      │                  ├ [3] : https://bugzilla.redhat.com/2563615 
-│                       │      │                  ├ [4] : https://bugzilla.redhat.com/show_bug.cgi?id=2563615 
-│                       │      │                  ├ [5] : https://creativecommons.org/licenses/by/4.0/ 
-│                       │      │                  ├ [6] : https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
+│                       │      │                  ├ [2] : https://access.redhat.com/errata/RHSA-2026:99691 
+│                       │      │                  ├ [3] : https://access.redhat.com/security/cve/CVE-2026-116566 
+│                       │      │                  ├ [4] : https://bugzilla.redhat.com/2559388 
+│                       │      │                  ├ [5] : https://bugzilla.redhat.com/2563615 
+│                       │      │                  ├ [6] : https://bugzilla.redhat.com/show_bug.cgi?id=2563615 
+│                       │      │                  ├ [7] : https://creativecommons.org/licenses/by/4.0/ 
+│                       │      │                  ├ [8] : https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-116566 
-│                       │      │                  ├ [7] : https://errata.almalinux.org/9/ALSA-2026-104736.html 
-│                       │      │                  ├ [8] : https://errata.rockylinux.org/RLSA-2026:104736 
-│                       │      │                  ├ [9] : https://github.com/python/cpython/commit/131a3a66c5f4
+│                       │      │                  ├ [9] : https://errata.almalinux.org/8/ALSA-2026-99691.html 
+│                       │      │                  ├ [10]: https://errata.rockylinux.org/RLSA-2026:104736 
+│                       │      │                  ├ [11]: https://github.com/python/cpython/commit/131a3a66c5f4
 │                       │      │                  │       00b588f9fd2732a5ed4e89623ee3 
-│                       │      │                  ├ [10]: https://github.com/python/cpython/issues/160898 
-│                       │      │                  ├ [11]: https://github.com/python/cpython/pull/160899 
-│                       │      │                  ├ [12]: https://linux.oracle.com/cve/CVE-2026-116566.html 
-│                       │      │                  ├ [13]: https://linux.oracle.com/errata/ELSA-2026-99691.html 
-│                       │      │                  ├ [14]: https://mail.python.org/archives/list/security-announ
+│                       │      │                  ├ [12]: https://github.com/python/cpython/issues/160898 
+│                       │      │                  ├ [13]: https://github.com/python/cpython/pull/160899 
+│                       │      │                  ├ [14]: https://linux.oracle.com/cve/CVE-2026-116566.html 
+│                       │      │                  ├ [15]: https://linux.oracle.com/errata/ELSA-2026-99691.html 
+│                       │      │                  ├ [16]: https://mail.python.org/archives/list/security-announ
 │                       │      │                  │       ce@python.org/thread/HCHE62VYTPYI6WOPJQDWUBR4CINBPSM7
 │                       │      │                  │       / 
-│                       │      │                  ├ [15]: https://nvd.nist.gov/vuln/detail/CVE-2026-116566 
-│                       │      │                  ╰ [16]: https://www.cve.org/CVERecord?id=CVE-2026-116566 
+│                       │      │                  ├ [17]: https://nvd.nist.gov/vuln/detail/CVE-2026-116566 
+│                       │      │                  ╰ [18]: https://www.cve.org/CVERecord?id=CVE-2026-116566 
 │                       │      ├ PublishedDate   : 2026-10-29T18:17:24.667Z 
 │                       │      ╰ LastModifiedDate: 2026-10-30T18:17:23.903Z 
 │                       ├ [10] ╭ VulnerabilityID : CVE-2026-119170 
@@ -917,25 +921,27 @@
 │                       │      │                            ╰ V3Score : 5.3 
 │                       │      ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/10/29/4 
 │                       │      │                  ├ [1] : https://access.redhat.com/errata/RHSA-2026:104736 
-│                       │      │                  ├ [2] : https://access.redhat.com/security/cve/CVE-2026-116566 
-│                       │      │                  ├ [3] : https://bugzilla.redhat.com/2563615 
-│                       │      │                  ├ [4] : https://bugzilla.redhat.com/show_bug.cgi?id=2563615 
-│                       │      │                  ├ [5] : https://creativecommons.org/licenses/by/4.0/ 
-│                       │      │                  ├ [6] : https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
+│                       │      │                  ├ [2] : https://access.redhat.com/errata/RHSA-2026:99691 
+│                       │      │                  ├ [3] : https://access.redhat.com/security/cve/CVE-2026-116566 
+│                       │      │                  ├ [4] : https://bugzilla.redhat.com/2559388 
+│                       │      │                  ├ [5] : https://bugzilla.redhat.com/2563615 
+│                       │      │                  ├ [6] : https://bugzilla.redhat.com/show_bug.cgi?id=2563615 
+│                       │      │                  ├ [7] : https://creativecommons.org/licenses/by/4.0/ 
+│                       │      │                  ├ [8] : https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-116566 
-│                       │      │                  ├ [7] : https://errata.almalinux.org/9/ALSA-2026-104736.html 
-│                       │      │                  ├ [8] : https://errata.rockylinux.org/RLSA-2026:104736 
-│                       │      │                  ├ [9] : https://github.com/python/cpython/commit/131a3a66c5f4
+│                       │      │                  ├ [9] : https://errata.almalinux.org/8/ALSA-2026-99691.html 
+│                       │      │                  ├ [10]: https://errata.rockylinux.org/RLSA-2026:104736 
+│                       │      │                  ├ [11]: https://github.com/python/cpython/commit/131a3a66c5f4
 │                       │      │                  │       00b588f9fd2732a5ed4e89623ee3 
-│                       │      │                  ├ [10]: https://github.com/python/cpython/issues/160898 
-│                       │      │                  ├ [11]: https://github.com/python/cpython/pull/160899 
-│                       │      │                  ├ [12]: https://linux.oracle.com/cve/CVE-2026-116566.html 
-│                       │      │                  ├ [13]: https://linux.oracle.com/errata/ELSA-2026-99691.html 
-│                       │      │                  ├ [14]: https://mail.python.org/archives/list/security-announ
+│                       │      │                  ├ [12]: https://github.com/python/cpython/issues/160898 
+│                       │      │                  ├ [13]: https://github.com/python/cpython/pull/160899 
+│                       │      │                  ├ [14]: https://linux.oracle.com/cve/CVE-2026-116566.html 
+│                       │      │                  ├ [15]: https://linux.oracle.com/errata/ELSA-2026-99691.html 
+│                       │      │                  ├ [16]: https://mail.python.org/archives/list/security-announ
 │                       │      │                  │       ce@python.org/thread/HCHE62VYTPYI6WOPJQDWUBR4CINBPSM7
 │                       │      │                  │       / 
-│                       │      │                  ├ [15]: https://nvd.nist.gov/vuln/detail/CVE-2026-116566 
-│                       │      │                  ╰ [16]: https://www.cve.org/CVERecord?id=CVE-2026-116566 
+│                       │      │                  ├ [17]: https://nvd.nist.gov/vuln/detail/CVE-2026-116566 
+│                       │      │                  ╰ [18]: https://www.cve.org/CVERecord?id=CVE-2026-116566 
 │                       │      ├ PublishedDate   : 2026-10-29T18:17:24.667Z 
 │                       │      ╰ LastModifiedDate: 2026-10-30T18:17:23.903Z 
 │                       ├ [17] ╭ VulnerabilityID : CVE-2026-119170 
@@ -1303,25 +1309,27 @@
 │                       │      │                            ╰ V3Score : 5.3 
 │                       │      ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/10/29/4 
 │                       │      │                  ├ [1] : https://access.redhat.com/errata/RHSA-2026:104736 
-│                       │      │                  ├ [2] : https://access.redhat.com/security/cve/CVE-2026-116566 
-│                       │      │                  ├ [3] : https://bugzilla.redhat.com/2563615 
-│                       │      │                  ├ [4] : https://bugzilla.redhat.com/show_bug.cgi?id=2563615 
-│                       │      │                  ├ [5] : https://creativecommons.org/licenses/by/4.0/ 
-│                       │      │                  ├ [6] : https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
+│                       │      │                  ├ [2] : https://access.redhat.com/errata/RHSA-2026:99691 
+│                       │      │                  ├ [3] : https://access.redhat.com/security/cve/CVE-2026-116566 
+│                       │      │                  ├ [4] : https://bugzilla.redhat.com/2559388 
+│                       │      │                  ├ [5] : https://bugzilla.redhat.com/2563615 
+│                       │      │                  ├ [6] : https://bugzilla.redhat.com/show_bug.cgi?id=2563615 
+│                       │      │                  ├ [7] : https://creativecommons.org/licenses/by/4.0/ 
+│                       │      │                  ├ [8] : https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-20
 │                       │      │                  │       26-116566 
-│                       │      │                  ├ [7] : https://errata.almalinux.org/9/ALSA-2026-104736.html 
-│                       │      │                  ├ [8] : https://errata.rockylinux.org/RLSA-2026:104736 
-│                       │      │                  ├ [9] : https://github.com/python/cpython/commit/131a3a66c5f4
+│                       │      │                  ├ [9] : https://errata.almalinux.org/8/ALSA-2026-99691.html 
+│                       │      │                  ├ [10]: https://errata.rockylinux.org/RLSA-2026:104736 
+│                       │      │                  ├ [11]: https://github.com/python/cpython/commit/131a3a66c5f4
 │                       │      │                  │       00b588f9fd2732a5ed4e89623ee3 
-│                       │      │                  ├ [10]: https://github.com/python/cpython/issues/160898 
-│                       │      │                  ├ [11]: https://github.com/python/cpython/pull/160899 
-│                       │      │                  ├ [12]: https://linux.oracle.com/cve/CVE-2026-116566.html 
-│                       │      │                  ├ [13]: https://linux.oracle.com/errata/ELSA-2026-99691.html 
-│                       │      │                  ├ [14]: https://mail.python.org/archives/list/security-announ
+│                       │      │                  ├ [12]: https://github.com/python/cpython/issues/160898 
+│                       │      │                  ├ [13]: https://github.com/python/cpython/pull/160899 
+│                       │      │                  ├ [14]: https://linux.oracle.com/cve/CVE-2026-116566.html 
+│                       │      │                  ├ [15]: https://linux.oracle.com/errata/ELSA-2026-99691.html 
+│                       │      │                  ├ [16]: https://mail.python.org/archives/list/security-announ
 │                       │      │                  │       ce@python.org/thread/HCHE62VYTPYI6WOPJQDWUBR4CINBPSM7
 │                       │      │                  │       / 
-│                       │      │                  ├ [15]: https://nvd.nist.gov/vuln/detail/CVE-2026-116566 
-│                       │      │                  ╰ [16]: https://www.cve.org/CVERecord?id=CVE-2026-116566 
+│                       │      │                  ├ [17]: https://nvd.nist.gov/vuln/detail/CVE-2026-116566 
+│                       │      │                  ╰ [18]: https://www.cve.org/CVERecord?id=CVE-2026-116566 
 │                       │      ├ PublishedDate   : 2026-10-29T18:17:24.667Z 
 │                       │      ╰ LastModifiedDate: 2026-10-30T18:17:23.903Z 
 │                       ├ [24] ╭ VulnerabilityID : CVE-2026-119170 
