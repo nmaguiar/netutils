@@ -81,6 +81,796 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-140044
     PublishedDate: '2026-12-01T18:17:26.577Z'
     LastModifiedDate: '2026-12-01T22:17:59.123Z'
+  - VulnerabilityID: CVE-2026-111480
+    PkgID: curl@8.23.0-r0
+    PkgName: curl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a9d9c41342c3c034
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111480
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:3a1572e4af58e60400ef41a99544e5a120a842f77d785a70ca7e400f8ccb2de4
+    Title: 'curl: curl_easy_pause UAF from within callback - #653'
+    Description: A flaw was found in curl. Calling the curl_easy_pause function from within an application callback triggers a use-after-free (UAF) condition, where the system attempts to access memory that has already been released. An attacker capable of influencing application callback execution could exploit this issue to crash the application, causing a denial of service.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:H
+        V3Score: 6.2
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111480
+    - https://curl.se/docs/CVE-2026-111480.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111480
+    - https://www.cve.org/CVERecord?id=CVE-2026-111480
+  - VulnerabilityID: CVE-2026-111484
+    PkgID: curl@8.23.0-r0
+    PkgName: curl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a9d9c41342c3c034
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111484
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:af66cd3420471af760468f755ab7d56ad6348aaec88a5d92b1f1c1f154cd4b47
+    Title: 'curl: OpenSSL with SecTrust accepts bad OCSP staples'
+    Description: A flaw was found in curl. When verifying security certificates using Apple SecTrust, curl defers Online Certificate Status Protocol (OCSP) staple evaluation entirely to the system framework without conducting its own validation checks. A remote server or network attacker can exploit this weakness by serving unverified, stale, or forged certificate status information during connection setup. This flaw allows the connection to succeed despite invalid status data, leading to improper certificate validation.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111484
+    - https://curl.se/docs/CVE-2026-111484.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111484
+    - https://www.cve.org/CVERecord?id=CVE-2026-111484
+  - VulnerabilityID: CVE-2026-111878
+    PkgID: curl@8.23.0-r0
+    PkgName: curl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a9d9c41342c3c034
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111878
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:0734b2d874cb6db08d2fd1d4a5ae17ea86b8143c5b3350e7b211061d0fd518d8
+    Title: 'curl: OpenSSL provider UAF on TLS shutdown'
+    Description: A flaw was found in curl. When tearing down a network connection that uses an OpenSSL provider via the multi interface, curl can access memory after it has been freed. A remote attacker could exploit this Use-After-Free (UAF) memory corruption vulnerability to crash the application, resulting in a denial of service.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H
+        V3Score: 6.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111878
+    - https://curl.se/docs/CVE-2026-111878.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111878
+    - https://www.cve.org/CVERecord?id=CVE-2026-111878
+  - VulnerabilityID: CVE-2026-111952
+    PkgID: curl@8.23.0-r0
+    PkgName: curl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a9d9c41342c3c034
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111952
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:307f4bd6df00ac897255c1feb24decf0cb57f5e0f64d6fead77655feb4a40a39
+    Title: 'curl: OpenSSL provider use-after-free again'
+    Description: A flaw was found in curl. An attacker could cause a denial of service (DoS) or potentially execute arbitrary code when an application shuts down reusable secure network connections. This issue occurs when libcurl improperly manages memory context references for reusable Transport Layer Security (TLS) connections configured with OpenSSL. When a transfer handle is destroyed prematurely, the active connection retains a pointer to freed memory, resulting in a use-after-free condition upon connection shutdown.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H
+        V3Score: 6.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111952
+    - https://curl.se/docs/CVE-2026-111952.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111952
+    - https://www.cve.org/CVERecord?id=CVE-2026-111952
+  - VulnerabilityID: CVE-2026-111954
+    PkgID: curl@8.23.0-r0
+    PkgName: curl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a9d9c41342c3c034
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111954
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:e762dd6617e5c5dbedbfde594a71aec54a969d9eac1dfece61c811f8ef45f7fc
+    Title: 'curl: upload reader failed redirect UAF'
+    Description: A flaw was found in curl. When curl reuses a session handle after a redirected request fails, it does not properly clear the internal request state. A subsequent transfer using a non-HTTP protocol on the reused handle can trigger a read of previously freed memory. A remote attacker could exploit this issue to cause an application crash, leading to a denial of service, or potentially expose sensitive memory contents.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H
+        V3Score: 6.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111954
+    - https://curl.se/docs/CVE-2026-111954.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111954
+    - https://www.cve.org/CVERecord?id=CVE-2026-111954
+  - VulnerabilityID: CVE-2026-125700
+    PkgID: curl@8.23.0-r0
+    PkgName: curl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a9d9c41342c3c034
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-125700
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:db8475f5951b6d7b9d79786e2fdc7cf9f7d04c0de215bc172d8e7de80a5e39d2
+    Title: 'curl: borrowed header list duphandle UAF'
+    Description: A flaw was found in curl. When performing email transfers over Simple Mail Transfer Protocol (SMTP) or Internet Message Access Protocol (IMAP), clearing the header list and subsequently duplicating the session handle causes curl to access previously freed memory. An attacker could exploit this vulnerability to crash the application, resulting in a denial of service (DoS), or potentially access unauthorized memory contents.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H
+        V3Score: 6.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-125700
+    - https://curl.se/docs/CVE-2026-125700.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-125700
+    - https://www.cve.org/CVERecord?id=CVE-2026-125700
+  - VulnerabilityID: CVE-2026-111481
+    PkgID: curl@8.23.0-r0
+    PkgName: curl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a9d9c41342c3c034
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111481
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:c874d664796bbebeea528b5077e68b7f2ada688393f3410aef4dd932fdd1a9b9
+    Title: 'curl: server-set cookie still aborts cookie jar load - #654'
+    Description: A flaw was found in curl. A remote HTTP (Hypertext Transfer Protocol) server can supply an excessively long cookie name and value, causing curl to save a record in its cookie storage file that exceeds line-length parsing limits. Consequently, subsequent curl operations reading from that cookie storage file prematurely stop parsing and ignore all remaining valid cookies. This can result in unexpected session or authentication failures for applications that rely on saved cookies.
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111481
+    - https://curl.se/docs/CVE-2026-111481.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111481
+    - https://www.cve.org/CVERecord?id=CVE-2026-111481
+  - VulnerabilityID: CVE-2026-111950
+    PkgID: curl@8.23.0-r0
+    PkgName: curl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a9d9c41342c3c034
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111950
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:e389565e11e3bffd06e2c93d23cfcfb05be27334b5bb65661508ad435f636509
+    Title: 'curl: TLS session cache diff scheme reuse'
+    Description: A flaw was found in curl. When establishing secure connections, curl may improperly reuse a Transport Layer Security (TLS) session created for one URL scheme when connecting to the same hostname and port using a different scheme. An unauthenticated remote attacker could exploit this flaw by triggering requests across different protocols, leading to connection failures and a denial of service (DoS).
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111950
+    - https://curl.se/docs/CVE-2026-111950.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111950
+    - https://www.cve.org/CVERecord?id=CVE-2026-111950
+  - VulnerabilityID: CVE-2026-111951
+    PkgID: curl@8.23.0-r0
+    PkgName: curl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a9d9c41342c3c034
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111951
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:8cc6ac44048f0e16e63b19c1c1ea1c914b6827d9712f0cb3793eec95962083bb
+    Title: 'curl: curl -OJ truncate without filename'
+    Description: A flaw was found in curl. When curl is instructed to save downloads using server-provided filenames, a malicious remote server can supply crafted HTTP response headers. This flaw allows the server to trigger the unintended truncation of existing local files, resulting in data loss.
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111951
+    - https://curl.se/docs/CVE-2026-111951.html
+    - https://github.com/curl/curl-www/pull/660
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111951
+    - https://www.cve.org/CVERecord?id=CVE-2026-111951
+  - VulnerabilityID: CVE-2026-124333
+    PkgID: curl@8.23.0-r0
+    PkgName: curl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a9d9c41342c3c034
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124333
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:5433d524a539668524a2b7441172cb05b192fee3d1cdb5f60efab24687b3bf8b
+    Title: 'curl: pinning bypass with TLS early data'
+    Description: A flaw was found in curl. When TLS early data—a feature allowing data transmission before completing the secure connection handshake—is enabled alongside public key pinning, curl fails to properly enforce public key validation. An on-path attacker holding a certificate issued by a trusted Certificate Authority (CA) can exploit this vulnerability to bypass the public key pin check. This flaw may allow an attacker to intercept or tamper with encrypted network traffic.
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-124333
+    - https://curl.se/docs/CVE-2026-124333.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-124333
+    - https://www.cve.org/CVERecord?id=CVE-2026-124333
+  - VulnerabilityID: CVE-2026-124334
+    PkgID: curl@8.23.0-r0
+    PkgName: curl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a9d9c41342c3c034
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124334
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:194bc36c62a654163948079e03efae73bcb0dcdfde2f71be728ff0f765ba4343
+    Title: 'curl: SCP upload failure ignored'
+    Description: A flaw was found in curl. An on-path attacker (a network attacker positioned between the client and server) can truncate a Secure Copy Protocol (SCP) file upload when curl uses the libssh2 backend. By prematurely terminating the transfer stream, the attacker causes curl to incorrectly report a successful upload, leading to undetected incomplete file transfers.
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L
+        V3Score: 3.7
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-124334
+    - https://curl.se/docs/CVE-2026-124334.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-124334
+    - https://www.cve.org/CVERecord?id=CVE-2026-124334
+  - VulnerabilityID: CVE-2026-125701
+    PkgID: curl@8.23.0-r0
+    PkgName: curl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a9d9c41342c3c034
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-125701
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:f648a2a0c38653ab447364b3c57c6bc9c21a28d7e7178019a1c5f796046ca600
+    Title: 'curl: HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin'
+    Description: A flaw was found in curl. A malicious remote server can improperly receive the user name and password configured for a user's proxy server. This issue occurs when curl connects to an HTTPS destination using the HTTP/3 protocol through an HTTP/2 proxy. Consequently, an attacker controlling the destination server can obtain proxy authentication credentials, resulting in information disclosure.
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-125701
+    - https://curl.se/docs/CVE-2026-125701.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-125701
+    - https://www.cve.org/CVERecord?id=CVE-2026-125701
+  - VulnerabilityID: CVE-2026-111480
+    PkgID: curl-doc@8.23.0-r0
+    PkgName: curl-doc
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl-doc@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: 8a3c885dec0e4b2c
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111480
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:1684d014b29beb14bc253515f95f1074ac28e06bffe7978322f8eb4f80af5e63
+    Title: 'curl: curl_easy_pause UAF from within callback - #653'
+    Description: A flaw was found in curl. Calling the curl_easy_pause function from within an application callback triggers a use-after-free (UAF) condition, where the system attempts to access memory that has already been released. An attacker capable of influencing application callback execution could exploit this issue to crash the application, causing a denial of service.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:H
+        V3Score: 6.2
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111480
+    - https://curl.se/docs/CVE-2026-111480.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111480
+    - https://www.cve.org/CVERecord?id=CVE-2026-111480
+  - VulnerabilityID: CVE-2026-111484
+    PkgID: curl-doc@8.23.0-r0
+    PkgName: curl-doc
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl-doc@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: 8a3c885dec0e4b2c
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111484
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:5307dcc20e33e746c96a3629cb7934c21e54ead7a500c3438b4ffcd0c1f75415
+    Title: 'curl: OpenSSL with SecTrust accepts bad OCSP staples'
+    Description: A flaw was found in curl. When verifying security certificates using Apple SecTrust, curl defers Online Certificate Status Protocol (OCSP) staple evaluation entirely to the system framework without conducting its own validation checks. A remote server or network attacker can exploit this weakness by serving unverified, stale, or forged certificate status information during connection setup. This flaw allows the connection to succeed despite invalid status data, leading to improper certificate validation.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111484
+    - https://curl.se/docs/CVE-2026-111484.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111484
+    - https://www.cve.org/CVERecord?id=CVE-2026-111484
+  - VulnerabilityID: CVE-2026-111878
+    PkgID: curl-doc@8.23.0-r0
+    PkgName: curl-doc
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl-doc@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: 8a3c885dec0e4b2c
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111878
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:85ebb8494351c832a7d97807559cb62546c1c5f9c43e599885f62a65aade89fa
+    Title: 'curl: OpenSSL provider UAF on TLS shutdown'
+    Description: A flaw was found in curl. When tearing down a network connection that uses an OpenSSL provider via the multi interface, curl can access memory after it has been freed. A remote attacker could exploit this Use-After-Free (UAF) memory corruption vulnerability to crash the application, resulting in a denial of service.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H
+        V3Score: 6.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111878
+    - https://curl.se/docs/CVE-2026-111878.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111878
+    - https://www.cve.org/CVERecord?id=CVE-2026-111878
+  - VulnerabilityID: CVE-2026-111952
+    PkgID: curl-doc@8.23.0-r0
+    PkgName: curl-doc
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl-doc@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: 8a3c885dec0e4b2c
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111952
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:862aba7bcc02abffdf356640601c318770bde9d31c7f69579d8a9451d44ddac9
+    Title: 'curl: OpenSSL provider use-after-free again'
+    Description: A flaw was found in curl. An attacker could cause a denial of service (DoS) or potentially execute arbitrary code when an application shuts down reusable secure network connections. This issue occurs when libcurl improperly manages memory context references for reusable Transport Layer Security (TLS) connections configured with OpenSSL. When a transfer handle is destroyed prematurely, the active connection retains a pointer to freed memory, resulting in a use-after-free condition upon connection shutdown.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H
+        V3Score: 6.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111952
+    - https://curl.se/docs/CVE-2026-111952.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111952
+    - https://www.cve.org/CVERecord?id=CVE-2026-111952
+  - VulnerabilityID: CVE-2026-111954
+    PkgID: curl-doc@8.23.0-r0
+    PkgName: curl-doc
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl-doc@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: 8a3c885dec0e4b2c
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111954
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:0fa70b257f562b0b3c9d26c8c59e3f105f1f7b72bd527f321f06334aaa6dc902
+    Title: 'curl: upload reader failed redirect UAF'
+    Description: A flaw was found in curl. When curl reuses a session handle after a redirected request fails, it does not properly clear the internal request state. A subsequent transfer using a non-HTTP protocol on the reused handle can trigger a read of previously freed memory. A remote attacker could exploit this issue to cause an application crash, leading to a denial of service, or potentially expose sensitive memory contents.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H
+        V3Score: 6.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111954
+    - https://curl.se/docs/CVE-2026-111954.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111954
+    - https://www.cve.org/CVERecord?id=CVE-2026-111954
+  - VulnerabilityID: CVE-2026-125700
+    PkgID: curl-doc@8.23.0-r0
+    PkgName: curl-doc
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl-doc@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: 8a3c885dec0e4b2c
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-125700
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:b9385b3363d4246e1553e73c0825a51933c5275780f1b5c9e8c49783aa10d949
+    Title: 'curl: borrowed header list duphandle UAF'
+    Description: A flaw was found in curl. When performing email transfers over Simple Mail Transfer Protocol (SMTP) or Internet Message Access Protocol (IMAP), clearing the header list and subsequently duplicating the session handle causes curl to access previously freed memory. An attacker could exploit this vulnerability to crash the application, resulting in a denial of service (DoS), or potentially access unauthorized memory contents.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H
+        V3Score: 6.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-125700
+    - https://curl.se/docs/CVE-2026-125700.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-125700
+    - https://www.cve.org/CVERecord?id=CVE-2026-125700
+  - VulnerabilityID: CVE-2026-111481
+    PkgID: curl-doc@8.23.0-r0
+    PkgName: curl-doc
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl-doc@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: 8a3c885dec0e4b2c
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111481
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:107dc3daa97926ac5fa07999d529ce1417f36235843eb4b0a9398b1548e86a92
+    Title: 'curl: server-set cookie still aborts cookie jar load - #654'
+    Description: A flaw was found in curl. A remote HTTP (Hypertext Transfer Protocol) server can supply an excessively long cookie name and value, causing curl to save a record in its cookie storage file that exceeds line-length parsing limits. Consequently, subsequent curl operations reading from that cookie storage file prematurely stop parsing and ignore all remaining valid cookies. This can result in unexpected session or authentication failures for applications that rely on saved cookies.
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111481
+    - https://curl.se/docs/CVE-2026-111481.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111481
+    - https://www.cve.org/CVERecord?id=CVE-2026-111481
+  - VulnerabilityID: CVE-2026-111950
+    PkgID: curl-doc@8.23.0-r0
+    PkgName: curl-doc
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl-doc@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: 8a3c885dec0e4b2c
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111950
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:c5c1d45d549c3d66eb78f34d0af4ffcd1c5246497bb24610b2cc73454d94f057
+    Title: 'curl: TLS session cache diff scheme reuse'
+    Description: A flaw was found in curl. When establishing secure connections, curl may improperly reuse a Transport Layer Security (TLS) session created for one URL scheme when connecting to the same hostname and port using a different scheme. An unauthenticated remote attacker could exploit this flaw by triggering requests across different protocols, leading to connection failures and a denial of service (DoS).
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111950
+    - https://curl.se/docs/CVE-2026-111950.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111950
+    - https://www.cve.org/CVERecord?id=CVE-2026-111950
+  - VulnerabilityID: CVE-2026-111951
+    PkgID: curl-doc@8.23.0-r0
+    PkgName: curl-doc
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl-doc@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: 8a3c885dec0e4b2c
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111951
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:5fe5b2033dda0155306c3920268af2a6f644b9cf28233557b8a894e41f968b6e
+    Title: 'curl: curl -OJ truncate without filename'
+    Description: A flaw was found in curl. When curl is instructed to save downloads using server-provided filenames, a malicious remote server can supply crafted HTTP response headers. This flaw allows the server to trigger the unintended truncation of existing local files, resulting in data loss.
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111951
+    - https://curl.se/docs/CVE-2026-111951.html
+    - https://github.com/curl/curl-www/pull/660
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111951
+    - https://www.cve.org/CVERecord?id=CVE-2026-111951
+  - VulnerabilityID: CVE-2026-124333
+    PkgID: curl-doc@8.23.0-r0
+    PkgName: curl-doc
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl-doc@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: 8a3c885dec0e4b2c
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124333
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:110d491ba9b2294259a9c8ce59eba89f7ff7d700e595ba4000a5a3db9a789422
+    Title: 'curl: pinning bypass with TLS early data'
+    Description: A flaw was found in curl. When TLS early data—a feature allowing data transmission before completing the secure connection handshake—is enabled alongside public key pinning, curl fails to properly enforce public key validation. An on-path attacker holding a certificate issued by a trusted Certificate Authority (CA) can exploit this vulnerability to bypass the public key pin check. This flaw may allow an attacker to intercept or tamper with encrypted network traffic.
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-124333
+    - https://curl.se/docs/CVE-2026-124333.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-124333
+    - https://www.cve.org/CVERecord?id=CVE-2026-124333
+  - VulnerabilityID: CVE-2026-124334
+    PkgID: curl-doc@8.23.0-r0
+    PkgName: curl-doc
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl-doc@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: 8a3c885dec0e4b2c
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124334
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:3fbee650ac5234b3a60f5d8ef08848ae3e56156be56ef6cacc258243720c5273
+    Title: 'curl: SCP upload failure ignored'
+    Description: A flaw was found in curl. An on-path attacker (a network attacker positioned between the client and server) can truncate a Secure Copy Protocol (SCP) file upload when curl uses the libssh2 backend. By prematurely terminating the transfer stream, the attacker causes curl to incorrectly report a successful upload, leading to undetected incomplete file transfers.
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L
+        V3Score: 3.7
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-124334
+    - https://curl.se/docs/CVE-2026-124334.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-124334
+    - https://www.cve.org/CVERecord?id=CVE-2026-124334
+  - VulnerabilityID: CVE-2026-125701
+    PkgID: curl-doc@8.23.0-r0
+    PkgName: curl-doc
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/curl-doc@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: 8a3c885dec0e4b2c
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-125701
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:929e0a33f36f8ddf0de35000e5169d9f5ff99b52801d55276530d4814cc9b57f
+    Title: 'curl: HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin'
+    Description: A flaw was found in curl. A malicious remote server can improperly receive the user name and password configured for a user's proxy server. This issue occurs when curl connects to an HTTPS destination using the HTTP/3 protocol through an HTTP/2 proxy. Consequently, an attacker controlling the destination server can obtain proxy authentication credentials, resulting in information disclosure.
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-125701
+    - https://curl.se/docs/CVE-2026-125701.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-125701
+    - https://www.cve.org/CVERecord?id=CVE-2026-125701
   - VulnerabilityID: CVE-2026-127039
     PkgID: gnutls@3.8.13-r0
     PkgName: gnutls
@@ -177,10 +967,13 @@
     VendorSeverity:
       azure: 2
       photon: 2
+      ubuntu: 2
     References:
     - https://gitlab.com/gnutls/gnutls/-/work_items/1906
     - https://gnutls.org/security-new.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-127231
+    - https://www.cve.org/CVERecord?id=CVE-2026-127231
+    - https://www.openwall.com/lists/oss-security/2026/11/19/3
     PublishedDate: '2026-11-19T00:17:41.717Z'
     LastModifiedDate: '2026-11-23T16:06:05.54Z'
   - VulnerabilityID: CVE-2026-107364
@@ -218,7 +1011,6 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
     References:
-    - https://access.redhat.com/errata/RHSA-2026:104755
     - https://access.redhat.com/errata/RHSA-2026:99715
     - https://access.redhat.com/security/cve/CVE-2026-107364
     - https://bugzilla.redhat.com/2478440
@@ -254,12 +1046,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -278,8 +1072,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-107364.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/000212.html
@@ -316,6 +1109,7 @@
     - CWE-772
     VendorSeverity:
       alma: 3
+      amazon: 2
       azure: 2
       oracle-oval: 3
       photon: 2
@@ -410,12 +1204,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -434,8 +1230,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-112315.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-112315
@@ -469,6 +1264,7 @@
     - CWE-772
     VendorSeverity:
       alma: 3
+      amazon: 2
       azure: 2
       oracle-oval: 3
       photon: 2
@@ -563,12 +1359,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -587,8 +1385,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-112316.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-112316
@@ -622,6 +1419,7 @@
     - CWE-772
     VendorSeverity:
       alma: 3
+      amazon: 2
       azure: 2
       oracle-oval: 3
       photon: 2
@@ -716,12 +1514,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -740,8 +1540,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-112317.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-112317
@@ -775,6 +1574,7 @@
     - CWE-476
     VendorSeverity:
       alma: 3
+      amazon: 2
       azure: 2
       oracle-oval: 3
       photon: 2
@@ -869,12 +1669,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -893,8 +1695,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-112318.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-112318
@@ -1023,12 +1824,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -1047,8 +1850,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-112319.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-112319
@@ -1177,12 +1979,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -1201,8 +2005,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-112320.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-112320
@@ -1332,12 +2135,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -1356,8 +2161,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-112321.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-112321
@@ -1489,12 +2293,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -1513,8 +2319,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-112322.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-112322
@@ -1646,12 +2451,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -1670,8 +2477,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-112323.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-112323
@@ -1706,6 +2512,7 @@
     - CWE-348
     VendorSeverity:
       alma: 3
+      amazon: 2
       oracle-oval: 3
       redhat: 3
       rocky: 3
@@ -1715,7 +2522,6 @@
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:N
         V3Score: 7.4
     References:
-    - https://access.redhat.com/errata/RHSA-2026:104755
     - https://access.redhat.com/errata/RHSA-2026:99715
     - https://access.redhat.com/security/cve/CVE-2026-118380
     - https://bugzilla.redhat.com/2478440
@@ -1751,12 +2557,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -1775,8 +2583,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-118380.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/000212.html
@@ -1910,12 +2717,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -1934,8 +2743,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-119079.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-119079
@@ -1978,7 +2786,7 @@
       oracle-oval: 2
       photon: 3
       redhat: 2
-      rocky: 3
+      rocky: 2
       ubuntu: 2
     CVSS:
       julia:
@@ -1991,8 +2799,8 @@
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 5.9
     References:
-    - https://access.redhat.com/errata/RHSA-2026:16799
     - https://access.redhat.com/errata/RHSA-2026:19357
+    - https://access.redhat.com/errata/RHSA-2026:97456
     - https://access.redhat.com/security/cve/CVE-2026-40355
     - https://bugzilla.redhat.com/2463368
     - https://bugzilla.redhat.com/2463370
@@ -2006,7 +2814,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-40355
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-40356
     - https://errata.almalinux.org/9/ALSA-2026-19357.html
-    - https://errata.rockylinux.org/RLSA-2026:16799
+    - https://errata.rockylinux.org/RLSA-2026:97456
     - https://github.com/advisories/GHSA-8qgv-wm66-hrmc
     - https://github.com/krb5/krb5/commit/2e75f0d9362fb979f5fc92829431a590a130929f
     - https://linux.oracle.com/cve/CVE-2026-40355.html
@@ -2051,7 +2859,7 @@
       oracle-oval: 2
       photon: 3
       redhat: 2
-      rocky: 3
+      rocky: 2
       ubuntu: 2
     CVSS:
       julia:
@@ -2064,8 +2872,8 @@
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 5.9
     References:
-    - https://access.redhat.com/errata/RHSA-2026:16799
     - https://access.redhat.com/errata/RHSA-2026:19357
+    - https://access.redhat.com/errata/RHSA-2026:97456
     - https://access.redhat.com/security/cve/CVE-2026-40356
     - https://bugzilla.redhat.com/2463368
     - https://bugzilla.redhat.com/2463370
@@ -2076,7 +2884,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-40355
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-40356
     - https://errata.almalinux.org/9/ALSA-2026-19357.html
-    - https://errata.rockylinux.org/RLSA-2026:16799
+    - https://errata.rockylinux.org/RLSA-2026:97456
     - https://github.com/advisories/GHSA-f7p3-6rhj-p7jv
     - https://github.com/krb5/krb5/commit/2e75f0d9362fb979f5fc92829431a590a130929f
     - https://linux.oracle.com/cve/CVE-2026-40356.html
@@ -2123,7 +2931,6 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N
         V3Score: 8.1
     References:
-    - https://access.redhat.com/errata/RHSA-2026:104755
     - https://access.redhat.com/errata/RHSA-2026:99715
     - https://access.redhat.com/security/cve/CVE-2026-71199
     - https://bugzilla.redhat.com/2478440
@@ -2159,12 +2966,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -2183,9 +2992,8 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
+    - https://errata.rockylinux.org/RLSA-2026:99715
     - https://github.com/krb5/krb5/commit/d97f92d1afd8c44b84c43ef16eb3eb1d7ed879b4
-    - https://issues.redhat.com/browse/RHEL-142575
     - https://linux.oracle.com/cve/CVE-2026-71199.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/000212.html
@@ -2232,7 +3040,6 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
     References:
-    - https://access.redhat.com/errata/RHSA-2026:104755
     - https://access.redhat.com/errata/RHSA-2026:99715
     - https://access.redhat.com/security/cve/CVE-2026-71200
     - https://bugzilla.redhat.com/2478440
@@ -2268,12 +3075,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -2292,8 +3101,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-71200.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/000212.html
@@ -2304,7 +3112,7 @@
     - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-71200
     PublishedDate: '2026-12-15T06:20:38.033Z'
-    LastModifiedDate: '2026-12-15T06:20:38.033Z'
+    LastModifiedDate: '2026-12-15T15:18:20.683Z'
   - VulnerabilityID: CVE-2026-107708
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
@@ -2330,6 +3138,7 @@
     - CWE-476
     VendorSeverity:
       alma: 3
+      amazon: 2
       oracle-oval: 3
       photon: 2
       redhat: 2
@@ -2340,7 +3149,6 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:N/I:N/A:H
         V3Score: 4.9
     References:
-    - https://access.redhat.com/errata/RHSA-2026:99624
     - https://access.redhat.com/errata/RHSA-2026:99715
     - https://access.redhat.com/security/cve/CVE-2026-107708
     - https://bugzilla.redhat.com/2478440
@@ -2402,7 +3210,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:99624
+    - https://errata.rockylinux.org/RLSA-2026:99715
     - https://github.com/krb5/krb5
     - https://github.com/krb5/krb5/blob/krb5-1.22.2-final/src/kdc/kdc_util.c#L639-L676
     - https://github.com/krb5/krb5/commit/a88a18cafa1040a0c4f9c8d08288fc98831ec86d
@@ -2441,6 +3249,7 @@
     - CWE-476
     VendorSeverity:
       alma: 3
+      amazon: 2
       azure: 2
       oracle-oval: 3
       photon: 2
@@ -2452,7 +3261,6 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:N/A:H
         V3Score: 6.5
     References:
-    - https://access.redhat.com/errata/RHSA-2026:104755
     - https://access.redhat.com/errata/RHSA-2026:99715
     - https://access.redhat.com/security/cve/CVE-2026-107778
     - https://bugzilla.redhat.com/2478440
@@ -2488,12 +3296,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -2512,13 +3322,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
+    - https://errata.rockylinux.org/RLSA-2026:99715
     - https://github.com/krb5/krb5
     - https://github.com/krb5/krb5/blob/krb5-1.22.2-final/src/lib/krb5/krb/rd_cred.c#L77-L112
     - https://github.com/krb5/krb5/commit/48afa9abb89ab2176bb20624d87d010b9984fc08
     - https://github.com/krb5/krb5/commit/62196e2b269159a5465f5b8d0ed7cf6f29c3282a
     - https://github.com/krb5/krb5/pull/1511
-    - https://issues.redhat.com/browse/RHEL-142575
     - https://linux.oracle.com/cve/CVE-2026-107778.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107778
@@ -2552,6 +3361,7 @@
     - CWE-863
     VendorSeverity:
       alma: 3
+      amazon: 2
       oracle-oval: 3
       redhat: 2
       rocky: 3
@@ -2561,7 +3371,6 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:L
         V3Score: 6.7
     References:
-    - https://access.redhat.com/errata/RHSA-2026:104755
     - https://access.redhat.com/errata/RHSA-2026:99715
     - https://access.redhat.com/security/cve/CVE-2026-107884
     - https://bugzilla.redhat.com/2478440
@@ -2597,12 +3406,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -2621,8 +3432,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-107884.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/000212.html
@@ -2633,7 +3443,7 @@
     - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-107884
     PublishedDate: '2026-12-15T06:20:16.313Z'
-    LastModifiedDate: '2026-12-15T06:20:16.313Z'
+    LastModifiedDate: '2026-12-15T17:17:47.7Z'
   - VulnerabilityID: CVE-2026-111423
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
@@ -2659,6 +3469,7 @@
     - CWE-347
     VendorSeverity:
       alma: 3
+      amazon: 2
       oracle-oval: 3
       redhat: 2
       rocky: 3
@@ -2668,7 +3479,6 @@
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:L/I:L/A:N
         V3Score: 4.2
     References:
-    - https://access.redhat.com/errata/RHSA-2026:104755
     - https://access.redhat.com/errata/RHSA-2026:99715
     - https://access.redhat.com/security/cve/CVE-2026-111423
     - https://bugzilla.redhat.com/2478440
@@ -2704,12 +3514,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -2728,8 +3540,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-111423.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://mailman.mit.edu/pipermail/kerberos-announce/2026q4/000212.html
@@ -2740,7 +3551,7 @@
     - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-111423
     PublishedDate: '2026-12-15T06:20:16.483Z'
-    LastModifiedDate: '2026-12-15T06:20:16.483Z'
+    LastModifiedDate: '2026-12-15T16:18:00.09Z'
   - VulnerabilityID: CVE-2026-112314
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
@@ -2766,6 +3577,7 @@
     - CWE-772
     VendorSeverity:
       alma: 3
+      amazon: 2
       azure: 2
       oracle-oval: 3
       photon: 3
@@ -2860,12 +3672,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479331
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479394
     - https://bugzilla.redhat.com/show_bug.cgi?id=2479403
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2548262
     - https://bugzilla.redhat.com/show_bug.cgi?id=2548269
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563453
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563461
     - https://bugzilla.redhat.com/show_bug.cgi?id=2569161
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107364
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107708
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107778
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-107884
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-111423
@@ -2884,8 +3698,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71199
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
-    - https://errata.rockylinux.org/RLSA-2026:104755
-    - https://issues.redhat.com/browse/RHEL-142575
+    - https://errata.rockylinux.org/RLSA-2026:99715
     - https://linux.oracle.com/cve/CVE-2026-112314.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-112314
@@ -2920,7 +3733,7 @@
     References:
     - https://web.mit.edu/kerberos/krb5-1.22/
     PublishedDate: '2026-12-15T06:20:19.547Z'
-    LastModifiedDate: '2026-12-15T06:20:19.547Z'
+    LastModifiedDate: '2026-12-15T16:18:06.45Z'
   - VulnerabilityID: CVE-2026-131918
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
@@ -2974,7 +3787,7 @@
     References:
     - https://web.mit.edu/kerberos/krb5-1.22/
     PublishedDate: '2026-12-15T06:20:23.5Z'
-    LastModifiedDate: '2026-12-15T06:20:23.5Z'
+    LastModifiedDate: '2026-12-15T16:18:12.8Z'
   - VulnerabilityID: CVE-2026-138338
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
@@ -3001,7 +3814,7 @@
     References:
     - https://web.mit.edu/kerberos/krb5-1.22/
     PublishedDate: '2026-12-15T03:17:52.053Z'
-    LastModifiedDate: '2026-12-15T03:17:52.053Z'
+    LastModifiedDate: '2026-12-15T17:17:52.237Z'
   - VulnerabilityID: CVE-2026-144713
     PkgID: krb5-libs@1.22.2-r1
     PkgName: krb5-libs
@@ -3144,7 +3957,6 @@
         V3Score: 7.5
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-107494
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -3187,13 +3999,13 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-9x26-7724-x23j
     - https://github.com/openssl/openssl/commit/734c6cd7444bdbf589bfec917e47598c1b21ddd3
     - https://github.com/openssl/openssl/commit/c94e74a0d6273109ac86ad98ce42354c60499d1d
     - https://github.com/openssl/openssl/commit/dec00b87a89e8f81cef0e50cbbecdfad4d377849
     - https://github.com/openssl/openssl/pull/33544
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-107494.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107494
@@ -3276,7 +4088,6 @@
         V3Score: 7.5
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-124709
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -3319,12 +4130,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-v2xh-2vwr-xq7g
     - https://github.com/openssl/openssl/commit/22291a6af12f158fbb13bfbd572a33dbdbf290d2
     - https://github.com/openssl/openssl/commit/ead311df1037e7994a6d86c7e862d71ad59c52c7
     - https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-124709.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124709
@@ -3413,7 +4224,6 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-107496
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -3456,12 +4266,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-vv67-6crp-mvmp
     - https://github.com/openssl/openssl/commit/36e15b618decdff1b116eead6747718e6e729ad2
     - https://github.com/openssl/openssl/commit/a0051cfe699bf5a047bc1c4faef65f80f7987366
     - https://github.com/openssl/openssl/commit/a8531368ddb1f86d2a2782a8b693926bb67b59e7
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-107496.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107496
@@ -3544,7 +4354,6 @@
         V3Score: 5.3
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-121482
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -3587,13 +4396,13 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-frqh-hqg8-j36v
     - https://github.com/openssl/openssl/commit/14a9f9ad6e8a17437fb75545f33e4fc56e9d41f6
     - https://github.com/openssl/openssl/commit/468c287cf451a834b370b69ab321b8ffdfac23aa
     - https://github.com/openssl/openssl/commit/c37874e29c43e86f5ed94d02275f1c31cf68afb3
     - https://github.com/openssl/openssl/pull/33546
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-121482.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121482
@@ -3671,7 +4480,6 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-84786
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -3714,13 +4522,13 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-fwhc-6r4g-7gqw
     - https://github.com/openssl/openssl/commit/1ad851363d5b8588b0d40edcc045fd633e93f0c2
     - https://github.com/openssl/openssl/commit/a7e57082ccb27330a42f5f116a4e125b13bdcfef
     - https://github.com/openssl/openssl/commit/fecc9ee387f3be48afdaced3aeef243dc1566aab
     - https://github.com/openssl/openssl/pull/33634
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-84786.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84786
@@ -3794,7 +4602,6 @@
         V3Score: 5.4
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-95691
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -3837,12 +4644,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-q8c3-jq6j-fc5f
     - https://github.com/openssl/openssl/commit/dd90ceb99a3c2ddba336bb4a00be9ebabd84c2a1
     - https://github.com/openssl/openssl/commit/ec9d4de9d03989b29db5a3d7efdb4c285deaf386
     - https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b206d95385bd42f
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-95691.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95691
@@ -3928,7 +4735,6 @@
         V3Score: 4.8
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-95692
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -3971,12 +4777,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-529p-7xq5-2rq6
     - https://github.com/openssl/openssl/commit/257a3427aa0ef8d9dd2ef5b3e2d1c021a221b116
     - https://github.com/openssl/openssl/commit/510872388f5d145cf870868b3d288a23822cb776
     - https://github.com/openssl/openssl/commit/70a47ac78b6f3be1b22fb1551bd0bfcff4f29613
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-95692.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95692
@@ -4073,7 +4879,6 @@
         V3Score: 3.7
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-107493
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -4116,12 +4921,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-jvvm-vvmf-jf3r
     - https://github.com/openssl/openssl/commit/0486dfadfec558e1808f59d35a8d79e541c4e7d7
     - https://github.com/openssl/openssl/commit/c57a5ccf0c060755b5494a6870922b7c6cdd7dd8
     - https://github.com/openssl/openssl/commit/c8f6d04f8e6d40b1bf83334e4a2ec9daf5943a3d
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-107493.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107493
@@ -4276,7 +5081,6 @@
         V3Score: 3.7
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-84785
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -4319,12 +5123,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-p7pj-vwgw-498c
     - https://github.com/openssl/openssl/commit/05bfccf68184665b989dc7001fc5f1f885f84194
     - https://github.com/openssl/openssl/commit/7a14b6e410c881365881596231ea6f88e7d27c6e
     - https://github.com/openssl/openssl/commit/fead004f52d6e5efffa62019ea451218c0aa79e9
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-84785.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84785
@@ -4398,7 +5202,6 @@
         V3Score: 3.7
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-88822
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -4441,12 +5244,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-m2vh-6qf5-47p9
     - https://github.com/openssl/openssl/commit/1a73dc590cbad62d6f0329ea4779eadaa8d8fd75
     - https://github.com/openssl/openssl/commit/7b4f5344aa0401e7b777640050b5257ed2a70e88
     - https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-88822.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88822
@@ -4522,7 +5325,6 @@
         V3Score: 3.7
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-88823
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -4565,12 +5367,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-mwpv-32cf-mj9v
     - https://github.com/openssl/openssl/commit/159e1de0c448d7b9f09ad768c8e141def4aa1eb4
     - https://github.com/openssl/openssl/commit/2f5fc833ff9b5bfe00b32f8b5c74f73c5773c682
     - https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-88823.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88823
@@ -4579,6 +5381,401 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-88823
     PublishedDate: '2026-11-10T19:21:34.847Z'
     LastModifiedDate: '2026-11-16T20:19:17.89Z'
+  - VulnerabilityID: CVE-2026-111480
+    PkgID: libcurl@8.23.0-r0
+    PkgName: libcurl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a32451d17e1efb1
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111480
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:65a0e3f5734a21cbf6671d2e238d0d6e63285e408c218c2bbd5f336a3542d019
+    Title: 'curl: curl_easy_pause UAF from within callback - #653'
+    Description: A flaw was found in curl. Calling the curl_easy_pause function from within an application callback triggers a use-after-free (UAF) condition, where the system attempts to access memory that has already been released. An attacker capable of influencing application callback execution could exploit this issue to crash the application, causing a denial of service.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:L/I:L/A:H
+        V3Score: 6.2
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111480
+    - https://curl.se/docs/CVE-2026-111480.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111480
+    - https://www.cve.org/CVERecord?id=CVE-2026-111480
+  - VulnerabilityID: CVE-2026-111484
+    PkgID: libcurl@8.23.0-r0
+    PkgName: libcurl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a32451d17e1efb1
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111484
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:9bdfd8802f240962fd96a6f5af0fb78dd188141854ba55e1552b0e4b1a8a9fd4
+    Title: 'curl: OpenSSL with SecTrust accepts bad OCSP staples'
+    Description: A flaw was found in curl. When verifying security certificates using Apple SecTrust, curl defers Online Certificate Status Protocol (OCSP) staple evaluation entirely to the system framework without conducting its own validation checks. A remote server or network attacker can exploit this weakness by serving unverified, stale, or forged certificate status information during connection setup. This flaw allows the connection to succeed despite invalid status data, leading to improper certificate validation.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111484
+    - https://curl.se/docs/CVE-2026-111484.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111484
+    - https://www.cve.org/CVERecord?id=CVE-2026-111484
+  - VulnerabilityID: CVE-2026-111878
+    PkgID: libcurl@8.23.0-r0
+    PkgName: libcurl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a32451d17e1efb1
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111878
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:8d8e39c2736e7e0ddf8ef1f50cba8e50b5fec0407d173b664120198eddb983d1
+    Title: 'curl: OpenSSL provider UAF on TLS shutdown'
+    Description: A flaw was found in curl. When tearing down a network connection that uses an OpenSSL provider via the multi interface, curl can access memory after it has been freed. A remote attacker could exploit this Use-After-Free (UAF) memory corruption vulnerability to crash the application, resulting in a denial of service.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H
+        V3Score: 6.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111878
+    - https://curl.se/docs/CVE-2026-111878.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111878
+    - https://www.cve.org/CVERecord?id=CVE-2026-111878
+  - VulnerabilityID: CVE-2026-111952
+    PkgID: libcurl@8.23.0-r0
+    PkgName: libcurl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a32451d17e1efb1
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111952
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:cd2b312114dc463c86f7f528db17f13808027f17ea60ed93cee733487605b918
+    Title: 'curl: OpenSSL provider use-after-free again'
+    Description: A flaw was found in curl. An attacker could cause a denial of service (DoS) or potentially execute arbitrary code when an application shuts down reusable secure network connections. This issue occurs when libcurl improperly manages memory context references for reusable Transport Layer Security (TLS) connections configured with OpenSSL. When a transfer handle is destroyed prematurely, the active connection retains a pointer to freed memory, resulting in a use-after-free condition upon connection shutdown.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H
+        V3Score: 6.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111952
+    - https://curl.se/docs/CVE-2026-111952.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111952
+    - https://www.cve.org/CVERecord?id=CVE-2026-111952
+  - VulnerabilityID: CVE-2026-111954
+    PkgID: libcurl@8.23.0-r0
+    PkgName: libcurl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a32451d17e1efb1
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111954
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:18dad28031d83e4d7e65901fcee8f26a75d185430fad642fa8f157160d1650f6
+    Title: 'curl: upload reader failed redirect UAF'
+    Description: A flaw was found in curl. When curl reuses a session handle after a redirected request fails, it does not properly clear the internal request state. A subsequent transfer using a non-HTTP protocol on the reused handle can trigger a read of previously freed memory. A remote attacker could exploit this issue to cause an application crash, leading to a denial of service, or potentially expose sensitive memory contents.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H
+        V3Score: 6.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111954
+    - https://curl.se/docs/CVE-2026-111954.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111954
+    - https://www.cve.org/CVERecord?id=CVE-2026-111954
+  - VulnerabilityID: CVE-2026-125700
+    PkgID: libcurl@8.23.0-r0
+    PkgName: libcurl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a32451d17e1efb1
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-125700
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:d3a789588d6a09a384e9667a8e6953707a2979c8446f9ca408f220aad0f4ab37
+    Title: 'curl: borrowed header list duphandle UAF'
+    Description: A flaw was found in curl. When performing email transfers over Simple Mail Transfer Protocol (SMTP) or Internet Message Access Protocol (IMAP), clearing the header list and subsequently duplicating the session handle causes curl to access previously freed memory. An attacker could exploit this vulnerability to crash the application, resulting in a denial of service (DoS), or potentially access unauthorized memory contents.
+    Severity: MEDIUM
+    VendorSeverity:
+      redhat: 2
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:H
+        V3Score: 6.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-125700
+    - https://curl.se/docs/CVE-2026-125700.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-125700
+    - https://www.cve.org/CVERecord?id=CVE-2026-125700
+  - VulnerabilityID: CVE-2026-111481
+    PkgID: libcurl@8.23.0-r0
+    PkgName: libcurl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a32451d17e1efb1
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111481
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:d943add9b22bc53ec68bb0654af6d1529e012926856d1d44660f23ece97602bf
+    Title: 'curl: server-set cookie still aborts cookie jar load - #654'
+    Description: A flaw was found in curl. A remote HTTP (Hypertext Transfer Protocol) server can supply an excessively long cookie name and value, causing curl to save a record in its cookie storage file that exceeds line-length parsing limits. Consequently, subsequent curl operations reading from that cookie storage file prematurely stop parsing and ignore all remaining valid cookies. This can result in unexpected session or authentication failures for applications that rely on saved cookies.
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111481
+    - https://curl.se/docs/CVE-2026-111481.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111481
+    - https://www.cve.org/CVERecord?id=CVE-2026-111481
+  - VulnerabilityID: CVE-2026-111950
+    PkgID: libcurl@8.23.0-r0
+    PkgName: libcurl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a32451d17e1efb1
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111950
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:9f0fc77dd33f5afc8339e7eb637324e911e7bbc262c1c47c87e355e5b509601d
+    Title: 'curl: TLS session cache diff scheme reuse'
+    Description: A flaw was found in curl. When establishing secure connections, curl may improperly reuse a Transport Layer Security (TLS) session created for one URL scheme when connecting to the same hostname and port using a different scheme. An unauthenticated remote attacker could exploit this flaw by triggering requests across different protocols, leading to connection failures and a denial of service (DoS).
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111950
+    - https://curl.se/docs/CVE-2026-111950.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111950
+    - https://www.cve.org/CVERecord?id=CVE-2026-111950
+  - VulnerabilityID: CVE-2026-111951
+    PkgID: libcurl@8.23.0-r0
+    PkgName: libcurl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a32451d17e1efb1
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-111951
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:c19e6c3f7047e9ab3a37647f29a8e07e1a4de8be6c822fc600e6d9847a92d41a
+    Title: 'curl: curl -OJ truncate without filename'
+    Description: A flaw was found in curl. When curl is instructed to save downloads using server-provided filenames, a malicious remote server can supply crafted HTTP response headers. This flaw allows the server to trigger the unintended truncation of existing local files, resulting in data loss.
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-111951
+    - https://curl.se/docs/CVE-2026-111951.html
+    - https://github.com/curl/curl-www/pull/660
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-111951
+    - https://www.cve.org/CVERecord?id=CVE-2026-111951
+  - VulnerabilityID: CVE-2026-124333
+    PkgID: libcurl@8.23.0-r0
+    PkgName: libcurl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a32451d17e1efb1
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124333
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:6943db0366ab0e34d831594e5c2f672113e4127044931ad35d53115a062054dd
+    Title: 'curl: pinning bypass with TLS early data'
+    Description: A flaw was found in curl. When TLS early data—a feature allowing data transmission before completing the secure connection handshake—is enabled alongside public key pinning, curl fails to properly enforce public key validation. An on-path attacker holding a certificate issued by a trusted Certificate Authority (CA) can exploit this vulnerability to bypass the public key pin check. This flaw may allow an attacker to intercept or tamper with encrypted network traffic.
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-124333
+    - https://curl.se/docs/CVE-2026-124333.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-124333
+    - https://www.cve.org/CVERecord?id=CVE-2026-124333
+  - VulnerabilityID: CVE-2026-124334
+    PkgID: libcurl@8.23.0-r0
+    PkgName: libcurl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a32451d17e1efb1
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-124334
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:f0f754f3d9d1b6f98a1eea8bec4601312f7857fef4ae8d53aab19ec42462f5ee
+    Title: 'curl: SCP upload failure ignored'
+    Description: A flaw was found in curl. An on-path attacker (a network attacker positioned between the client and server) can truncate a Secure Copy Protocol (SCP) file upload when curl uses the libssh2 backend. By prematurely terminating the transfer stream, the attacker causes curl to incorrectly report a successful upload, leading to undetected incomplete file transfers.
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:L
+        V3Score: 3.7
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-124334
+    - https://curl.se/docs/CVE-2026-124334.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-124334
+    - https://www.cve.org/CVERecord?id=CVE-2026-124334
+  - VulnerabilityID: CVE-2026-125701
+    PkgID: libcurl@8.23.0-r0
+    PkgName: libcurl
+    PkgIdentifier:
+      PURL: pkg:apk/alpine/libcurl@8.23.0-r0?arch=x86_64&distro=3.25.0_alpha20260805
+      UID: a32451d17e1efb1
+    InstalledVersion: 8.23.0-r0
+    FixedVersion: 8.24.0-r0
+    Status: fixed
+    Layer:
+      Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4489095da1010f5b0ac28f
+      DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791ec7d178d228448d8a4bb0a
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-125701
+    DataSource:
+      ID: alpine
+      Name: Alpine Secdb
+      URL: https://secdb.alpinelinux.org/
+    Fingerprint: sha256:2eb1e4528ca36718c49d5b5b95aaa4d02baf15f33ccca392f43a21e51166ba06
+    Title: 'curl: HTTP/2 proxy CONNECT leaks auth to HTTP/3 origin'
+    Description: A flaw was found in curl. A malicious remote server can improperly receive the user name and password configured for a user's proxy server. This issue occurs when curl connects to an HTTPS destination using the HTTP/3 protocol through an HTTP/2 proxy. Consequently, an attacker controlling the destination server can obtain proxy authentication credentials, resulting in information disclosure.
+    Severity: LOW
+    VendorSeverity:
+      redhat: 1
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 5.9
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-125701
+    - https://curl.se/docs/CVE-2026-125701.html
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-125701
+    - https://www.cve.org/CVERecord?id=CVE-2026-125701
   - VulnerabilityID: CVE-2026-113351
     PkgID: libexpat@2.9.0-r0
     PkgName: libexpat
@@ -4627,7 +5824,6 @@
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 5.9
     References:
-    - https://access.redhat.com/errata/RHSA-2026:100671
     - https://access.redhat.com/errata/RHSA-2026:100679
     - https://access.redhat.com/security/cve/CVE-2026-113351
     - https://advisory.echohq.com/cve/cve-2026-113351
@@ -4646,7 +5842,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-118370
     - https://docs.bell-sw.com/security/cves/cve-2026-113351
     - https://errata.almalinux.org/9/ALSA-2026-100679.html
-    - https://errata.rockylinux.org/RLSA-2026:100671
+    - https://errata.rockylinux.org/RLSA-2026:100679
     - https://github.com/cveproject/cvelistv5/tree/main/cves/2026/113xxx/cve-2026-113351.json
     - https://github.com/libexpat/libexpat
     - https://github.com/libexpat/libexpat/blob/a76b1174c1ea52abb639a4c69d52b630a8a106a2/expat/lib/xmlparse.c#L1560
@@ -4707,7 +5903,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 7.5
     References:
-    - https://access.redhat.com/errata/RHSA-2026:100671
+    - https://access.redhat.com/errata/RHSA-2026:100679
     - https://access.redhat.com/errata/RHSA-2026:106200
     - https://access.redhat.com/security/cve/CVE-2026-115506
     - https://bugzilla.redhat.com/2559312
@@ -4751,7 +5947,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-117610
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-118370
     - https://errata.almalinux.org/9/ALSA-2026-106200.html
-    - https://errata.rockylinux.org/RLSA-2026:100671
+    - https://errata.rockylinux.org/RLSA-2026:100679
     - https://github.com/hannob/lololol
     - https://github.com/libexpat/libexpat
     - https://github.com/libexpat/libexpat/issues/1160
@@ -4812,7 +6008,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 5.9
     References:
-    - https://access.redhat.com/errata/RHSA-2026:100671
+    - https://access.redhat.com/errata/RHSA-2026:100679
     - https://access.redhat.com/errata/RHSA-2026:106200
     - https://access.redhat.com/security/cve/CVE-2026-117610
     - https://bugzilla.redhat.com/2559312
@@ -4856,7 +6052,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-117610
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-118370
     - https://errata.almalinux.org/9/ALSA-2026-106200.html
-    - https://errata.rockylinux.org/RLSA-2026:100671
+    - https://errata.rockylinux.org/RLSA-2026:100679
     - https://github.com/libexpat/libexpat
     - https://github.com/libexpat/libexpat/blob/a76b1174c1ea52abb639a4c69d52b630a8a106a2/expat/lib/xmlparse.c#L3468-L3510
     - https://github.com/libexpat/libexpat/commit/7b0d50e4b1d16fafd55876260701e04279a7489d
@@ -4919,7 +6115,7 @@
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 5.9
     References:
-    - https://access.redhat.com/errata/RHSA-2026:100671
+    - https://access.redhat.com/errata/RHSA-2026:100679
     - https://access.redhat.com/errata/RHSA-2026:106200
     - https://access.redhat.com/security/cve/CVE-2026-118370
     - https://bugzilla.redhat.com/2559312
@@ -4963,7 +6159,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-117610
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-118370
     - https://errata.almalinux.org/9/ALSA-2026-106200.html
-    - https://errata.rockylinux.org/RLSA-2026:100671
+    - https://errata.rockylinux.org/RLSA-2026:100679
     - https://github.com/libexpat/libexpat
     - https://github.com/libexpat/libexpat/blob/a76b1174c1ea52abb639a4c69d52b630a8a106a2/expat/lib/xmlparse.c#L4138-L4140
     - https://github.com/libexpat/libexpat/commit/1bac53c4fc460a03cd9860f39501c7979f6750ae
@@ -5038,23 +6234,35 @@
     CweIDs:
     - CWE-59
     VendorSeverity:
+      alma: 3
       amazon: 3
       azure: 2
       oracle-oval: 3
       redhat: 2
+      rocky: 3
       ubuntu: 2
     CVSS:
       redhat:
         V3Vector: CVSS:3.1/AV:L/AC:H/PR:L/UI:R/S:U/C:N/I:H/A:N
         V3Score: 4.4
     References:
+    - https://access.redhat.com/errata/RHSA-2026:114262
     - https://access.redhat.com/security/cve/CVE-2026-128241
+    - https://bugzilla.redhat.com/2573051
+    - https://bugzilla.redhat.com/2585559
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2573051
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2585559
+    - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-128241
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-137992
+    - https://errata.almalinux.org/8/ALSA-2026-114262.html
+    - https://errata.rockylinux.org/RLSA-2026:114262
     - https://github.com/libexpat/libexpat
     - https://github.com/libexpat/libexpat/blob/R_2_10_0/expat/xmlwf/xmlwf.c#L1272-L1275
     - https://github.com/libexpat/libexpat/blob/R_2_10_0/expat/xmlwf/xmlwf.c#L1338-L1347
     - https://github.com/libexpat/libexpat/pull/1502
     - https://linux.oracle.com/cve/CVE-2026-128241.html
-    - https://linux.oracle.com/errata/ELSA-2026-114365.html
+    - https://linux.oracle.com/errata/ELSA-2026-115016.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-128241
     - https://ubuntu.com/security/notices/USN-9196-1
     - https://www.cve.org/CVERecord?id=CVE-2026-128241
@@ -5156,7 +6364,6 @@
         V3Score: 7.5
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-107494
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -5199,13 +6406,13 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-9x26-7724-x23j
     - https://github.com/openssl/openssl/commit/734c6cd7444bdbf589bfec917e47598c1b21ddd3
     - https://github.com/openssl/openssl/commit/c94e74a0d6273109ac86ad98ce42354c60499d1d
     - https://github.com/openssl/openssl/commit/dec00b87a89e8f81cef0e50cbbecdfad4d377849
     - https://github.com/openssl/openssl/pull/33544
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-107494.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107494
@@ -5288,7 +6495,6 @@
         V3Score: 7.5
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-124709
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -5331,12 +6537,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-v2xh-2vwr-xq7g
     - https://github.com/openssl/openssl/commit/22291a6af12f158fbb13bfbd572a33dbdbf290d2
     - https://github.com/openssl/openssl/commit/ead311df1037e7994a6d86c7e862d71ad59c52c7
     - https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-124709.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124709
@@ -5425,7 +6631,6 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-107496
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -5468,12 +6673,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-vv67-6crp-mvmp
     - https://github.com/openssl/openssl/commit/36e15b618decdff1b116eead6747718e6e729ad2
     - https://github.com/openssl/openssl/commit/a0051cfe699bf5a047bc1c4faef65f80f7987366
     - https://github.com/openssl/openssl/commit/a8531368ddb1f86d2a2782a8b693926bb67b59e7
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-107496.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107496
@@ -5556,7 +6761,6 @@
         V3Score: 5.3
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-121482
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -5599,13 +6803,13 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-frqh-hqg8-j36v
     - https://github.com/openssl/openssl/commit/14a9f9ad6e8a17437fb75545f33e4fc56e9d41f6
     - https://github.com/openssl/openssl/commit/468c287cf451a834b370b69ab321b8ffdfac23aa
     - https://github.com/openssl/openssl/commit/c37874e29c43e86f5ed94d02275f1c31cf68afb3
     - https://github.com/openssl/openssl/pull/33546
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-121482.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121482
@@ -5683,7 +6887,6 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-84786
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -5726,13 +6929,13 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-fwhc-6r4g-7gqw
     - https://github.com/openssl/openssl/commit/1ad851363d5b8588b0d40edcc045fd633e93f0c2
     - https://github.com/openssl/openssl/commit/a7e57082ccb27330a42f5f116a4e125b13bdcfef
     - https://github.com/openssl/openssl/commit/fecc9ee387f3be48afdaced3aeef243dc1566aab
     - https://github.com/openssl/openssl/pull/33634
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-84786.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84786
@@ -5806,7 +7009,6 @@
         V3Score: 5.4
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-95691
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -5849,12 +7051,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-q8c3-jq6j-fc5f
     - https://github.com/openssl/openssl/commit/dd90ceb99a3c2ddba336bb4a00be9ebabd84c2a1
     - https://github.com/openssl/openssl/commit/ec9d4de9d03989b29db5a3d7efdb4c285deaf386
     - https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b206d95385bd42f
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-95691.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95691
@@ -5940,7 +7142,6 @@
         V3Score: 4.8
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-95692
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -5983,12 +7184,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-529p-7xq5-2rq6
     - https://github.com/openssl/openssl/commit/257a3427aa0ef8d9dd2ef5b3e2d1c021a221b116
     - https://github.com/openssl/openssl/commit/510872388f5d145cf870868b3d288a23822cb776
     - https://github.com/openssl/openssl/commit/70a47ac78b6f3be1b22fb1551bd0bfcff4f29613
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-95692.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95692
@@ -6085,7 +7286,6 @@
         V3Score: 3.7
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-107493
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -6128,12 +7328,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-jvvm-vvmf-jf3r
     - https://github.com/openssl/openssl/commit/0486dfadfec558e1808f59d35a8d79e541c4e7d7
     - https://github.com/openssl/openssl/commit/c57a5ccf0c060755b5494a6870922b7c6cdd7dd8
     - https://github.com/openssl/openssl/commit/c8f6d04f8e6d40b1bf83334e4a2ec9daf5943a3d
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-107493.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107493
@@ -6288,7 +7488,6 @@
         V3Score: 3.7
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-84785
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -6331,12 +7530,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-p7pj-vwgw-498c
     - https://github.com/openssl/openssl/commit/05bfccf68184665b989dc7001fc5f1f885f84194
     - https://github.com/openssl/openssl/commit/7a14b6e410c881365881596231ea6f88e7d27c6e
     - https://github.com/openssl/openssl/commit/fead004f52d6e5efffa62019ea451218c0aa79e9
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-84785.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84785
@@ -6410,7 +7609,6 @@
         V3Score: 3.7
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-88822
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -6453,12 +7651,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-m2vh-6qf5-47p9
     - https://github.com/openssl/openssl/commit/1a73dc590cbad62d6f0329ea4779eadaa8d8fd75
     - https://github.com/openssl/openssl/commit/7b4f5344aa0401e7b777640050b5257ed2a70e88
     - https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-88822.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88822
@@ -6534,7 +7732,6 @@
         V3Score: 3.7
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-88823
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -6577,12 +7774,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-mwpv-32cf-mj9v
     - https://github.com/openssl/openssl/commit/159e1de0c448d7b9f09ad768c8e141def4aa1eb4
     - https://github.com/openssl/openssl/commit/2f5fc833ff9b5bfe00b32f8b5c74f73c5773c682
     - https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-88823.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88823
@@ -6630,7 +7827,7 @@
       oracle-oval: 3
       photon: 3
       redhat: 2
-      rocky: 2
+      rocky: 3
     CVSS:
       nvd:
         V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H
@@ -6639,7 +7836,6 @@
         V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I:N/A:H
         V3Score: 5.9
     References:
-    - https://access.redhat.com/errata/RHSA-2026:61248
     - https://access.redhat.com/errata/RHSA-2026:98468
     - https://access.redhat.com/security/cve/CVE-2026-11979
     - https://bugzilla.redhat.com/2491354
@@ -6650,12 +7846,26 @@
     - https://bugzilla.redhat.com/2528990
     - https://bugzilla.redhat.com/2528992
     - https://bugzilla.redhat.com/2529697
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2491354
     - https://bugzilla.redhat.com/show_bug.cgi?id=2494191
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528986
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528987
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528989
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528990
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528992
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2529697
     - https://cert.pl/en/posts/2026/06/CVE-2026-11979
     - https://creativecommons.org/licenses/by/4.0/
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11979
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-6653
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74860
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86138
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86140
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86142
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86143
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86144
     - https://errata.almalinux.org/9/ALSA-2026-98468.html
-    - https://errata.rockylinux.org/RLSA-2026:61248
+    - https://errata.rockylinux.org/RLSA-2026:98468
     - https://gitlab.gnome.org/GNOME/libxml2/-/commit/c2e233fc1b341685fc99621b2768b503f777a72e
     - https://linux.oracle.com/cve/CVE-2026-11979.html
     - https://linux.oracle.com/errata/ELSA-2026-98572.html
@@ -6709,7 +7919,6 @@
         V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L
         V3Score: 6.9
     References:
-    - https://access.redhat.com/errata/RHSA-2026:71641
     - https://access.redhat.com/errata/RHSA-2026:98468
     - https://access.redhat.com/security/cve/CVE-2026-86138
     - https://bugzilla.redhat.com/2491354
@@ -6720,19 +7929,25 @@
     - https://bugzilla.redhat.com/2528990
     - https://bugzilla.redhat.com/2528992
     - https://bugzilla.redhat.com/2529697
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2491354
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2494191
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528986
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528987
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528989
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528990
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528992
     - https://bugzilla.redhat.com/show_bug.cgi?id=2529697
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11979
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-6653
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74860
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86138
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86140
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86142
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86143
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86144
     - https://errata.almalinux.org/9/ALSA-2026-98468.html
-    - https://errata.rockylinux.org/RLSA-2026:71641
+    - https://errata.rockylinux.org/RLSA-2026:98468
     - https://github.com/GNOME/libxml2/commit/a4cba4b5b5a8c42e155ed42d2d2a44955465a2e4
     - https://github.com/GNOME/libxml2/compare/v2.15.3...v2.15.4
     - https://github.com/advisories/GHSA-v4gg-2cxp-fc23
@@ -6839,7 +8054,6 @@
         V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H
         V3Score: 7.4
     References:
-    - https://access.redhat.com/errata/RHSA-2026:71641
     - https://access.redhat.com/errata/RHSA-2026:98468
     - https://access.redhat.com/security/cve/CVE-2026-86140
     - https://bugzilla.redhat.com/2491354
@@ -6850,19 +8064,25 @@
     - https://bugzilla.redhat.com/2528990
     - https://bugzilla.redhat.com/2528992
     - https://bugzilla.redhat.com/2529697
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2491354
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2494191
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528986
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528987
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528989
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528990
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528992
     - https://bugzilla.redhat.com/show_bug.cgi?id=2529697
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11979
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-6653
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74860
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86138
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86140
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86142
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86143
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86144
     - https://errata.almalinux.org/9/ALSA-2026-98468.html
-    - https://errata.rockylinux.org/RLSA-2026:71641
+    - https://errata.rockylinux.org/RLSA-2026:98468
     - https://github.com/GNOME/libxml2/commit/d1686f91dbda141a752200419d35639fd6b38340
     - https://github.com/GNOME/libxml2/compare/v2.15.3...v2.15.4
     - https://github.com/advisories/GHSA-6wmc-mmch-49h7
@@ -6906,7 +8126,7 @@
       oracle-oval: 3
       photon: 3
       redhat: 2
-      rocky: 2
+      rocky: 3
       ubuntu: 2
     CVSS:
       julia:
@@ -6919,7 +8139,6 @@
         V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L
         V3Score: 6.9
     References:
-    - https://access.redhat.com/errata/RHSA-2026:80675
     - https://access.redhat.com/errata/RHSA-2026:98468
     - https://access.redhat.com/security/cve/CVE-2026-86142
     - https://bugzilla.redhat.com/2491354
@@ -6930,11 +8149,25 @@
     - https://bugzilla.redhat.com/2528990
     - https://bugzilla.redhat.com/2528992
     - https://bugzilla.redhat.com/2529697
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2491354
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2494191
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528986
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528987
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528989
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528990
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528992
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2529697
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11979
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-6653
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74860
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86138
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86140
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86142
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86143
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86144
     - https://errata.almalinux.org/9/ALSA-2026-98468.html
-    - https://errata.rockylinux.org/RLSA-2026:80675
+    - https://errata.rockylinux.org/RLSA-2026:98468
     - https://github.com/GNOME/libxml2/commit/6b3a736c0edc74ceec3d82f5252499d7911b3a58
     - https://github.com/GNOME/libxml2/compare/v2.15.3...v2.15.4
     - https://github.com/advisories/GHSA-499q-6rmh-w6p7
@@ -6992,7 +8225,6 @@
         V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:L
         V3Score: 6.9
     References:
-    - https://access.redhat.com/errata/RHSA-2026:71641
     - https://access.redhat.com/errata/RHSA-2026:98468
     - https://access.redhat.com/security/cve/CVE-2026-86143
     - https://bugzilla.redhat.com/2491354
@@ -7003,19 +8235,25 @@
     - https://bugzilla.redhat.com/2528990
     - https://bugzilla.redhat.com/2528992
     - https://bugzilla.redhat.com/2529697
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2491354
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2494191
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528986
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528987
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528989
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528990
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528992
     - https://bugzilla.redhat.com/show_bug.cgi?id=2529697
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11979
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-6653
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74860
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86138
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86140
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86142
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86143
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86144
     - https://errata.almalinux.org/9/ALSA-2026-98468.html
-    - https://errata.rockylinux.org/RLSA-2026:71641
+    - https://errata.rockylinux.org/RLSA-2026:98468
     - https://github.com/GNOME/libxml2/commit/90f293ba74d28b1d570920382e707586f68ebf35
     - https://github.com/GNOME/libxml2/compare/v2.15.3...v2.15.4
     - https://github.com/advisories/GHSA-r2q6-6v35-773j
@@ -7073,7 +8311,6 @@
         V3Vector: CVSS:3.1/AV:L/AC:H/PR:N/UI:N/S:C/C:L/I:L/A:L
         V3Score: 5.6
     References:
-    - https://access.redhat.com/errata/RHSA-2026:71641
     - https://access.redhat.com/errata/RHSA-2026:98468
     - https://access.redhat.com/security/cve/CVE-2026-86144
     - https://bugzilla.redhat.com/2491354
@@ -7084,19 +8321,25 @@
     - https://bugzilla.redhat.com/2528990
     - https://bugzilla.redhat.com/2528992
     - https://bugzilla.redhat.com/2529697
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2491354
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2494191
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528986
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528987
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528989
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2528990
     - https://bugzilla.redhat.com/show_bug.cgi?id=2528992
     - https://bugzilla.redhat.com/show_bug.cgi?id=2529697
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-11979
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-6653
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-74860
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86138
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86140
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86142
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86143
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-86144
     - https://errata.almalinux.org/9/ALSA-2026-98468.html
-    - https://errata.rockylinux.org/RLSA-2026:71641
+    - https://errata.rockylinux.org/RLSA-2026:98468
     - https://github.com/GNOME/libxml2/commit/b63cd517afecb76582dd9488c55e54ceaf50de61
     - https://github.com/GNOME/libxml2/compare/v2.15.3...v2.15.4
     - https://github.com/advisories/GHSA-h6w8-m27h-f268
@@ -7454,7 +8697,6 @@
         V3Score: 7.5
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-107494
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -7497,13 +8739,13 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-9x26-7724-x23j
     - https://github.com/openssl/openssl/commit/734c6cd7444bdbf589bfec917e47598c1b21ddd3
     - https://github.com/openssl/openssl/commit/c94e74a0d6273109ac86ad98ce42354c60499d1d
     - https://github.com/openssl/openssl/commit/dec00b87a89e8f81cef0e50cbbecdfad4d377849
     - https://github.com/openssl/openssl/pull/33544
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-107494.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107494
@@ -7586,7 +8828,6 @@
         V3Score: 7.5
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-124709
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -7629,12 +8870,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-v2xh-2vwr-xq7g
     - https://github.com/openssl/openssl/commit/22291a6af12f158fbb13bfbd572a33dbdbf290d2
     - https://github.com/openssl/openssl/commit/ead311df1037e7994a6d86c7e862d71ad59c52c7
     - https://github.com/openssl/openssl/commit/f3acb0a3328046741479482c51cec815839e1b05
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-124709.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-124709
@@ -7723,7 +8964,6 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-107496
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -7766,12 +9006,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-vv67-6crp-mvmp
     - https://github.com/openssl/openssl/commit/36e15b618decdff1b116eead6747718e6e729ad2
     - https://github.com/openssl/openssl/commit/a0051cfe699bf5a047bc1c4faef65f80f7987366
     - https://github.com/openssl/openssl/commit/a8531368ddb1f86d2a2782a8b693926bb67b59e7
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-107496.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107496
@@ -7854,7 +9094,6 @@
         V3Score: 5.3
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-121482
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -7897,13 +9136,13 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-frqh-hqg8-j36v
     - https://github.com/openssl/openssl/commit/14a9f9ad6e8a17437fb75545f33e4fc56e9d41f6
     - https://github.com/openssl/openssl/commit/468c287cf451a834b370b69ab321b8ffdfac23aa
     - https://github.com/openssl/openssl/commit/c37874e29c43e86f5ed94d02275f1c31cf68afb3
     - https://github.com/openssl/openssl/pull/33546
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-121482.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-121482
@@ -7981,7 +9220,6 @@
         V3Score: 5.9
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-84786
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -8024,13 +9262,13 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-fwhc-6r4g-7gqw
     - https://github.com/openssl/openssl/commit/1ad851363d5b8588b0d40edcc045fd633e93f0c2
     - https://github.com/openssl/openssl/commit/a7e57082ccb27330a42f5f116a4e125b13bdcfef
     - https://github.com/openssl/openssl/commit/fecc9ee387f3be48afdaced3aeef243dc1566aab
     - https://github.com/openssl/openssl/pull/33634
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-84786.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84786
@@ -8104,7 +9342,6 @@
         V3Score: 5.4
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-95691
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -8147,12 +9384,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-q8c3-jq6j-fc5f
     - https://github.com/openssl/openssl/commit/dd90ceb99a3c2ddba336bb4a00be9ebabd84c2a1
     - https://github.com/openssl/openssl/commit/ec9d4de9d03989b29db5a3d7efdb4c285deaf386
     - https://github.com/openssl/openssl/commit/f6244675833e097c2429a40d1b206d95385bd42f
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-95691.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95691
@@ -8238,7 +9475,6 @@
         V3Score: 4.8
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-95692
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -8281,12 +9517,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-529p-7xq5-2rq6
     - https://github.com/openssl/openssl/commit/257a3427aa0ef8d9dd2ef5b3e2d1c021a221b116
     - https://github.com/openssl/openssl/commit/510872388f5d145cf870868b3d288a23822cb776
     - https://github.com/openssl/openssl/commit/70a47ac78b6f3be1b22fb1551bd0bfcff4f29613
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-95692.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-95692
@@ -8383,7 +9619,6 @@
         V3Score: 3.7
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-107493
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -8426,12 +9661,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-jvvm-vvmf-jf3r
     - https://github.com/openssl/openssl/commit/0486dfadfec558e1808f59d35a8d79e541c4e7d7
     - https://github.com/openssl/openssl/commit/c57a5ccf0c060755b5494a6870922b7c6cdd7dd8
     - https://github.com/openssl/openssl/commit/c8f6d04f8e6d40b1bf83334e4a2ec9daf5943a3d
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-107493.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107493
@@ -8586,7 +9821,6 @@
         V3Score: 3.7
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-84785
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -8629,12 +9863,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-p7pj-vwgw-498c
     - https://github.com/openssl/openssl/commit/05bfccf68184665b989dc7001fc5f1f885f84194
     - https://github.com/openssl/openssl/commit/7a14b6e410c881365881596231ea6f88e7d27c6e
     - https://github.com/openssl/openssl/commit/fead004f52d6e5efffa62019ea451218c0aa79e9
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-84785.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-84785
@@ -8708,7 +9942,6 @@
         V3Score: 3.7
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-88822
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -8751,12 +9984,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-m2vh-6qf5-47p9
     - https://github.com/openssl/openssl/commit/1a73dc590cbad62d6f0329ea4779eadaa8d8fd75
     - https://github.com/openssl/openssl/commit/7b4f5344aa0401e7b777640050b5257ed2a70e88
     - https://github.com/openssl/openssl/commit/911eee8eb7550b95a206f1ad8cbdb986098982f3
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-88822.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88822
@@ -8832,7 +10065,6 @@
         V3Score: 3.7
     References:
     - https://access.redhat.com/errata/RHSA-2026:111466
-    - https://access.redhat.com/errata/RHSA-2026:111468
     - https://access.redhat.com/security/cve/CVE-2026-88823
     - https://bugzilla.redhat.com/2570341
     - https://bugzilla.redhat.com/2570545
@@ -8875,12 +10107,12 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95691
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-95692
     - https://errata.almalinux.org/9/ALSA-2026-111466.html
-    - https://errata.rockylinux.org/RLSA-2026:111468
+    - https://errata.rockylinux.org/RLSA-2026:111466
     - https://github.com/advisories/GHSA-mwpv-32cf-mj9v
     - https://github.com/openssl/openssl/commit/159e1de0c448d7b9f09ad768c8e141def4aa1eb4
     - https://github.com/openssl/openssl/commit/2f5fc833ff9b5bfe00b32f8b5c74f73c5773c682
     - https://github.com/openssl/openssl/commit/6747b1a278816dd7db46438040a70b0b5e5e0a90
-    - https://issues.redhat.com/browse/RHEL-289828
+    - https://issues.redhat.com/browse/RHEL-289840
     - https://linux.oracle.com/cve/CVE-2026-88823.html
     - https://linux.oracle.com/errata/ELSA-2026-111468.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-88823
@@ -8977,20 +10209,23 @@
         V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N
         V3Score: 6.2
     References:
+    - https://access.redhat.com/errata/RHSA-2026:98511
     - https://access.redhat.com/errata/RHSA-2026:99691
     - https://access.redhat.com/security/cve/CVE-2026-114583
     - https://advisory.echohq.com/cve/cve-2026-114583
     - https://bugzilla.redhat.com/2559388
     - https://bugzilla.redhat.com/2563615
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2543492
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2544127
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2544138
     - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2563615
     - https://creativecommons.org/licenses/by/4.0/
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19445
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19553
     - https://errata.almalinux.org/8/ALSA-2026-99691.html
-    - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://errata.rockylinux.org/RLSA-2026:98511
     - https://github.com/cveproject/cvelistv5/tree/main/cves/2026/114xxx/cve-2026-114583.json
     - https://github.com/python/cpython
     - https://github.com/python/cpython/commit/04d8fca7da2cf3ebc0881fec8a53a1330c3b665d
@@ -9045,7 +10280,7 @@
       oracle-oval: 2
       photon: 3
       redhat: 2
-      rocky: 3
+      rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
@@ -9057,18 +10292,17 @@
     References:
     - http://www.openwall.com/lists/oss-security/2026/10/20/29
     - http://www.openwall.com/lists/oss-security/2026/10/24/5
-    - https://access.redhat.com/errata/RHSA-2026:106698
     - https://access.redhat.com/errata/RHSA-2026:98533
     - https://access.redhat.com/security/cve/CVE-2026-115557
     - https://bugzilla.redhat.com/2560301
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2533296
     - https://bugzilla.redhat.com/show_bug.cgi?id=2560301
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115557
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-82049
     - https://emudhra.we-have-a-problem.com/
     - https://errata.almalinux.org/9/ALSA-2026-98533.html
-    - https://errata.rockylinux.org/RLSA-2026:106698
+    - https://errata.rockylinux.org/RLSA-2026:98533
     - https://github.com/python/cpython/commit/21a50891ab4be2e9955239e625ae2b40c6b1854d
     - https://github.com/python/cpython/commit/36cd295f32fc9ba19399e01abee91231440a41dd
     - https://github.com/python/cpython/commit/48d9b2712cd52206c7a5882d0fdca4863ed65e93
@@ -9194,18 +10428,13 @@
     References:
     - http://www.openwall.com/lists/oss-security/2026/10/29/4
     - https://access.redhat.com/errata/RHSA-2026:104736
-    - https://access.redhat.com/errata/RHSA-2026:99691
     - https://access.redhat.com/security/cve/CVE-2026-116566
     - https://bugzilla.redhat.com/2563615
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563615
     - https://creativecommons.org/licenses/by/4.0/
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
     - https://errata.almalinux.org/9/ALSA-2026-104736.html
-    - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://errata.rockylinux.org/RLSA-2026:104736
     - https://github.com/python/cpython/commit/131a3a66c5f400b588f9fd2732a5ed4e89623ee3
     - https://github.com/python/cpython/issues/160898
     - https://github.com/python/cpython/pull/160899
@@ -9290,7 +10519,7 @@
       bitnami: 2
       oracle-oval: 2
       redhat: 2
-      rocky: 3
+      rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
@@ -9301,8 +10530,8 @@
         V3Score: 6.3
     References:
     - http://www.openwall.com/lists/oss-security/2026/09/29/40
-    - https://access.redhat.com/errata/RHSA-2026:85239
     - https://access.redhat.com/errata/RHSA-2026:89742
+    - https://access.redhat.com/errata/RHSA-2026:98511
     - https://access.redhat.com/security/cve/CVE-2026-12345
     - https://bugzilla.redhat.com/2543492
     - https://bugzilla.redhat.com/2544127
@@ -9310,12 +10539,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2543492
     - https://bugzilla.redhat.com/show_bug.cgi?id=2544127
     - https://bugzilla.redhat.com/show_bug.cgi?id=2544138
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19445
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19553
     - https://errata.almalinux.org/9/ALSA-2026-89742.html
-    - https://errata.rockylinux.org/RLSA-2026:85239
+    - https://errata.rockylinux.org/RLSA-2026:98511
     - https://github.com/python/cpython/commit/0478b52788117db4b831b3efd648f56b777628aa
     - https://github.com/python/cpython/commit/06ef3d43fdaf4da97af12fa694b4886092c4b970
     - https://github.com/python/cpython/commit/458e7134a5af7f86aee9d21b51cf499b41aa4420
@@ -9572,20 +10803,23 @@
         V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N
         V3Score: 6.2
     References:
+    - https://access.redhat.com/errata/RHSA-2026:98511
     - https://access.redhat.com/errata/RHSA-2026:99691
     - https://access.redhat.com/security/cve/CVE-2026-114583
     - https://advisory.echohq.com/cve/cve-2026-114583
     - https://bugzilla.redhat.com/2559388
     - https://bugzilla.redhat.com/2563615
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2543492
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2544127
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2544138
     - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2563615
     - https://creativecommons.org/licenses/by/4.0/
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19445
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19553
     - https://errata.almalinux.org/8/ALSA-2026-99691.html
-    - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://errata.rockylinux.org/RLSA-2026:98511
     - https://github.com/cveproject/cvelistv5/tree/main/cves/2026/114xxx/cve-2026-114583.json
     - https://github.com/python/cpython
     - https://github.com/python/cpython/commit/04d8fca7da2cf3ebc0881fec8a53a1330c3b665d
@@ -9640,7 +10874,7 @@
       oracle-oval: 2
       photon: 3
       redhat: 2
-      rocky: 3
+      rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
@@ -9652,18 +10886,17 @@
     References:
     - http://www.openwall.com/lists/oss-security/2026/10/20/29
     - http://www.openwall.com/lists/oss-security/2026/10/24/5
-    - https://access.redhat.com/errata/RHSA-2026:106698
     - https://access.redhat.com/errata/RHSA-2026:98533
     - https://access.redhat.com/security/cve/CVE-2026-115557
     - https://bugzilla.redhat.com/2560301
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2533296
     - https://bugzilla.redhat.com/show_bug.cgi?id=2560301
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115557
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-82049
     - https://emudhra.we-have-a-problem.com/
     - https://errata.almalinux.org/9/ALSA-2026-98533.html
-    - https://errata.rockylinux.org/RLSA-2026:106698
+    - https://errata.rockylinux.org/RLSA-2026:98533
     - https://github.com/python/cpython/commit/21a50891ab4be2e9955239e625ae2b40c6b1854d
     - https://github.com/python/cpython/commit/36cd295f32fc9ba19399e01abee91231440a41dd
     - https://github.com/python/cpython/commit/48d9b2712cd52206c7a5882d0fdca4863ed65e93
@@ -9789,18 +11022,13 @@
     References:
     - http://www.openwall.com/lists/oss-security/2026/10/29/4
     - https://access.redhat.com/errata/RHSA-2026:104736
-    - https://access.redhat.com/errata/RHSA-2026:99691
     - https://access.redhat.com/security/cve/CVE-2026-116566
     - https://bugzilla.redhat.com/2563615
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563615
     - https://creativecommons.org/licenses/by/4.0/
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
     - https://errata.almalinux.org/9/ALSA-2026-104736.html
-    - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://errata.rockylinux.org/RLSA-2026:104736
     - https://github.com/python/cpython/commit/131a3a66c5f400b588f9fd2732a5ed4e89623ee3
     - https://github.com/python/cpython/issues/160898
     - https://github.com/python/cpython/pull/160899
@@ -9885,7 +11113,7 @@
       bitnami: 2
       oracle-oval: 2
       redhat: 2
-      rocky: 3
+      rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
@@ -9896,8 +11124,8 @@
         V3Score: 6.3
     References:
     - http://www.openwall.com/lists/oss-security/2026/09/29/40
-    - https://access.redhat.com/errata/RHSA-2026:85239
     - https://access.redhat.com/errata/RHSA-2026:89742
+    - https://access.redhat.com/errata/RHSA-2026:98511
     - https://access.redhat.com/security/cve/CVE-2026-12345
     - https://bugzilla.redhat.com/2543492
     - https://bugzilla.redhat.com/2544127
@@ -9905,12 +11133,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2543492
     - https://bugzilla.redhat.com/show_bug.cgi?id=2544127
     - https://bugzilla.redhat.com/show_bug.cgi?id=2544138
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19445
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19553
     - https://errata.almalinux.org/9/ALSA-2026-89742.html
-    - https://errata.rockylinux.org/RLSA-2026:85239
+    - https://errata.rockylinux.org/RLSA-2026:98511
     - https://github.com/python/cpython/commit/0478b52788117db4b831b3efd648f56b777628aa
     - https://github.com/python/cpython/commit/06ef3d43fdaf4da97af12fa694b4886092c4b970
     - https://github.com/python/cpython/commit/458e7134a5af7f86aee9d21b51cf499b41aa4420
@@ -10167,20 +11397,23 @@
         V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N
         V3Score: 6.2
     References:
+    - https://access.redhat.com/errata/RHSA-2026:98511
     - https://access.redhat.com/errata/RHSA-2026:99691
     - https://access.redhat.com/security/cve/CVE-2026-114583
     - https://advisory.echohq.com/cve/cve-2026-114583
     - https://bugzilla.redhat.com/2559388
     - https://bugzilla.redhat.com/2563615
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2543492
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2544127
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2544138
     - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2563615
     - https://creativecommons.org/licenses/by/4.0/
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19445
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19553
     - https://errata.almalinux.org/8/ALSA-2026-99691.html
-    - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://errata.rockylinux.org/RLSA-2026:98511
     - https://github.com/cveproject/cvelistv5/tree/main/cves/2026/114xxx/cve-2026-114583.json
     - https://github.com/python/cpython
     - https://github.com/python/cpython/commit/04d8fca7da2cf3ebc0881fec8a53a1330c3b665d
@@ -10235,7 +11468,7 @@
       oracle-oval: 2
       photon: 3
       redhat: 2
-      rocky: 3
+      rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
@@ -10247,18 +11480,17 @@
     References:
     - http://www.openwall.com/lists/oss-security/2026/10/20/29
     - http://www.openwall.com/lists/oss-security/2026/10/24/5
-    - https://access.redhat.com/errata/RHSA-2026:106698
     - https://access.redhat.com/errata/RHSA-2026:98533
     - https://access.redhat.com/security/cve/CVE-2026-115557
     - https://bugzilla.redhat.com/2560301
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2533296
     - https://bugzilla.redhat.com/show_bug.cgi?id=2560301
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115557
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-82049
     - https://emudhra.we-have-a-problem.com/
     - https://errata.almalinux.org/9/ALSA-2026-98533.html
-    - https://errata.rockylinux.org/RLSA-2026:106698
+    - https://errata.rockylinux.org/RLSA-2026:98533
     - https://github.com/python/cpython/commit/21a50891ab4be2e9955239e625ae2b40c6b1854d
     - https://github.com/python/cpython/commit/36cd295f32fc9ba19399e01abee91231440a41dd
     - https://github.com/python/cpython/commit/48d9b2712cd52206c7a5882d0fdca4863ed65e93
@@ -10384,18 +11616,13 @@
     References:
     - http://www.openwall.com/lists/oss-security/2026/10/29/4
     - https://access.redhat.com/errata/RHSA-2026:104736
-    - https://access.redhat.com/errata/RHSA-2026:99691
     - https://access.redhat.com/security/cve/CVE-2026-116566
     - https://bugzilla.redhat.com/2563615
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563615
     - https://creativecommons.org/licenses/by/4.0/
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
     - https://errata.almalinux.org/9/ALSA-2026-104736.html
-    - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://errata.rockylinux.org/RLSA-2026:104736
     - https://github.com/python/cpython/commit/131a3a66c5f400b588f9fd2732a5ed4e89623ee3
     - https://github.com/python/cpython/issues/160898
     - https://github.com/python/cpython/pull/160899
@@ -10480,7 +11707,7 @@
       bitnami: 2
       oracle-oval: 2
       redhat: 2
-      rocky: 3
+      rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
@@ -10491,8 +11718,8 @@
         V3Score: 6.3
     References:
     - http://www.openwall.com/lists/oss-security/2026/09/29/40
-    - https://access.redhat.com/errata/RHSA-2026:85239
     - https://access.redhat.com/errata/RHSA-2026:89742
+    - https://access.redhat.com/errata/RHSA-2026:98511
     - https://access.redhat.com/security/cve/CVE-2026-12345
     - https://bugzilla.redhat.com/2543492
     - https://bugzilla.redhat.com/2544127
@@ -10500,12 +11727,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2543492
     - https://bugzilla.redhat.com/show_bug.cgi?id=2544127
     - https://bugzilla.redhat.com/show_bug.cgi?id=2544138
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19445
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19553
     - https://errata.almalinux.org/9/ALSA-2026-89742.html
-    - https://errata.rockylinux.org/RLSA-2026:85239
+    - https://errata.rockylinux.org/RLSA-2026:98511
     - https://github.com/python/cpython/commit/0478b52788117db4b831b3efd648f56b777628aa
     - https://github.com/python/cpython/commit/06ef3d43fdaf4da97af12fa694b4886092c4b970
     - https://github.com/python/cpython/commit/458e7134a5af7f86aee9d21b51cf499b41aa4420
@@ -10762,20 +11991,23 @@
         V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:H/A:N
         V3Score: 6.2
     References:
+    - https://access.redhat.com/errata/RHSA-2026:98511
     - https://access.redhat.com/errata/RHSA-2026:99691
     - https://access.redhat.com/security/cve/CVE-2026-114583
     - https://advisory.echohq.com/cve/cve-2026-114583
     - https://bugzilla.redhat.com/2559388
     - https://bugzilla.redhat.com/2563615
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2543492
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2544127
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2544138
     - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2563615
     - https://creativecommons.org/licenses/by/4.0/
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19445
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19553
     - https://errata.almalinux.org/8/ALSA-2026-99691.html
-    - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://errata.rockylinux.org/RLSA-2026:98511
     - https://github.com/cveproject/cvelistv5/tree/main/cves/2026/114xxx/cve-2026-114583.json
     - https://github.com/python/cpython
     - https://github.com/python/cpython/commit/04d8fca7da2cf3ebc0881fec8a53a1330c3b665d
@@ -10830,7 +12062,7 @@
       oracle-oval: 2
       photon: 3
       redhat: 2
-      rocky: 3
+      rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
@@ -10842,18 +12074,17 @@
     References:
     - http://www.openwall.com/lists/oss-security/2026/10/20/29
     - http://www.openwall.com/lists/oss-security/2026/10/24/5
-    - https://access.redhat.com/errata/RHSA-2026:106698
     - https://access.redhat.com/errata/RHSA-2026:98533
     - https://access.redhat.com/security/cve/CVE-2026-115557
     - https://bugzilla.redhat.com/2560301
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2533296
     - https://bugzilla.redhat.com/show_bug.cgi?id=2560301
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-115557
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-82049
     - https://emudhra.we-have-a-problem.com/
     - https://errata.almalinux.org/9/ALSA-2026-98533.html
-    - https://errata.rockylinux.org/RLSA-2026:106698
+    - https://errata.rockylinux.org/RLSA-2026:98533
     - https://github.com/python/cpython/commit/21a50891ab4be2e9955239e625ae2b40c6b1854d
     - https://github.com/python/cpython/commit/36cd295f32fc9ba19399e01abee91231440a41dd
     - https://github.com/python/cpython/commit/48d9b2712cd52206c7a5882d0fdca4863ed65e93
@@ -10979,18 +12210,13 @@
     References:
     - http://www.openwall.com/lists/oss-security/2026/10/29/4
     - https://access.redhat.com/errata/RHSA-2026:104736
-    - https://access.redhat.com/errata/RHSA-2026:99691
     - https://access.redhat.com/security/cve/CVE-2026-116566
     - https://bugzilla.redhat.com/2563615
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
-    - https://bugzilla.redhat.com/show_bug.cgi?id=2562522
     - https://bugzilla.redhat.com/show_bug.cgi?id=2563615
     - https://creativecommons.org/licenses/by/4.0/
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-103995
-    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-116566
     - https://errata.almalinux.org/9/ALSA-2026-104736.html
-    - https://errata.rockylinux.org/RLSA-2026:99691
+    - https://errata.rockylinux.org/RLSA-2026:104736
     - https://github.com/python/cpython/commit/131a3a66c5f400b588f9fd2732a5ed4e89623ee3
     - https://github.com/python/cpython/issues/160898
     - https://github.com/python/cpython/pull/160899
@@ -11075,7 +12301,7 @@
       bitnami: 2
       oracle-oval: 2
       redhat: 2
-      rocky: 3
+      rocky: 2
       ubuntu: 2
     CVSS:
       bitnami:
@@ -11086,8 +12312,8 @@
         V3Score: 6.3
     References:
     - http://www.openwall.com/lists/oss-security/2026/09/29/40
-    - https://access.redhat.com/errata/RHSA-2026:85239
     - https://access.redhat.com/errata/RHSA-2026:89742
+    - https://access.redhat.com/errata/RHSA-2026:98511
     - https://access.redhat.com/security/cve/CVE-2026-12345
     - https://bugzilla.redhat.com/2543492
     - https://bugzilla.redhat.com/2544127
@@ -11095,12 +12321,14 @@
     - https://bugzilla.redhat.com/show_bug.cgi?id=2543492
     - https://bugzilla.redhat.com/show_bug.cgi?id=2544127
     - https://bugzilla.redhat.com/show_bug.cgi?id=2544138
+    - https://bugzilla.redhat.com/show_bug.cgi?id=2559388
     - https://creativecommons.org/licenses/by/4.0/
+    - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-114583
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-12345
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19445
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-19553
     - https://errata.almalinux.org/9/ALSA-2026-89742.html
-    - https://errata.rockylinux.org/RLSA-2026:85239
+    - https://errata.rockylinux.org/RLSA-2026:98511
     - https://github.com/python/cpython/commit/0478b52788117db4b831b3efd648f56b777628aa
     - https://github.com/python/cpython/commit/06ef3d43fdaf4da97af12fa694b4886092c4b970
     - https://github.com/python/cpython/commit/458e7134a5af7f86aee9d21b51cf499b41aa4420
