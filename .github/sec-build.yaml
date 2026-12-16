@@ -4880,7 +4880,8 @@
       PURL: pkg:deb/ubuntu/libpango-1.0-0@1.58.0-1?arch=amd64&distro=ubuntu-26.10
       UID: 631c2c563a964e8e
     InstalledVersion: 1.58.0-1
-    Status: affected
+    FixedVersion: 1.58.0-1ubuntu0.1
+    Status: fixed
     Layer:
       Digest: sha256:75be0a196666889002fb465c20530fcb16a27861e9e25e67490b06bff111be28
       DiffID: sha256:abc5e8fcd2eb15510a9aa6efc315cb051b4416227f957d82103b11c5f84a6755
@@ -4915,6 +4916,7 @@
     - https://gitlab.gnome.org/GNOME/pango/-/merge_requests/949
     - https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3
     - https://nvd.nist.gov/vuln/detail/CVE-2026-147322
+    - https://ubuntu.com/security/notices/USN-9792-1
     - https://www.cve.org/CVERecord?id=CVE-2026-147322
     PublishedDate: '2026-12-08T13:19:14.257Z'
     LastModifiedDate: '2026-12-11T19:18:04.31Z'
@@ -4925,7 +4927,8 @@
       PURL: pkg:deb/ubuntu/libpango-1.0-0@1.58.0-1?arch=amd64&distro=ubuntu-26.10
       UID: 631c2c563a964e8e
     InstalledVersion: 1.58.0-1
-    Status: affected
+    FixedVersion: 1.58.0-1ubuntu0.1
+    Status: fixed
     Layer:
       Digest: sha256:75be0a196666889002fb465c20530fcb16a27861e9e25e67490b06bff111be28
       DiffID: sha256:abc5e8fcd2eb15510a9aa6efc315cb051b4416227f957d82103b11c5f84a6755
@@ -4960,6 +4963,7 @@
     - https://gitlab.gnome.org/GNOME/pango/-/merge_requests/948
     - https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3
     - https://nvd.nist.gov/vuln/detail/CVE-2026-147323
+    - https://ubuntu.com/security/notices/USN-9792-1
     - https://www.cve.org/CVERecord?id=CVE-2026-147323
     PublishedDate: '2026-12-08T13:19:14.43Z'
     LastModifiedDate: '2026-12-11T19:18:04.48Z'
@@ -4970,7 +4974,8 @@
       PURL: pkg:deb/ubuntu/libpangocairo-1.0-0@1.58.0-1?arch=amd64&distro=ubuntu-26.10
       UID: b16529b31ff6fc52
     InstalledVersion: 1.58.0-1
-    Status: affected
+    FixedVersion: 1.58.0-1ubuntu0.1
+    Status: fixed
     Layer:
       Digest: sha256:75be0a196666889002fb465c20530fcb16a27861e9e25e67490b06bff111be28
       DiffID: sha256:abc5e8fcd2eb15510a9aa6efc315cb051b4416227f957d82103b11c5f84a6755
@@ -5005,6 +5010,7 @@
     - https://gitlab.gnome.org/GNOME/pango/-/merge_requests/949
     - https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3
     - https://nvd.nist.gov/vuln/detail/CVE-2026-147322
+    - https://ubuntu.com/security/notices/USN-9792-1
     - https://www.cve.org/CVERecord?id=CVE-2026-147322
     PublishedDate: '2026-12-08T13:19:14.257Z'
     LastModifiedDate: '2026-12-11T19:18:04.31Z'
@@ -5015,7 +5021,8 @@
       PURL: pkg:deb/ubuntu/libpangocairo-1.0-0@1.58.0-1?arch=amd64&distro=ubuntu-26.10
       UID: b16529b31ff6fc52
     InstalledVersion: 1.58.0-1
-    Status: affected
+    FixedVersion: 1.58.0-1ubuntu0.1
+    Status: fixed
     Layer:
       Digest: sha256:75be0a196666889002fb465c20530fcb16a27861e9e25e67490b06bff111be28
       DiffID: sha256:abc5e8fcd2eb15510a9aa6efc315cb051b4416227f957d82103b11c5f84a6755
@@ -5050,6 +5057,7 @@
     - https://gitlab.gnome.org/GNOME/pango/-/merge_requests/948
     - https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3
     - https://nvd.nist.gov/vuln/detail/CVE-2026-147323
+    - https://ubuntu.com/security/notices/USN-9792-1
     - https://www.cve.org/CVERecord?id=CVE-2026-147323
     PublishedDate: '2026-12-08T13:19:14.43Z'
     LastModifiedDate: '2026-12-11T19:18:04.48Z'
@@ -5060,7 +5068,8 @@
       PURL: pkg:deb/ubuntu/libpangoft2-1.0-0@1.58.0-1?arch=amd64&distro=ubuntu-26.10
       UID: 14807719262ff1d8
     InstalledVersion: 1.58.0-1
-    Status: affected
+    FixedVersion: 1.58.0-1ubuntu0.1
+    Status: fixed
     Layer:
       Digest: sha256:75be0a196666889002fb465c20530fcb16a27861e9e25e67490b06bff111be28
       DiffID: sha256:abc5e8fcd2eb15510a9aa6efc315cb051b4416227f957d82103b11c5f84a6755
@@ -5095,6 +5104,7 @@
     - https://gitlab.gnome.org/GNOME/pango/-/merge_requests/949
     - https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3
     - https://nvd.nist.gov/vuln/detail/CVE-2026-147322
+    - https://ubuntu.com/security/notices/USN-9792-1
     - https://www.cve.org/CVERecord?id=CVE-2026-147322
     PublishedDate: '2026-12-08T13:19:14.257Z'
     LastModifiedDate: '2026-12-11T19:18:04.31Z'
@@ -5105,7 +5115,8 @@
       PURL: pkg:deb/ubuntu/libpangoft2-1.0-0@1.58.0-1?arch=amd64&distro=ubuntu-26.10
       UID: 14807719262ff1d8
     InstalledVersion: 1.58.0-1
-    Status: affected
+    FixedVersion: 1.58.0-1ubuntu0.1
+    Status: fixed
     Layer:
       Digest: sha256:75be0a196666889002fb465c20530fcb16a27861e9e25e67490b06bff111be28
       DiffID: sha256:abc5e8fcd2eb15510a9aa6efc315cb051b4416227f957d82103b11c5f84a6755
@@ -5140,6 +5151,7 @@
     - https://gitlab.gnome.org/GNOME/pango/-/merge_requests/948
     - https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3
     - https://nvd.nist.gov/vuln/detail/CVE-2026-147323
+    - https://ubuntu.com/security/notices/USN-9792-1
     - https://www.cve.org/CVERecord?id=CVE-2026-147323
     PublishedDate: '2026-12-08T13:19:14.43Z'
     LastModifiedDate: '2026-12-11T19:18:04.48Z'
@@ -8988,6 +9000,84 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-15534
     PublishedDate: '2026-08-09T18:16:42.8Z'
     LastModifiedDate: '2026-10-23T20:10:00.16Z'
+  - VulnerabilityID: CVE-2026-149763
+    PkgID: sudo@1.9.17p2-7ubuntu5
+    PkgName: sudo
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/sudo@1.9.17p2-7ubuntu5?arch=amd64&distro=ubuntu-26.10
+      UID: 75086ce2f8f76af1
+    InstalledVersion: 1.9.17p2-7ubuntu5
+    Status: affected
+    Layer:
+      Digest: sha256:75be0a196666889002fb465c20530fcb16a27861e9e25e67490b06bff111be28
+      DiffID: sha256:abc5e8fcd2eb15510a9aa6efc315cb051b4416227f957d82103b11c5f84a6755
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-149763
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:04ae4e44eaf49b3b5a1218a96544199ffe84da20fc0fb931bd6a64ae9a8934e1
+    Title: Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulner ...
+    Description: Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulnerability in sudo_logsrvd that allows unauthenticated remote attackers to crash the log server via a RestartMessage. Attackers can obtain a log_id, reconnect with a RestartMessage and ExitMessage to trigger do_syslog_sudo() NULL dereferences, dropping sessions and blocking sudo clients.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-476
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/lib/eventlog/eventlog.c#L1013-L1016
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd_local.c#L428-L432
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd_local.c#L468-L475
+    - https://github.com/sudo-project/sudo/commit/63745aa5fbdaf808525c088ec314e5075508c1f3
+    - https://github.com/sudo-project/sudo/commit/8ca2fba5d7a6db539987452c6c8a0bca13b182db
+    - https://www.cve.org/CVERecord?id=CVE-2026-149763
+    - https://www.vulncheck.com/advisories/sudo-1.9.8-through-1.9-17p2-null-pointer-dereference-in-sudo-logsrvd-via-restartmessage
+    PublishedDate: '2026-12-10T19:21:45.38Z'
+    LastModifiedDate: '2026-12-11T17:16:44.043Z'
+  - VulnerabilityID: CVE-2026-150135
+    PkgID: sudo@1.9.17p2-7ubuntu5
+    PkgName: sudo
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/sudo@1.9.17p2-7ubuntu5?arch=amd64&distro=ubuntu-26.10
+      UID: 75086ce2f8f76af1
+    InstalledVersion: 1.9.17p2-7ubuntu5
+    Status: affected
+    Layer:
+      Digest: sha256:75be0a196666889002fb465c20530fcb16a27861e9e25e67490b06bff111be28
+      DiffID: sha256:abc5e8fcd2eb15510a9aa6efc315cb051b4416227f957d82103b11c5f84a6755
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-150135
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:650b7184557fad8f7af024fbfc84fe069df292d0627d9dc0bb8da809413126d2
+    Title: 'sudo: sudo: Denial of Service via NULL pointer dereference in sudo_logsrvd'
+    Description: Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulnerability in sudo_logsrvd that allows unauthenticated remote attackers to crash the log server. Attackers can send an AlertMessage followed by two AcceptMessages, or an AcceptMessage and RejectMessage, on one connection to trigger strdup on a NULL iolog_path, stopping central sudo log collection.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-476
+    VendorSeverity:
+      redhat: 3
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-150135
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd.c#L611-L627
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd_local.c#L211-L214
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd_local.c#L276-L278
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd_local.c#L547-L548
+    - https://github.com/sudo-project/sudo/commit/7d1eeddb41c0fea2ecd9500f35965fa09e8defa3
+    - https://github.com/sudo-project/sudo/commit/7d1eeddb41c0fea2ecd9500f35965fa09e8defa3%20%28main%29
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-150135
+    - https://www.cve.org/CVERecord?id=CVE-2026-150135
+    - https://www.vulncheck.com/advisories/sudo-1.9.8-through-1.9-17p2-null-pointer-dereference-in-sudo-logsrvd-via-alertmessage
+    PublishedDate: '2026-12-11T17:20:48.707Z'
+    LastModifiedDate: '2026-12-11T20:28:11.37Z'
   - VulnerabilityID: CVE-2026-121876
     PkgID: systemd@261.3-0ubuntu3
     PkgName: systemd
