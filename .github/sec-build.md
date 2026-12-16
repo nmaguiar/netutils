@@ -5808,7 +5808,8 @@
 │                       │       │                  │       stro=ubuntu-26.10 
 │                       │       │                  ╰ UID : 631c2c563a964e8e 
 │                       │       ├ InstalledVersion: 1.58.0-1 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.58.0-1ubuntu0.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:75be0a196666889002fb465c20530fcb16a27861e9e
 │                       │       │                  │         25e67490b06bff111be28 
 │                       │       │                  ╰ DiffID: sha256:abc5e8fcd2eb15510a9aa6efc315cb051b4416227f9
@@ -5847,21 +5848,22 @@
 │                       │       │                          │            VI:L/VA:H/SC:N/SI:N/SA:N 
 │                       │       │                          ├ V3Score  : 6.4 
 │                       │       │                          ╰ V40Score : 6.1 
-│                       │       ├ References       ╭ [0]: https://github.com/advisories/GHSA-8c57-xf5c-g5x4 
-│                       │       │                  ├ [1]: https://gitlab.gnome.org/GNOME/pango/-/commit/25f693e
-│                       │       │                  │      31db033e7db3dc98206af016dfbafd383 
-│                       │       │                  ├ [2]: https://gitlab.gnome.org/GNOME/pango/-/commit/25f693e
-│                       │       │                  │      31db033e7db3dc98206af016dfbafd383%20%281.58.3%29 
-│                       │       │                  ├ [3]: https://gitlab.gnome.org/GNOME/pango/-/commit/7de2344
-│                       │       │                  │      28b43478a817467768f29465e3050985e 
-│                       │       │                  ├ [4]: https://gitlab.gnome.org/GNOME/pango/-/commit/7de2344
-│                       │       │                  │      28b43478a817467768f29465e3050985e%20%281.59.0%29 
-│                       │       │                  ├ [5]: https://gitlab.gnome.org/GNOME/pango/-/issues/901 
-│                       │       │                  ├ [6]: https://gitlab.gnome.org/GNOME/pango/-/merge_requests
-│                       │       │                  │      /949 
-│                       │       │                  ├ [7]: https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3 
-│                       │       │                  ├ [8]: https://nvd.nist.gov/vuln/detail/CVE-2026-147322 
-│                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-147322 
+│                       │       ├ References       ╭ [0] : https://github.com/advisories/GHSA-8c57-xf5c-g5x4 
+│                       │       │                  ├ [1] : https://gitlab.gnome.org/GNOME/pango/-/commit/25f693
+│                       │       │                  │       e31db033e7db3dc98206af016dfbafd383 
+│                       │       │                  ├ [2] : https://gitlab.gnome.org/GNOME/pango/-/commit/25f693
+│                       │       │                  │       e31db033e7db3dc98206af016dfbafd383%20%281.58.3%29 
+│                       │       │                  ├ [3] : https://gitlab.gnome.org/GNOME/pango/-/commit/7de234
+│                       │       │                  │       428b43478a817467768f29465e3050985e 
+│                       │       │                  ├ [4] : https://gitlab.gnome.org/GNOME/pango/-/commit/7de234
+│                       │       │                  │       428b43478a817467768f29465e3050985e%20%281.59.0%29 
+│                       │       │                  ├ [5] : https://gitlab.gnome.org/GNOME/pango/-/issues/901 
+│                       │       │                  ├ [6] : https://gitlab.gnome.org/GNOME/pango/-/merge_request
+│                       │       │                  │       s/949 
+│                       │       │                  ├ [7] : https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3 
+│                       │       │                  ├ [8] : https://nvd.nist.gov/vuln/detail/CVE-2026-147322 
+│                       │       │                  ├ [9] : https://ubuntu.com/security/notices/USN-9792-1 
+│                       │       │                  ╰ [10]: https://www.cve.org/CVERecord?id=CVE-2026-147322 
 │                       │       ├ PublishedDate   : 2026-12-08T13:19:14.257Z 
 │                       │       ╰ LastModifiedDate: 2026-12-11T19:18:04.31Z 
 │                       ├ [75]  ╭ VulnerabilityID : CVE-2026-147323 
@@ -5871,7 +5873,8 @@
 │                       │       │                  │       stro=ubuntu-26.10 
 │                       │       │                  ╰ UID : 631c2c563a964e8e 
 │                       │       ├ InstalledVersion: 1.58.0-1 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.58.0-1ubuntu0.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:75be0a196666889002fb465c20530fcb16a27861e9e
 │                       │       │                  │         25e67490b06bff111be28 
 │                       │       │                  ╰ DiffID: sha256:abc5e8fcd2eb15510a9aa6efc315cb051b4416227f9
@@ -5908,21 +5911,22 @@
 │                       │       │                          │            VI:L/VA:H/SC:N/SI:N/SA:N 
 │                       │       │                          ├ V3Score  : 6.4 
 │                       │       │                          ╰ V40Score : 6.1 
-│                       │       ├ References       ╭ [0]: https://github.com/advisories/GHSA-mcqg-jfgg-jj7c 
-│                       │       │                  ├ [1]: https://gitlab.gnome.org/GNOME/pango/-/commit/7e73702
-│                       │       │                  │      f826e519be4f542c9491a74643b0c9f39 
-│                       │       │                  ├ [2]: https://gitlab.gnome.org/GNOME/pango/-/commit/7e73702
-│                       │       │                  │      f826e519be4f542c9491a74643b0c9f39%20%281.59.0%29 
-│                       │       │                  ├ [3]: https://gitlab.gnome.org/GNOME/pango/-/commit/8aa2f8e
-│                       │       │                  │      92142841049f2b6a25f583674db119719 
-│                       │       │                  ├ [4]: https://gitlab.gnome.org/GNOME/pango/-/commit/8aa2f8e
-│                       │       │                  │      92142841049f2b6a25f583674db119719%20%281.58.3%29 
-│                       │       │                  ├ [5]: https://gitlab.gnome.org/GNOME/pango/-/issues/902 
-│                       │       │                  ├ [6]: https://gitlab.gnome.org/GNOME/pango/-/merge_requests
-│                       │       │                  │      /948 
-│                       │       │                  ├ [7]: https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3 
-│                       │       │                  ├ [8]: https://nvd.nist.gov/vuln/detail/CVE-2026-147323 
-│                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-147323 
+│                       │       ├ References       ╭ [0] : https://github.com/advisories/GHSA-mcqg-jfgg-jj7c 
+│                       │       │                  ├ [1] : https://gitlab.gnome.org/GNOME/pango/-/commit/7e7370
+│                       │       │                  │       2f826e519be4f542c9491a74643b0c9f39 
+│                       │       │                  ├ [2] : https://gitlab.gnome.org/GNOME/pango/-/commit/7e7370
+│                       │       │                  │       2f826e519be4f542c9491a74643b0c9f39%20%281.59.0%29 
+│                       │       │                  ├ [3] : https://gitlab.gnome.org/GNOME/pango/-/commit/8aa2f8
+│                       │       │                  │       e92142841049f2b6a25f583674db119719 
+│                       │       │                  ├ [4] : https://gitlab.gnome.org/GNOME/pango/-/commit/8aa2f8
+│                       │       │                  │       e92142841049f2b6a25f583674db119719%20%281.58.3%29 
+│                       │       │                  ├ [5] : https://gitlab.gnome.org/GNOME/pango/-/issues/902 
+│                       │       │                  ├ [6] : https://gitlab.gnome.org/GNOME/pango/-/merge_request
+│                       │       │                  │       s/948 
+│                       │       │                  ├ [7] : https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3 
+│                       │       │                  ├ [8] : https://nvd.nist.gov/vuln/detail/CVE-2026-147323 
+│                       │       │                  ├ [9] : https://ubuntu.com/security/notices/USN-9792-1 
+│                       │       │                  ╰ [10]: https://www.cve.org/CVERecord?id=CVE-2026-147323 
 │                       │       ├ PublishedDate   : 2026-12-08T13:19:14.43Z 
 │                       │       ╰ LastModifiedDate: 2026-12-11T19:18:04.48Z 
 │                       ├ [76]  ╭ VulnerabilityID : CVE-2026-147322 
@@ -5932,7 +5936,8 @@
 │                       │       │                  │       64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : b16529b31ff6fc52 
 │                       │       ├ InstalledVersion: 1.58.0-1 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.58.0-1ubuntu0.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:75be0a196666889002fb465c20530fcb16a27861e9e
 │                       │       │                  │         25e67490b06bff111be28 
 │                       │       │                  ╰ DiffID: sha256:abc5e8fcd2eb15510a9aa6efc315cb051b4416227f9
@@ -5971,21 +5976,22 @@
 │                       │       │                          │            VI:L/VA:H/SC:N/SI:N/SA:N 
 │                       │       │                          ├ V3Score  : 6.4 
 │                       │       │                          ╰ V40Score : 6.1 
-│                       │       ├ References       ╭ [0]: https://github.com/advisories/GHSA-8c57-xf5c-g5x4 
-│                       │       │                  ├ [1]: https://gitlab.gnome.org/GNOME/pango/-/commit/25f693e
-│                       │       │                  │      31db033e7db3dc98206af016dfbafd383 
-│                       │       │                  ├ [2]: https://gitlab.gnome.org/GNOME/pango/-/commit/25f693e
-│                       │       │                  │      31db033e7db3dc98206af016dfbafd383%20%281.58.3%29 
-│                       │       │                  ├ [3]: https://gitlab.gnome.org/GNOME/pango/-/commit/7de2344
-│                       │       │                  │      28b43478a817467768f29465e3050985e 
-│                       │       │                  ├ [4]: https://gitlab.gnome.org/GNOME/pango/-/commit/7de2344
-│                       │       │                  │      28b43478a817467768f29465e3050985e%20%281.59.0%29 
-│                       │       │                  ├ [5]: https://gitlab.gnome.org/GNOME/pango/-/issues/901 
-│                       │       │                  ├ [6]: https://gitlab.gnome.org/GNOME/pango/-/merge_requests
-│                       │       │                  │      /949 
-│                       │       │                  ├ [7]: https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3 
-│                       │       │                  ├ [8]: https://nvd.nist.gov/vuln/detail/CVE-2026-147322 
-│                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-147322 
+│                       │       ├ References       ╭ [0] : https://github.com/advisories/GHSA-8c57-xf5c-g5x4 
+│                       │       │                  ├ [1] : https://gitlab.gnome.org/GNOME/pango/-/commit/25f693
+│                       │       │                  │       e31db033e7db3dc98206af016dfbafd383 
+│                       │       │                  ├ [2] : https://gitlab.gnome.org/GNOME/pango/-/commit/25f693
+│                       │       │                  │       e31db033e7db3dc98206af016dfbafd383%20%281.58.3%29 
+│                       │       │                  ├ [3] : https://gitlab.gnome.org/GNOME/pango/-/commit/7de234
+│                       │       │                  │       428b43478a817467768f29465e3050985e 
+│                       │       │                  ├ [4] : https://gitlab.gnome.org/GNOME/pango/-/commit/7de234
+│                       │       │                  │       428b43478a817467768f29465e3050985e%20%281.59.0%29 
+│                       │       │                  ├ [5] : https://gitlab.gnome.org/GNOME/pango/-/issues/901 
+│                       │       │                  ├ [6] : https://gitlab.gnome.org/GNOME/pango/-/merge_request
+│                       │       │                  │       s/949 
+│                       │       │                  ├ [7] : https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3 
+│                       │       │                  ├ [8] : https://nvd.nist.gov/vuln/detail/CVE-2026-147322 
+│                       │       │                  ├ [9] : https://ubuntu.com/security/notices/USN-9792-1 
+│                       │       │                  ╰ [10]: https://www.cve.org/CVERecord?id=CVE-2026-147322 
 │                       │       ├ PublishedDate   : 2026-12-08T13:19:14.257Z 
 │                       │       ╰ LastModifiedDate: 2026-12-11T19:18:04.31Z 
 │                       ├ [77]  ╭ VulnerabilityID : CVE-2026-147323 
@@ -5995,7 +6001,8 @@
 │                       │       │                  │       64&distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : b16529b31ff6fc52 
 │                       │       ├ InstalledVersion: 1.58.0-1 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.58.0-1ubuntu0.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:75be0a196666889002fb465c20530fcb16a27861e9e
 │                       │       │                  │         25e67490b06bff111be28 
 │                       │       │                  ╰ DiffID: sha256:abc5e8fcd2eb15510a9aa6efc315cb051b4416227f9
@@ -6032,21 +6039,22 @@
 │                       │       │                          │            VI:L/VA:H/SC:N/SI:N/SA:N 
 │                       │       │                          ├ V3Score  : 6.4 
 │                       │       │                          ╰ V40Score : 6.1 
-│                       │       ├ References       ╭ [0]: https://github.com/advisories/GHSA-mcqg-jfgg-jj7c 
-│                       │       │                  ├ [1]: https://gitlab.gnome.org/GNOME/pango/-/commit/7e73702
-│                       │       │                  │      f826e519be4f542c9491a74643b0c9f39 
-│                       │       │                  ├ [2]: https://gitlab.gnome.org/GNOME/pango/-/commit/7e73702
-│                       │       │                  │      f826e519be4f542c9491a74643b0c9f39%20%281.59.0%29 
-│                       │       │                  ├ [3]: https://gitlab.gnome.org/GNOME/pango/-/commit/8aa2f8e
-│                       │       │                  │      92142841049f2b6a25f583674db119719 
-│                       │       │                  ├ [4]: https://gitlab.gnome.org/GNOME/pango/-/commit/8aa2f8e
-│                       │       │                  │      92142841049f2b6a25f583674db119719%20%281.58.3%29 
-│                       │       │                  ├ [5]: https://gitlab.gnome.org/GNOME/pango/-/issues/902 
-│                       │       │                  ├ [6]: https://gitlab.gnome.org/GNOME/pango/-/merge_requests
-│                       │       │                  │      /948 
-│                       │       │                  ├ [7]: https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3 
-│                       │       │                  ├ [8]: https://nvd.nist.gov/vuln/detail/CVE-2026-147323 
-│                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-147323 
+│                       │       ├ References       ╭ [0] : https://github.com/advisories/GHSA-mcqg-jfgg-jj7c 
+│                       │       │                  ├ [1] : https://gitlab.gnome.org/GNOME/pango/-/commit/7e7370
+│                       │       │                  │       2f826e519be4f542c9491a74643b0c9f39 
+│                       │       │                  ├ [2] : https://gitlab.gnome.org/GNOME/pango/-/commit/7e7370
+│                       │       │                  │       2f826e519be4f542c9491a74643b0c9f39%20%281.59.0%29 
+│                       │       │                  ├ [3] : https://gitlab.gnome.org/GNOME/pango/-/commit/8aa2f8
+│                       │       │                  │       e92142841049f2b6a25f583674db119719 
+│                       │       │                  ├ [4] : https://gitlab.gnome.org/GNOME/pango/-/commit/8aa2f8
+│                       │       │                  │       e92142841049f2b6a25f583674db119719%20%281.58.3%29 
+│                       │       │                  ├ [5] : https://gitlab.gnome.org/GNOME/pango/-/issues/902 
+│                       │       │                  ├ [6] : https://gitlab.gnome.org/GNOME/pango/-/merge_request
+│                       │       │                  │       s/948 
+│                       │       │                  ├ [7] : https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3 
+│                       │       │                  ├ [8] : https://nvd.nist.gov/vuln/detail/CVE-2026-147323 
+│                       │       │                  ├ [9] : https://ubuntu.com/security/notices/USN-9792-1 
+│                       │       │                  ╰ [10]: https://www.cve.org/CVERecord?id=CVE-2026-147323 
 │                       │       ├ PublishedDate   : 2026-12-08T13:19:14.43Z 
 │                       │       ╰ LastModifiedDate: 2026-12-11T19:18:04.48Z 
 │                       ├ [78]  ╭ VulnerabilityID : CVE-2026-147322 
@@ -6056,7 +6064,8 @@
 │                       │       │                  │       &distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : 14807719262ff1d8 
 │                       │       ├ InstalledVersion: 1.58.0-1 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.58.0-1ubuntu0.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:75be0a196666889002fb465c20530fcb16a27861e9e
 │                       │       │                  │         25e67490b06bff111be28 
 │                       │       │                  ╰ DiffID: sha256:abc5e8fcd2eb15510a9aa6efc315cb051b4416227f9
@@ -6095,21 +6104,22 @@
 │                       │       │                          │            VI:L/VA:H/SC:N/SI:N/SA:N 
 │                       │       │                          ├ V3Score  : 6.4 
 │                       │       │                          ╰ V40Score : 6.1 
-│                       │       ├ References       ╭ [0]: https://github.com/advisories/GHSA-8c57-xf5c-g5x4 
-│                       │       │                  ├ [1]: https://gitlab.gnome.org/GNOME/pango/-/commit/25f693e
-│                       │       │                  │      31db033e7db3dc98206af016dfbafd383 
-│                       │       │                  ├ [2]: https://gitlab.gnome.org/GNOME/pango/-/commit/25f693e
-│                       │       │                  │      31db033e7db3dc98206af016dfbafd383%20%281.58.3%29 
-│                       │       │                  ├ [3]: https://gitlab.gnome.org/GNOME/pango/-/commit/7de2344
-│                       │       │                  │      28b43478a817467768f29465e3050985e 
-│                       │       │                  ├ [4]: https://gitlab.gnome.org/GNOME/pango/-/commit/7de2344
-│                       │       │                  │      28b43478a817467768f29465e3050985e%20%281.59.0%29 
-│                       │       │                  ├ [5]: https://gitlab.gnome.org/GNOME/pango/-/issues/901 
-│                       │       │                  ├ [6]: https://gitlab.gnome.org/GNOME/pango/-/merge_requests
-│                       │       │                  │      /949 
-│                       │       │                  ├ [7]: https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3 
-│                       │       │                  ├ [8]: https://nvd.nist.gov/vuln/detail/CVE-2026-147322 
-│                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-147322 
+│                       │       ├ References       ╭ [0] : https://github.com/advisories/GHSA-8c57-xf5c-g5x4 
+│                       │       │                  ├ [1] : https://gitlab.gnome.org/GNOME/pango/-/commit/25f693
+│                       │       │                  │       e31db033e7db3dc98206af016dfbafd383 
+│                       │       │                  ├ [2] : https://gitlab.gnome.org/GNOME/pango/-/commit/25f693
+│                       │       │                  │       e31db033e7db3dc98206af016dfbafd383%20%281.58.3%29 
+│                       │       │                  ├ [3] : https://gitlab.gnome.org/GNOME/pango/-/commit/7de234
+│                       │       │                  │       428b43478a817467768f29465e3050985e 
+│                       │       │                  ├ [4] : https://gitlab.gnome.org/GNOME/pango/-/commit/7de234
+│                       │       │                  │       428b43478a817467768f29465e3050985e%20%281.59.0%29 
+│                       │       │                  ├ [5] : https://gitlab.gnome.org/GNOME/pango/-/issues/901 
+│                       │       │                  ├ [6] : https://gitlab.gnome.org/GNOME/pango/-/merge_request
+│                       │       │                  │       s/949 
+│                       │       │                  ├ [7] : https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3 
+│                       │       │                  ├ [8] : https://nvd.nist.gov/vuln/detail/CVE-2026-147322 
+│                       │       │                  ├ [9] : https://ubuntu.com/security/notices/USN-9792-1 
+│                       │       │                  ╰ [10]: https://www.cve.org/CVERecord?id=CVE-2026-147322 
 │                       │       ├ PublishedDate   : 2026-12-08T13:19:14.257Z 
 │                       │       ╰ LastModifiedDate: 2026-12-11T19:18:04.31Z 
 │                       ├ [79]  ╭ VulnerabilityID : CVE-2026-147323 
@@ -6119,7 +6129,8 @@
 │                       │       │                  │       &distro=ubuntu-26.10 
 │                       │       │                  ╰ UID : 14807719262ff1d8 
 │                       │       ├ InstalledVersion: 1.58.0-1 
-│                       │       ├ Status          : affected 
+│                       │       ├ FixedVersion    : 1.58.0-1ubuntu0.1 
+│                       │       ├ Status          : fixed 
 │                       │       ├ Layer            ╭ Digest: sha256:75be0a196666889002fb465c20530fcb16a27861e9e
 │                       │       │                  │         25e67490b06bff111be28 
 │                       │       │                  ╰ DiffID: sha256:abc5e8fcd2eb15510a9aa6efc315cb051b4416227f9
@@ -6156,21 +6167,22 @@
 │                       │       │                          │            VI:L/VA:H/SC:N/SI:N/SA:N 
 │                       │       │                          ├ V3Score  : 6.4 
 │                       │       │                          ╰ V40Score : 6.1 
-│                       │       ├ References       ╭ [0]: https://github.com/advisories/GHSA-mcqg-jfgg-jj7c 
-│                       │       │                  ├ [1]: https://gitlab.gnome.org/GNOME/pango/-/commit/7e73702
-│                       │       │                  │      f826e519be4f542c9491a74643b0c9f39 
-│                       │       │                  ├ [2]: https://gitlab.gnome.org/GNOME/pango/-/commit/7e73702
-│                       │       │                  │      f826e519be4f542c9491a74643b0c9f39%20%281.59.0%29 
-│                       │       │                  ├ [3]: https://gitlab.gnome.org/GNOME/pango/-/commit/8aa2f8e
-│                       │       │                  │      92142841049f2b6a25f583674db119719 
-│                       │       │                  ├ [4]: https://gitlab.gnome.org/GNOME/pango/-/commit/8aa2f8e
-│                       │       │                  │      92142841049f2b6a25f583674db119719%20%281.58.3%29 
-│                       │       │                  ├ [5]: https://gitlab.gnome.org/GNOME/pango/-/issues/902 
-│                       │       │                  ├ [6]: https://gitlab.gnome.org/GNOME/pango/-/merge_requests
-│                       │       │                  │      /948 
-│                       │       │                  ├ [7]: https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3 
-│                       │       │                  ├ [8]: https://nvd.nist.gov/vuln/detail/CVE-2026-147323 
-│                       │       │                  ╰ [9]: https://www.cve.org/CVERecord?id=CVE-2026-147323 
+│                       │       ├ References       ╭ [0] : https://github.com/advisories/GHSA-mcqg-jfgg-jj7c 
+│                       │       │                  ├ [1] : https://gitlab.gnome.org/GNOME/pango/-/commit/7e7370
+│                       │       │                  │       2f826e519be4f542c9491a74643b0c9f39 
+│                       │       │                  ├ [2] : https://gitlab.gnome.org/GNOME/pango/-/commit/7e7370
+│                       │       │                  │       2f826e519be4f542c9491a74643b0c9f39%20%281.59.0%29 
+│                       │       │                  ├ [3] : https://gitlab.gnome.org/GNOME/pango/-/commit/8aa2f8
+│                       │       │                  │       e92142841049f2b6a25f583674db119719 
+│                       │       │                  ├ [4] : https://gitlab.gnome.org/GNOME/pango/-/commit/8aa2f8
+│                       │       │                  │       e92142841049f2b6a25f583674db119719%20%281.58.3%29 
+│                       │       │                  ├ [5] : https://gitlab.gnome.org/GNOME/pango/-/issues/902 
+│                       │       │                  ├ [6] : https://gitlab.gnome.org/GNOME/pango/-/merge_request
+│                       │       │                  │       s/948 
+│                       │       │                  ├ [7] : https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3 
+│                       │       │                  ├ [8] : https://nvd.nist.gov/vuln/detail/CVE-2026-147323 
+│                       │       │                  ├ [9] : https://ubuntu.com/security/notices/USN-9792-1 
+│                       │       │                  ╰ [10]: https://www.cve.org/CVERecord?id=CVE-2026-147323 
 │                       │       ├ PublishedDate   : 2026-12-08T13:19:14.43Z 
 │                       │       ╰ LastModifiedDate: 2026-12-11T19:18:04.48Z 
 │                       ├ [80]  ╭ VulnerabilityID : CVE-2026-15534 
@@ -10879,7 +10891,109 @@
 │                       │       │                  ╰ [8]: https://www.cve.org/CVERecord?id=CVE-2026-15534 
 │                       │       ├ PublishedDate   : 2026-08-09T18:16:42.8Z 
 │                       │       ╰ LastModifiedDate: 2026-10-23T20:10:00.16Z 
-│                       ├ [136] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [136] ╭ VulnerabilityID : CVE-2026-149763 
+│                       │       ├ PkgID           : sudo@1.9.17p2-7ubuntu5 
+│                       │       ├ PkgName         : sudo 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/sudo@1.9.17p2-7ubuntu5?arch=amd64&dis
+│                       │       │                  │       tro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 75086ce2f8f76af1 
+│                       │       ├ InstalledVersion: 1.9.17p2-7ubuntu5 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:75be0a196666889002fb465c20530fcb16a27861e9e
+│                       │       │                  │         25e67490b06bff111be28 
+│                       │       │                  ╰ DiffID: sha256:abc5e8fcd2eb15510a9aa6efc315cb051b4416227f9
+│                       │       │                            57d82103b11c5f84a6755 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-149763 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:04ae4e44eaf49b3b5a1218a96544199ffe84da20fc0fb931bd6a
+│                       │       │                   64ae9a8934e1 
+│                       │       ├ Title           : Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer
+│                       │       │                   dereference vulner ... 
+│                       │       ├ Description     : Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer
+│                       │       │                   dereference vulnerability in sudo_logsrvd that allows
+│                       │       │                   unauthenticated remote attackers to crash the log server
+│                       │       │                   via a RestartMessage. Attackers can obtain a log_id,
+│                       │       │                   reconnect with a RestartMessage and ExitMessage to trigger
+│                       │       │                   do_syslog_sudo() NULL dereferences, dropping sessions and
+│                       │       │                   blocking sudo clients. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs           ─ [0]: CWE-476 
+│                       │       ├ VendorSeverity   ─ ubuntu: 2 
+│                       │       ├ References       ╭ [0]: https://github.com/sudo-project/sudo/blob/v1.9.17p2/l
+│                       │       │                  │      ib/eventlog/eventlog.c#L1013-L1016 
+│                       │       │                  ├ [1]: https://github.com/sudo-project/sudo/blob/v1.9.17p2/l
+│                       │       │                  │      ogsrvd/logsrvd_local.c#L428-L432 
+│                       │       │                  ├ [2]: https://github.com/sudo-project/sudo/blob/v1.9.17p2/l
+│                       │       │                  │      ogsrvd/logsrvd_local.c#L468-L475 
+│                       │       │                  ├ [3]: https://github.com/sudo-project/sudo/commit/63745aa5f
+│                       │       │                  │      bdaf808525c088ec314e5075508c1f3 
+│                       │       │                  ├ [4]: https://github.com/sudo-project/sudo/commit/8ca2fba5d
+│                       │       │                  │      7a6db539987452c6c8a0bca13b182db 
+│                       │       │                  ├ [5]: https://www.cve.org/CVERecord?id=CVE-2026-149763 
+│                       │       │                  ╰ [6]: https://www.vulncheck.com/advisories/sudo-1.9.8-throu
+│                       │       │                         gh-1.9-17p2-null-pointer-dereference-in-sudo-logsrvd-
+│                       │       │                         via-restartmessage 
+│                       │       ├ PublishedDate   : 2026-12-10T19:21:45.38Z 
+│                       │       ╰ LastModifiedDate: 2026-12-11T17:16:44.043Z 
+│                       ├ [137] ╭ VulnerabilityID : CVE-2026-150135 
+│                       │       ├ PkgID           : sudo@1.9.17p2-7ubuntu5 
+│                       │       ├ PkgName         : sudo 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/sudo@1.9.17p2-7ubuntu5?arch=amd64&dis
+│                       │       │                  │       tro=ubuntu-26.10 
+│                       │       │                  ╰ UID : 75086ce2f8f76af1 
+│                       │       ├ InstalledVersion: 1.9.17p2-7ubuntu5 
+│                       │       ├ Status          : affected 
+│                       │       ├ Layer            ╭ Digest: sha256:75be0a196666889002fb465c20530fcb16a27861e9e
+│                       │       │                  │         25e67490b06bff111be28 
+│                       │       │                  ╰ DiffID: sha256:abc5e8fcd2eb15510a9aa6efc315cb051b4416227f9
+│                       │       │                            57d82103b11c5f84a6755 
+│                       │       ├ SeveritySource  : ubuntu 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-150135 
+│                       │       ├ DataSource       ╭ ID  : ubuntu 
+│                       │       │                  ├ Name: Ubuntu CVE Tracker 
+│                       │       │                  ╰ URL : https://git.launchpad.net/ubuntu-cve-tracker 
+│                       │       ├ Fingerprint     : sha256:650b7184557fad8f7af024fbfc84fe069df292d0627d9dc0bb8d
+│                       │       │                   a809413126d2 
+│                       │       ├ Title           : sudo: sudo: Denial of Service via NULL pointer dereference
+│                       │       │                   in sudo_logsrvd 
+│                       │       ├ Description     : Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer
+│                       │       │                   dereference vulnerability in sudo_logsrvd that allows
+│                       │       │                   unauthenticated remote attackers to crash the log server.
+│                       │       │                   Attackers can send an AlertMessage followed by two
+│                       │       │                   AcceptMessages, or an AcceptMessage and RejectMessage, on
+│                       │       │                   one connection to trigger strdup on a NULL iolog_path,
+│                       │       │                   stopping central sudo log collection. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs           ─ [0]: CWE-476 
+│                       │       ├ VendorSeverity   ╭ redhat: 3 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 7.5 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-150135 
+│                       │       │                  ├ [1]: https://github.com/sudo-project/sudo/blob/v1.9.17p2/l
+│                       │       │                  │      ogsrvd/logsrvd.c#L611-L627 
+│                       │       │                  ├ [2]: https://github.com/sudo-project/sudo/blob/v1.9.17p2/l
+│                       │       │                  │      ogsrvd/logsrvd_local.c#L211-L214 
+│                       │       │                  ├ [3]: https://github.com/sudo-project/sudo/blob/v1.9.17p2/l
+│                       │       │                  │      ogsrvd/logsrvd_local.c#L276-L278 
+│                       │       │                  ├ [4]: https://github.com/sudo-project/sudo/blob/v1.9.17p2/l
+│                       │       │                  │      ogsrvd/logsrvd_local.c#L547-L548 
+│                       │       │                  ├ [5]: https://github.com/sudo-project/sudo/commit/7d1eeddb4
+│                       │       │                  │      1c0fea2ecd9500f35965fa09e8defa3 
+│                       │       │                  ├ [6]: https://github.com/sudo-project/sudo/commit/7d1eeddb4
+│                       │       │                  │      1c0fea2ecd9500f35965fa09e8defa3%20%28main%29 
+│                       │       │                  ├ [7]: https://nvd.nist.gov/vuln/detail/CVE-2026-150135 
+│                       │       │                  ├ [8]: https://www.cve.org/CVERecord?id=CVE-2026-150135 
+│                       │       │                  ╰ [9]: https://www.vulncheck.com/advisories/sudo-1.9.8-throu
+│                       │       │                         gh-1.9-17p2-null-pointer-dereference-in-sudo-logsrvd-
+│                       │       │                         via-alertmessage 
+│                       │       ├ PublishedDate   : 2026-12-11T17:20:48.707Z 
+│                       │       ╰ LastModifiedDate: 2026-12-11T20:28:11.37Z 
+│                       ├ [138] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd@261.3-0ubuntu3?arch=amd64&dis
@@ -11119,7 +11233,7 @@
 │                       │       │                  ╰ [132]: https://www.cve.org/CVERecord?id=CVE-2026-121876 
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-12-12T04:17:28.06Z 
-│                       ├ [137] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [139] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd@261.3-0ubuntu3?arch=amd64&dis
@@ -11163,7 +11277,7 @@
 │                       │       │                         8/1 
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [138] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [140] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-cryptsetup@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-cryptsetup 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-cryptsetup@261.3-0ubuntu3?arc
@@ -11403,7 +11517,7 @@
 │                       │       │                  ╰ [132]: https://www.cve.org/CVERecord?id=CVE-2026-121876 
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-12-12T04:17:28.06Z 
-│                       ├ [139] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [141] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-cryptsetup@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-cryptsetup 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-cryptsetup@261.3-0ubuntu3?arc
@@ -11447,7 +11561,7 @@
 │                       │       │                         8/1 
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [140] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [142] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-resolved@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-resolved 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-resolved@261.3-0ubuntu3?arch=
@@ -11687,7 +11801,7 @@
 │                       │       │                  ╰ [132]: https://www.cve.org/CVERecord?id=CVE-2026-121876 
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-12-12T04:17:28.06Z 
-│                       ├ [141] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [143] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-resolved@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-resolved 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-resolved@261.3-0ubuntu3?arch=
@@ -11731,7 +11845,7 @@
 │                       │       │                         8/1 
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [142] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [144] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-sysv@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-sysv 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-sysv@261.3-0ubuntu3?arch=amd6
@@ -11971,7 +12085,7 @@
 │                       │       │                  ╰ [132]: https://www.cve.org/CVERecord?id=CVE-2026-121876 
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-12-12T04:17:28.06Z 
-│                       ├ [143] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [145] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-sysv@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-sysv 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-sysv@261.3-0ubuntu3?arch=amd6
@@ -12015,7 +12129,7 @@
 │                       │       │                         8/1 
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [144] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [146] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-timesyncd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-timesyncd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-timesyncd@261.3-0ubuntu3?arch
@@ -12255,7 +12369,7 @@
 │                       │       │                  ╰ [132]: https://www.cve.org/CVERecord?id=CVE-2026-121876 
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-12-12T04:17:28.06Z 
-│                       ├ [145] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [147] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-timesyncd@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-timesyncd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-timesyncd@261.3-0ubuntu3?arch
@@ -12299,7 +12413,7 @@
 │                       │       │                         8/1 
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [146] ╭ VulnerabilityID : CVE-2026-121876 
+│                       ├ [148] ╭ VulnerabilityID : CVE-2026-121876 
 │                       │       ├ PkgID           : systemd-tpm@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-tpm 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-tpm@261.3-0ubuntu3?arch=amd64
@@ -12539,7 +12653,7 @@
 │                       │       │                  ╰ [132]: https://www.cve.org/CVERecord?id=CVE-2026-121876 
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:29.04Z 
 │                       │       ╰ LastModifiedDate: 2026-12-12T04:17:28.06Z 
-│                       ├ [147] ╭ VulnerabilityID : CVE-2026-40228 
+│                       ├ [149] ╭ VulnerabilityID : CVE-2026-40228 
 │                       │       ├ PkgID           : systemd-tpm@261.3-0ubuntu3 
 │                       │       ├ PkgName         : systemd-tpm 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/systemd-tpm@261.3-0ubuntu3?arch=amd64
@@ -12583,7 +12697,7 @@
 │                       │       │                         8/1 
 │                       │       ├ PublishedDate   : 2026-04-10T16:16:33.753Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T10:44:53.31Z 
-│                       ├ [148] ╭ VulnerabilityID : CVE-2026-18477 
+│                       ├ [150] ╭ VulnerabilityID : CVE-2026-18477 
 │                       │       ├ PkgID           : tar@1.35+dfsg-5ubuntu1 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/tar@1.35%2Bdfsg-5ubuntu1?arch=amd64&d
@@ -12664,7 +12778,7 @@
 │                       │       │                  ╰ [25]: https://www.cve.org/CVERecord?id=CVE-2026-18477 
 │                       │       ├ PublishedDate   : 2026-08-03T17:16:33.897Z 
 │                       │       ╰ LastModifiedDate: 2026-11-05T20:17:52.39Z 
-│                       ├ [149] ╭ VulnerabilityID : CVE-2026-18508 
+│                       ├ [151] ╭ VulnerabilityID : CVE-2026-18508 
 │                       │       ├ PkgID           : tar@1.35+dfsg-5ubuntu1 
 │                       │       ├ PkgName         : tar 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/tar@1.35%2Bdfsg-5ubuntu1?arch=amd64&d
@@ -12740,7 +12854,7 @@
 │                       │       │                  ╰ [25]: https://www.cve.org/CVERecord?id=CVE-2026-18508 
 │                       │       ├ PublishedDate   : 2026-08-03T16:16:28.387Z 
 │                       │       ╰ LastModifiedDate: 2026-11-05T20:17:52.95Z 
-│                       ├ [150] ╭ VulnerabilityID : CVE-2021-39920 
+│                       ├ [152] ╭ VulnerabilityID : CVE-2021-39920 
 │                       │       ├ PkgID           : tshark@4.6.6-2build1 
 │                       │       ├ PkgName         : tshark 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/tshark@4.6.6-2build1?arch=amd64&distr
@@ -12797,7 +12911,7 @@
 │                       │       │                         tml 
 │                       │       ├ PublishedDate   : 2021-11-18T19:15:08.333Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T04:04:25.67Z 
-│                       ├ [151] ╭ VulnerabilityID : CVE-2026-76642 
+│                       ├ [153] ╭ VulnerabilityID : CVE-2026-76642 
 │                       │       ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : util-linux 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
@@ -12908,7 +13022,7 @@
 │                       │       │                          ount-privilege-escalation-via-failed-mount-helper 
 │                       │       ├ PublishedDate   : 2026-09-03T13:06:08.44Z 
 │                       │       ╰ LastModifiedDate: 2026-09-24T20:28:01.78Z 
-│                       ├ [152] ╭ VulnerabilityID : CVE-2026-78408 
+│                       ├ [154] ╭ VulnerabilityID : CVE-2026-78408 
 │                       │       ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : util-linux 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
@@ -13013,7 +13127,7 @@
 │                       │       │                  ╰ [43]: https://www.cve.org/CVERecord?id=CVE-2026-78408 
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.687Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.54Z 
-│                       ├ [153] ╭ VulnerabilityID : CVE-2026-78409 
+│                       ├ [155] ╭ VulnerabilityID : CVE-2026-78409 
 │                       │       ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : util-linux 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
@@ -13063,7 +13177,7 @@
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-78409 
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.833Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:18:00.067Z 
-│                       ├ [154] ╭ VulnerabilityID : CVE-2026-78410 
+│                       ├ [156] ╭ VulnerabilityID : CVE-2026-78410 
 │                       │       ├ PkgID           : util-linux@2.42.2-1ubuntu2 
 │                       │       ├ PkgName         : util-linux 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/util-linux@2.42.2-1ubuntu2?arch=amd64
@@ -13164,7 +13278,7 @@
 │                       │       │                  ╰ [41]: https://www.cve.org/CVERecord?id=CVE-2026-78410 
 │                       │       ├ PublishedDate   : 2026-09-02T16:17:23.983Z 
 │                       │       ╰ LastModifiedDate: 2026-11-30T18:19:58.773Z 
-│                       ├ [155] ╭ VulnerabilityID : CVE-2026-134832 
+│                       ├ [157] ╭ VulnerabilityID : CVE-2026-134832 
 │                       │       ├ PkgID           : vim@2:9.2.0858-1ubuntu2 
 │                       │       ├ PkgName         : vim 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/vim@9.2.0858-1ubuntu2?arch=amd64&dist
@@ -13222,7 +13336,7 @@
 │                       │       │                         -file 
 │                       │       ├ PublishedDate   : 2026-11-22T22:17:38.593Z 
 │                       │       ╰ LastModifiedDate: 2026-11-28T03:17:02.94Z 
-│                       ├ [156] ╭ VulnerabilityID : CVE-2026-134832 
+│                       ├ [158] ╭ VulnerabilityID : CVE-2026-134832 
 │                       │       ├ PkgID           : vim-common@2:9.2.0858-1ubuntu2 
 │                       │       ├ PkgName         : vim-common 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/vim-common@9.2.0858-1ubuntu2?arch=all
@@ -13280,7 +13394,7 @@
 │                       │       │                         -file 
 │                       │       ├ PublishedDate   : 2026-11-22T22:17:38.593Z 
 │                       │       ╰ LastModifiedDate: 2026-11-28T03:17:02.94Z 
-│                       ├ [157] ╭ VulnerabilityID : CVE-2026-134832 
+│                       ├ [159] ╭ VulnerabilityID : CVE-2026-134832 
 │                       │       ├ PkgID           : vim-runtime@2:9.2.0858-1ubuntu2 
 │                       │       ├ PkgName         : vim-runtime 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/vim-runtime@9.2.0858-1ubuntu2?arch=al
@@ -13338,7 +13452,7 @@
 │                       │       │                         -file 
 │                       │       ├ PublishedDate   : 2026-11-22T22:17:38.593Z 
 │                       │       ╰ LastModifiedDate: 2026-11-28T03:17:02.94Z 
-│                       ├ [158] ╭ VulnerabilityID : CVE-2021-31879 
+│                       ├ [160] ╭ VulnerabilityID : CVE-2021-31879 
 │                       │       ├ PkgID           : wget@1.25.0-3ubuntu1 
 │                       │       ├ PkgName         : wget 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/wget@1.25.0-3ubuntu1?arch=amd64&distr
@@ -13391,7 +13505,7 @@
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2021-31879 
 │                       │       ├ PublishedDate   : 2021-04-29T05:15:08.707Z 
 │                       │       ╰ LastModifiedDate: 2026-10-08T21:17:35.39Z 
-│                       ├ [159] ╭ VulnerabilityID : CVE-2021-39920 
+│                       ├ [161] ╭ VulnerabilityID : CVE-2021-39920 
 │                       │       ├ PkgID           : wireshark-common@4.6.6-2build1 
 │                       │       ├ PkgName         : wireshark-common 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/wireshark-common@4.6.6-2build1?arch=a
@@ -13448,7 +13562,7 @@
 │                       │       │                         tml 
 │                       │       ├ PublishedDate   : 2021-11-18T19:15:08.333Z 
 │                       │       ╰ LastModifiedDate: 2026-06-17T04:04:25.67Z 
-│                       ╰ [160] ╭ VulnerabilityID : CVE-2026-134832 
+│                       ╰ [162] ╭ VulnerabilityID : CVE-2026-134832 
 │                               ├ PkgID           : xxd@2:9.2.0858-1ubuntu2 
 │                               ├ PkgName         : xxd 
 │                               ├ PkgIdentifier    ╭ PURL: pkg:deb/ubuntu/xxd@9.2.0858-1ubuntu2?arch=amd64&dist
