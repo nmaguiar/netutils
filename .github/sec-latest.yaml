@@ -735,7 +735,9 @@
     CweIDs:
     - CWE-345
     VendorSeverity:
+      alma: 3
       amazon: 3
+      oracle-oval: 3
       redhat: 3
       ubuntu: 3
     CVSS:
@@ -745,15 +747,22 @@
     References:
     - https://access.redhat.com/errata/RHSA-2026:111889
     - https://access.redhat.com/errata/RHSA-2026:112763
+    - https://access.redhat.com/errata/RHSA-2026:113916
+    - https://access.redhat.com/errata/RHSA-2026:113917
+    - https://access.redhat.com/errata/RHSA-2026:113918
     - https://access.redhat.com/security/cve/CVE-2026-143951
+    - https://bugzilla.redhat.com/2592478
     - https://bugzilla.redhat.com/show_bug.cgi?id=2592478
+    - https://errata.almalinux.org/9/ALSA-2026-113916.html
     - https://gitlab.freedesktop.org/dbus/dbus/-/work_items/595
+    - https://linux.oracle.com/cve/CVE-2026-143951.html
+    - https://linux.oracle.com/errata/ELSA-2026-113918.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-143951
     - https://ubuntu.com/security/notices/USN-9728-1
     - https://ubuntu.com/security/notices/USN-9728-2
     - https://www.cve.org/CVERecord?id=CVE-2026-143951
     PublishedDate: '2026-12-09T16:16:45.053Z'
-    LastModifiedDate: '2026-12-11T10:18:31.13Z'
+    LastModifiedDate: '2026-12-15T10:19:57.13Z'
   - VulnerabilityID: CVE-2026-120749
     PkgID: dbus-bin@1.16.2-5ubuntu2
     PkgName: dbus-bin
@@ -953,7 +962,9 @@
     CweIDs:
     - CWE-345
     VendorSeverity:
+      alma: 3
       amazon: 3
+      oracle-oval: 3
       redhat: 3
       ubuntu: 3
     CVSS:
@@ -963,15 +974,22 @@
     References:
     - https://access.redhat.com/errata/RHSA-2026:111889
     - https://access.redhat.com/errata/RHSA-2026:112763
+    - https://access.redhat.com/errata/RHSA-2026:113916
+    - https://access.redhat.com/errata/RHSA-2026:113917
+    - https://access.redhat.com/errata/RHSA-2026:113918
     - https://access.redhat.com/security/cve/CVE-2026-143951
+    - https://bugzilla.redhat.com/2592478
     - https://bugzilla.redhat.com/show_bug.cgi?id=2592478
+    - https://errata.almalinux.org/9/ALSA-2026-113916.html
     - https://gitlab.freedesktop.org/dbus/dbus/-/work_items/595
+    - https://linux.oracle.com/cve/CVE-2026-143951.html
+    - https://linux.oracle.com/errata/ELSA-2026-113918.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-143951
     - https://ubuntu.com/security/notices/USN-9728-1
     - https://ubuntu.com/security/notices/USN-9728-2
     - https://www.cve.org/CVERecord?id=CVE-2026-143951
     PublishedDate: '2026-12-09T16:16:45.053Z'
-    LastModifiedDate: '2026-12-11T10:18:31.13Z'
+    LastModifiedDate: '2026-12-15T10:19:57.13Z'
   - VulnerabilityID: CVE-2026-120749
     PkgID: dbus-session-bus-common@1.16.2-5ubuntu2
     PkgName: dbus-session-bus-common
@@ -1171,7 +1189,9 @@
     CweIDs:
     - CWE-345
     VendorSeverity:
+      alma: 3
       amazon: 3
+      oracle-oval: 3
       redhat: 3
       ubuntu: 3
     CVSS:
@@ -1181,15 +1201,22 @@
     References:
     - https://access.redhat.com/errata/RHSA-2026:111889
     - https://access.redhat.com/errata/RHSA-2026:112763
+    - https://access.redhat.com/errata/RHSA-2026:113916
+    - https://access.redhat.com/errata/RHSA-2026:113917
+    - https://access.redhat.com/errata/RHSA-2026:113918
     - https://access.redhat.com/security/cve/CVE-2026-143951
+    - https://bugzilla.redhat.com/2592478
     - https://bugzilla.redhat.com/show_bug.cgi?id=2592478
+    - https://errata.almalinux.org/9/ALSA-2026-113916.html
     - https://gitlab.freedesktop.org/dbus/dbus/-/work_items/595
+    - https://linux.oracle.com/cve/CVE-2026-143951.html
+    - https://linux.oracle.com/errata/ELSA-2026-113918.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-143951
     - https://ubuntu.com/security/notices/USN-9728-1
     - https://ubuntu.com/security/notices/USN-9728-2
     - https://www.cve.org/CVERecord?id=CVE-2026-143951
     PublishedDate: '2026-12-09T16:16:45.053Z'
-    LastModifiedDate: '2026-12-11T10:18:31.13Z'
+    LastModifiedDate: '2026-12-15T10:19:57.13Z'
   - VulnerabilityID: CVE-2026-120749
     PkgID: dbus-system-bus-common@1.16.2-5ubuntu2
     PkgName: dbus-system-bus-common
@@ -1389,7 +1416,9 @@
     CweIDs:
     - CWE-345
     VendorSeverity:
+      alma: 3
       amazon: 3
+      oracle-oval: 3
       redhat: 3
       ubuntu: 3
     CVSS:
@@ -1399,15 +1428,22 @@
     References:
     - https://access.redhat.com/errata/RHSA-2026:111889
     - https://access.redhat.com/errata/RHSA-2026:112763
+    - https://access.redhat.com/errata/RHSA-2026:113916
+    - https://access.redhat.com/errata/RHSA-2026:113917
+    - https://access.redhat.com/errata/RHSA-2026:113918
     - https://access.redhat.com/security/cve/CVE-2026-143951
+    - https://bugzilla.redhat.com/2592478
     - https://bugzilla.redhat.com/show_bug.cgi?id=2592478
+    - https://errata.almalinux.org/9/ALSA-2026-113916.html
     - https://gitlab.freedesktop.org/dbus/dbus/-/work_items/595
+    - https://linux.oracle.com/cve/CVE-2026-143951.html
+    - https://linux.oracle.com/errata/ELSA-2026-113918.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-143951
     - https://ubuntu.com/security/notices/USN-9728-1
     - https://ubuntu.com/security/notices/USN-9728-2
     - https://www.cve.org/CVERecord?id=CVE-2026-143951
     PublishedDate: '2026-12-09T16:16:45.053Z'
-    LastModifiedDate: '2026-12-11T10:18:31.13Z'
+    LastModifiedDate: '2026-12-15T10:19:57.13Z'
   - VulnerabilityID: CVE-2026-120749
     PkgID: dbus-user-session@1.16.2-5ubuntu2
     PkgName: dbus-user-session
@@ -2219,8 +2255,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:70b86b23c4ab44be8815efb22fc2483177a34b174be74eede356b9e76102930b
     Title: 'krb5: Unauthenticated KDC DoS based on ASN.1 decoder read overrun'
-    Description: In all released versions of MIT krb5, an unauthenticated attacker can cause a KDC process to perform a large read overrun, likely causing the process to terminate.
+    Description: In MIT krb5 (aka Kerberos 5) before 1.22.3, an unauthenticated attacker can cause a KDC crash via an out-of-bounds memory read.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-125
     VendorSeverity:
       alma: 3
       amazon: 3
@@ -2301,7 +2339,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107364
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-107364
+    PublishedDate: '2026-12-15T06:20:16.147Z'
+    LastModifiedDate: '2026-12-15T06:20:16.147Z'
   - VulnerabilityID: CVE-2026-107708
     PkgID: krb5-locales@1.22.1-3ubuntu2
     PkgName: krb5-locales
@@ -2433,8 +2475,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:ac2a91b14b27767dc05fd8564fc0a4c0da008d446ecdd09c72a0ec5888ecfd9f
     Title: 'krb5: Unauthorized key reset of protected principal via kpasswd'
-    Description: In MIT krb5 release 1.15 and later, a client with kadmin administrative privileges can bypass the lockdown_keys attribute by using the password change protocol instead of the kadmin protocol.
+    Description: In MIT krb5 (aka Kerberos 5) 1.15 through 1.22.x before 1.22.3, a client with administrative privileges in kadmin can bypass the lockdown_keys attribute using the password change protocol.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-863
     VendorSeverity:
       alma: 3
       oracle-oval: 3
@@ -2514,7 +2558,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107884
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-107884
+    PublishedDate: '2026-12-15T06:20:16.313Z'
+    LastModifiedDate: '2026-12-15T06:20:16.313Z'
   - VulnerabilityID: CVE-2026-111423
     PkgID: krb5-locales@1.22.1-3ubuntu2
     PkgName: krb5-locales
@@ -2535,8 +2583,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:0ac98261d026539fa538e4fbbc03f591fba64aee2dc3f6e78383a193eed76cf9
     Title: 'krb5: Improper authorization via flawed PAC checksum verification'
-    Description: In MIT krb5 release 1.21 and later, server applications will erroneously treat the PAC within a ticket as verified when the server checksum is invalid.
+    Description: MIT krb5 (aka Kerberos 5) 1.21 through 1.22.x before 1.22.3 can improperly treat PACs as verified due to a logic error when validating their cryptographic checksums.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-347
     VendorSeverity:
       alma: 3
       oracle-oval: 3
@@ -2616,7 +2666,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-111423
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-111423
+    PublishedDate: '2026-12-15T06:20:16.483Z'
+    LastModifiedDate: '2026-12-15T06:20:16.483Z'
   - VulnerabilityID: CVE-2026-112314
     PkgID: krb5-locales@1.22.1-3ubuntu2
     PkgName: krb5-locales
@@ -4190,8 +4244,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:d272cd58e54044f0b0e97b0ea39b6641f65746ae45b371ab818076d6c47eab45
     Title: 'krb5: kadmind: request alteration and protected information disclosure'
-    Description: In MIT krb5 release 1.4 and later, an active network attacker can alter the arguments sent by a legitimate client to RPC services protected by RPCSEC_GSS, or cause return values to be sent in plain text.
+    Description: In MIT krb5 (aka Kerberos 5) 1.4 through 1.22.x before 1.22.3, an active network attacker can alter the arguments sent by a legitimate client to RPC services protected by RPCSEC_GSS, or cause return values to be sent in plain text. libgssrpc did not use the verified service type included in the RPC request to determine how to unwrap arguments and wrap return values, and instead used the unverified service type included during authentication.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-348
     VendorSeverity:
       alma: 3
       oracle-oval: 3
@@ -4271,7 +4327,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-118380
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-118380
+    PublishedDate: '2026-12-15T06:20:17.28Z'
+    LastModifiedDate: '2026-12-15T06:20:17.28Z'
   - VulnerabilityID: CVE-2026-119079
     PkgID: krb5-locales@1.22.1-3ubuntu2
     PkgName: krb5-locales
@@ -4450,8 +4510,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:14e311a62fedcd6d5a4b6e8a1fad97b08d3b3895af8973c5ef8641448d3b904f
     Title: 'krb5: Alteration of authentication indicators in CAMMAC container'
-    Description: In MIT krb5 release 1.14 and later (since authentication indicator support was added), an authenticated attacker can bypass authentication indicator requirements using an unkeyed checksum in the CAMMAC authdata container.
+    Description: MIT krb5 (aka Kerberos 5) 1.14 through 1.22.x before 1.22.3 is vulnerable to an authentication indicator bypass due to insufficient verification of CAMMAC checksums. A checksum could be unkeyed.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-347
     VendorSeverity:
       alma: 3
       amazon: 3
@@ -4525,6 +4587,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
     - https://errata.rockylinux.org/RLSA-2026:104755
+    - https://github.com/krb5/krb5/commit/d97f92d1afd8c44b84c43ef16eb3eb1d7ed879b4
     - https://issues.redhat.com/browse/RHEL-142575
     - https://linux.oracle.com/cve/CVE-2026-71199.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
@@ -4532,7 +4595,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-71199
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-71199
+    PublishedDate: '2026-12-15T06:20:37.847Z'
+    LastModifiedDate: '2026-12-15T06:20:37.847Z'
   - VulnerabilityID: CVE-2026-71200
     PkgID: krb5-locales@1.22.1-3ubuntu2
     PkgName: krb5-locales
@@ -4553,8 +4620,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:60cacababe8b88880f4316e79d842b5f4edc686f03ff247823f848d0a2a94d5e
     Title: 'krb5: Unauthenticated KDC NULL pointer dereference KDC DoS via crafted PKINIT pre-auth request'
-    Description: If a KDC is configured to allow PKINIT authentication, an unauthenticated attacker can trigger a null pointer dereference, causing the process to terminate.
+    Description: MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.3 is vulnerable to a KDC denial of service attack (via NULL pointer dereference) if the KDC is configured to support PKINIT.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-476
     VendorSeverity:
       alma: 3
       amazon: 3
@@ -4635,7 +4704,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-71200
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-71200
+    PublishedDate: '2026-12-15T06:20:38.033Z'
+    LastModifiedDate: '2026-12-15T06:20:38.033Z'
   - VulnerabilityID: CVE-2026-10846
     PkgID: ldnsutils@1.9.2-1ubuntu1
     PkgName: ldnsutils
@@ -7412,7 +7485,7 @@
     - https://ubuntu.com/security/notices/USN-9753-1
     - https://www.cve.org/CVERecord?id=CVE-2026-118978
     PublishedDate: '2026-12-10T07:18:00.117Z'
-    LastModifiedDate: '2026-12-10T08:18:46.49Z'
+    LastModifiedDate: '2026-12-14T22:18:15.45Z'
   - VulnerabilityID: CVE-2026-34980
     PkgID: libcups2t64@2.4.16-1ubuntu3
     PkgName: libcups2t64
@@ -7680,7 +7753,9 @@
     CweIDs:
     - CWE-345
     VendorSeverity:
+      alma: 3
       amazon: 3
+      oracle-oval: 3
       redhat: 3
       ubuntu: 3
     CVSS:
@@ -7690,15 +7765,22 @@
     References:
     - https://access.redhat.com/errata/RHSA-2026:111889
     - https://access.redhat.com/errata/RHSA-2026:112763
+    - https://access.redhat.com/errata/RHSA-2026:113916
+    - https://access.redhat.com/errata/RHSA-2026:113917
+    - https://access.redhat.com/errata/RHSA-2026:113918
     - https://access.redhat.com/security/cve/CVE-2026-143951
+    - https://bugzilla.redhat.com/2592478
     - https://bugzilla.redhat.com/show_bug.cgi?id=2592478
+    - https://errata.almalinux.org/9/ALSA-2026-113916.html
     - https://gitlab.freedesktop.org/dbus/dbus/-/work_items/595
+    - https://linux.oracle.com/cve/CVE-2026-143951.html
+    - https://linux.oracle.com/errata/ELSA-2026-113918.html
     - https://nvd.nist.gov/vuln/detail/CVE-2026-143951
     - https://ubuntu.com/security/notices/USN-9728-1
     - https://ubuntu.com/security/notices/USN-9728-2
     - https://www.cve.org/CVERecord?id=CVE-2026-143951
     PublishedDate: '2026-12-09T16:16:45.053Z'
-    LastModifiedDate: '2026-12-11T10:18:31.13Z'
+    LastModifiedDate: '2026-12-15T10:19:57.13Z'
   - VulnerabilityID: CVE-2026-120749
     PkgID: libdbus-1-3@1.16.2-5ubuntu2
     PkgName: libdbus-1-3
@@ -8894,8 +8976,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:c87a154ccbd1decef7a4d146e165e0a506ff85a4eeb83e149a2c40d95f4c470b
     Title: 'krb5: Unauthenticated KDC DoS based on ASN.1 decoder read overrun'
-    Description: In all released versions of MIT krb5, an unauthenticated attacker can cause a KDC process to perform a large read overrun, likely causing the process to terminate.
+    Description: In MIT krb5 (aka Kerberos 5) before 1.22.3, an unauthenticated attacker can cause a KDC crash via an out-of-bounds memory read.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-125
     VendorSeverity:
       alma: 3
       amazon: 3
@@ -8976,7 +9060,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107364
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-107364
+    PublishedDate: '2026-12-15T06:20:16.147Z'
+    LastModifiedDate: '2026-12-15T06:20:16.147Z'
   - VulnerabilityID: CVE-2026-107708
     PkgID: libgssapi-krb5-2@1.22.1-3ubuntu2
     PkgName: libgssapi-krb5-2
@@ -9108,8 +9196,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:4d51d603c277594c4a1ede7759cf17391cdcbf04638fddc2be426be79e84ccb8
     Title: 'krb5: Unauthorized key reset of protected principal via kpasswd'
-    Description: In MIT krb5 release 1.15 and later, a client with kadmin administrative privileges can bypass the lockdown_keys attribute by using the password change protocol instead of the kadmin protocol.
+    Description: In MIT krb5 (aka Kerberos 5) 1.15 through 1.22.x before 1.22.3, a client with administrative privileges in kadmin can bypass the lockdown_keys attribute using the password change protocol.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-863
     VendorSeverity:
       alma: 3
       oracle-oval: 3
@@ -9189,7 +9279,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107884
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-107884
+    PublishedDate: '2026-12-15T06:20:16.313Z'
+    LastModifiedDate: '2026-12-15T06:20:16.313Z'
   - VulnerabilityID: CVE-2026-111423
     PkgID: libgssapi-krb5-2@1.22.1-3ubuntu2
     PkgName: libgssapi-krb5-2
@@ -9210,8 +9304,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:dc9f8138454268dd9340f3c33ca83c61e482097ce65f382af8791cadcd23eb17
     Title: 'krb5: Improper authorization via flawed PAC checksum verification'
-    Description: In MIT krb5 release 1.21 and later, server applications will erroneously treat the PAC within a ticket as verified when the server checksum is invalid.
+    Description: MIT krb5 (aka Kerberos 5) 1.21 through 1.22.x before 1.22.3 can improperly treat PACs as verified due to a logic error when validating their cryptographic checksums.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-347
     VendorSeverity:
       alma: 3
       oracle-oval: 3
@@ -9291,7 +9387,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-111423
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-111423
+    PublishedDate: '2026-12-15T06:20:16.483Z'
+    LastModifiedDate: '2026-12-15T06:20:16.483Z'
   - VulnerabilityID: CVE-2026-112314
     PkgID: libgssapi-krb5-2@1.22.1-3ubuntu2
     PkgName: libgssapi-krb5-2
@@ -10865,8 +10965,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:b029671b5903a55b5e8a4060042adbcdd86c633d285808e6f788fdc6a18f2513
     Title: 'krb5: kadmind: request alteration and protected information disclosure'
-    Description: In MIT krb5 release 1.4 and later, an active network attacker can alter the arguments sent by a legitimate client to RPC services protected by RPCSEC_GSS, or cause return values to be sent in plain text.
+    Description: In MIT krb5 (aka Kerberos 5) 1.4 through 1.22.x before 1.22.3, an active network attacker can alter the arguments sent by a legitimate client to RPC services protected by RPCSEC_GSS, or cause return values to be sent in plain text. libgssrpc did not use the verified service type included in the RPC request to determine how to unwrap arguments and wrap return values, and instead used the unverified service type included during authentication.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-348
     VendorSeverity:
       alma: 3
       oracle-oval: 3
@@ -10946,7 +11048,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-118380
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-118380
+    PublishedDate: '2026-12-15T06:20:17.28Z'
+    LastModifiedDate: '2026-12-15T06:20:17.28Z'
   - VulnerabilityID: CVE-2026-119079
     PkgID: libgssapi-krb5-2@1.22.1-3ubuntu2
     PkgName: libgssapi-krb5-2
@@ -11125,8 +11231,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:9bef3903fe37bd41c2ae0b2dbfd48950899b5bedae0299305adb49f4ec054631
     Title: 'krb5: Alteration of authentication indicators in CAMMAC container'
-    Description: In MIT krb5 release 1.14 and later (since authentication indicator support was added), an authenticated attacker can bypass authentication indicator requirements using an unkeyed checksum in the CAMMAC authdata container.
+    Description: MIT krb5 (aka Kerberos 5) 1.14 through 1.22.x before 1.22.3 is vulnerable to an authentication indicator bypass due to insufficient verification of CAMMAC checksums. A checksum could be unkeyed.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-347
     VendorSeverity:
       alma: 3
       amazon: 3
@@ -11200,6 +11308,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
     - https://errata.rockylinux.org/RLSA-2026:104755
+    - https://github.com/krb5/krb5/commit/d97f92d1afd8c44b84c43ef16eb3eb1d7ed879b4
     - https://issues.redhat.com/browse/RHEL-142575
     - https://linux.oracle.com/cve/CVE-2026-71199.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
@@ -11207,7 +11316,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-71199
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-71199
+    PublishedDate: '2026-12-15T06:20:37.847Z'
+    LastModifiedDate: '2026-12-15T06:20:37.847Z'
   - VulnerabilityID: CVE-2026-71200
     PkgID: libgssapi-krb5-2@1.22.1-3ubuntu2
     PkgName: libgssapi-krb5-2
@@ -11228,8 +11341,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:1a881893a0fda7f7abf5f5e906530a3d3e76360a5f6251830c6133f483b8a247
     Title: 'krb5: Unauthenticated KDC NULL pointer dereference KDC DoS via crafted PKINIT pre-auth request'
-    Description: If a KDC is configured to allow PKINIT authentication, an unauthenticated attacker can trigger a null pointer dereference, causing the process to terminate.
+    Description: MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.3 is vulnerable to a KDC denial of service attack (via NULL pointer dereference) if the KDC is configured to support PKINIT.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-476
     VendorSeverity:
       alma: 3
       amazon: 3
@@ -11310,7 +11425,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-71200
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-71200
+    PublishedDate: '2026-12-15T06:20:38.033Z'
+    LastModifiedDate: '2026-12-15T06:20:38.033Z'
   - VulnerabilityID: CVE-2026-107364
     PkgID: libk5crypto3@1.22.1-3ubuntu2
     PkgName: libk5crypto3
@@ -11331,8 +11450,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:52326502026da20b63ef80056b982bef235f5f1a51c9bba42928f2e1fecde815
     Title: 'krb5: Unauthenticated KDC DoS based on ASN.1 decoder read overrun'
-    Description: In all released versions of MIT krb5, an unauthenticated attacker can cause a KDC process to perform a large read overrun, likely causing the process to terminate.
+    Description: In MIT krb5 (aka Kerberos 5) before 1.22.3, an unauthenticated attacker can cause a KDC crash via an out-of-bounds memory read.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-125
     VendorSeverity:
       alma: 3
       amazon: 3
@@ -11413,7 +11534,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107364
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-107364
+    PublishedDate: '2026-12-15T06:20:16.147Z'
+    LastModifiedDate: '2026-12-15T06:20:16.147Z'
   - VulnerabilityID: CVE-2026-107708
     PkgID: libk5crypto3@1.22.1-3ubuntu2
     PkgName: libk5crypto3
@@ -11545,8 +11670,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:61903a6022689c7944d4e789108799b4c0c2ea1252d6130492978e85b226d5e3
     Title: 'krb5: Unauthorized key reset of protected principal via kpasswd'
-    Description: In MIT krb5 release 1.15 and later, a client with kadmin administrative privileges can bypass the lockdown_keys attribute by using the password change protocol instead of the kadmin protocol.
+    Description: In MIT krb5 (aka Kerberos 5) 1.15 through 1.22.x before 1.22.3, a client with administrative privileges in kadmin can bypass the lockdown_keys attribute using the password change protocol.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-863
     VendorSeverity:
       alma: 3
       oracle-oval: 3
@@ -11626,7 +11753,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107884
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-107884
+    PublishedDate: '2026-12-15T06:20:16.313Z'
+    LastModifiedDate: '2026-12-15T06:20:16.313Z'
   - VulnerabilityID: CVE-2026-111423
     PkgID: libk5crypto3@1.22.1-3ubuntu2
     PkgName: libk5crypto3
@@ -11647,8 +11778,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:76f364eea199ae9836c00c1db83f0080dcbece91a9c919a97e1e45413328ed2c
     Title: 'krb5: Improper authorization via flawed PAC checksum verification'
-    Description: In MIT krb5 release 1.21 and later, server applications will erroneously treat the PAC within a ticket as verified when the server checksum is invalid.
+    Description: MIT krb5 (aka Kerberos 5) 1.21 through 1.22.x before 1.22.3 can improperly treat PACs as verified due to a logic error when validating their cryptographic checksums.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-347
     VendorSeverity:
       alma: 3
       oracle-oval: 3
@@ -11728,7 +11861,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-111423
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-111423
+    PublishedDate: '2026-12-15T06:20:16.483Z'
+    LastModifiedDate: '2026-12-15T06:20:16.483Z'
   - VulnerabilityID: CVE-2026-112314
     PkgID: libk5crypto3@1.22.1-3ubuntu2
     PkgName: libk5crypto3
@@ -13302,8 +13439,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:d26d276953bc4057b8dc5ff050ee9e20326f908e54d5642a419b991f214dda80
     Title: 'krb5: kadmind: request alteration and protected information disclosure'
-    Description: In MIT krb5 release 1.4 and later, an active network attacker can alter the arguments sent by a legitimate client to RPC services protected by RPCSEC_GSS, or cause return values to be sent in plain text.
+    Description: In MIT krb5 (aka Kerberos 5) 1.4 through 1.22.x before 1.22.3, an active network attacker can alter the arguments sent by a legitimate client to RPC services protected by RPCSEC_GSS, or cause return values to be sent in plain text. libgssrpc did not use the verified service type included in the RPC request to determine how to unwrap arguments and wrap return values, and instead used the unverified service type included during authentication.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-348
     VendorSeverity:
       alma: 3
       oracle-oval: 3
@@ -13383,7 +13522,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-118380
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-118380
+    PublishedDate: '2026-12-15T06:20:17.28Z'
+    LastModifiedDate: '2026-12-15T06:20:17.28Z'
   - VulnerabilityID: CVE-2026-119079
     PkgID: libk5crypto3@1.22.1-3ubuntu2
     PkgName: libk5crypto3
@@ -13562,8 +13705,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:94cb62b232096775c2d65cbb2c8963547b06dab8908860a64cb65709a45df23d
     Title: 'krb5: Alteration of authentication indicators in CAMMAC container'
-    Description: In MIT krb5 release 1.14 and later (since authentication indicator support was added), an authenticated attacker can bypass authentication indicator requirements using an unkeyed checksum in the CAMMAC authdata container.
+    Description: MIT krb5 (aka Kerberos 5) 1.14 through 1.22.x before 1.22.3 is vulnerable to an authentication indicator bypass due to insufficient verification of CAMMAC checksums. A checksum could be unkeyed.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-347
     VendorSeverity:
       alma: 3
       amazon: 3
@@ -13637,6 +13782,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
     - https://errata.rockylinux.org/RLSA-2026:104755
+    - https://github.com/krb5/krb5/commit/d97f92d1afd8c44b84c43ef16eb3eb1d7ed879b4
     - https://issues.redhat.com/browse/RHEL-142575
     - https://linux.oracle.com/cve/CVE-2026-71199.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
@@ -13644,7 +13790,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-71199
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-71199
+    PublishedDate: '2026-12-15T06:20:37.847Z'
+    LastModifiedDate: '2026-12-15T06:20:37.847Z'
   - VulnerabilityID: CVE-2026-71200
     PkgID: libk5crypto3@1.22.1-3ubuntu2
     PkgName: libk5crypto3
@@ -13665,8 +13815,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:135c3bca4ee56a4e52e03500403dcd43aceebaa4ad70228b9aeb798ea0935a48
     Title: 'krb5: Unauthenticated KDC NULL pointer dereference KDC DoS via crafted PKINIT pre-auth request'
-    Description: If a KDC is configured to allow PKINIT authentication, an unauthenticated attacker can trigger a null pointer dereference, causing the process to terminate.
+    Description: MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.3 is vulnerable to a KDC denial of service attack (via NULL pointer dereference) if the KDC is configured to support PKINIT.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-476
     VendorSeverity:
       alma: 3
       amazon: 3
@@ -13747,7 +13899,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-71200
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-71200
+    PublishedDate: '2026-12-15T06:20:38.033Z'
+    LastModifiedDate: '2026-12-15T06:20:38.033Z'
   - VulnerabilityID: CVE-2026-107364
     PkgID: libkrb5-3@1.22.1-3ubuntu2
     PkgName: libkrb5-3
@@ -13768,8 +13924,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:16f2764ea6d940e3ba8b3ffa9eb21438c0d03bb6e1873de0779cfdf37d1de106
     Title: 'krb5: Unauthenticated KDC DoS based on ASN.1 decoder read overrun'
-    Description: In all released versions of MIT krb5, an unauthenticated attacker can cause a KDC process to perform a large read overrun, likely causing the process to terminate.
+    Description: In MIT krb5 (aka Kerberos 5) before 1.22.3, an unauthenticated attacker can cause a KDC crash via an out-of-bounds memory read.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-125
     VendorSeverity:
       alma: 3
       amazon: 3
@@ -13850,7 +14008,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107364
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-107364
+    PublishedDate: '2026-12-15T06:20:16.147Z'
+    LastModifiedDate: '2026-12-15T06:20:16.147Z'
   - VulnerabilityID: CVE-2026-107708
     PkgID: libkrb5-3@1.22.1-3ubuntu2
     PkgName: libkrb5-3
@@ -13982,8 +14144,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:678378b8149e78b32ec364448d52608252f5ded1fd93b82bb24087d1e8b2a988
     Title: 'krb5: Unauthorized key reset of protected principal via kpasswd'
-    Description: In MIT krb5 release 1.15 and later, a client with kadmin administrative privileges can bypass the lockdown_keys attribute by using the password change protocol instead of the kadmin protocol.
+    Description: In MIT krb5 (aka Kerberos 5) 1.15 through 1.22.x before 1.22.3, a client with administrative privileges in kadmin can bypass the lockdown_keys attribute using the password change protocol.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-863
     VendorSeverity:
       alma: 3
       oracle-oval: 3
@@ -14063,7 +14227,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107884
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-107884
+    PublishedDate: '2026-12-15T06:20:16.313Z'
+    LastModifiedDate: '2026-12-15T06:20:16.313Z'
   - VulnerabilityID: CVE-2026-111423
     PkgID: libkrb5-3@1.22.1-3ubuntu2
     PkgName: libkrb5-3
@@ -14084,8 +14252,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:936270d5bf59108bd062ace3d360918f75771f720732d547ebfe1be72ab3cb1c
     Title: 'krb5: Improper authorization via flawed PAC checksum verification'
-    Description: In MIT krb5 release 1.21 and later, server applications will erroneously treat the PAC within a ticket as verified when the server checksum is invalid.
+    Description: MIT krb5 (aka Kerberos 5) 1.21 through 1.22.x before 1.22.3 can improperly treat PACs as verified due to a logic error when validating their cryptographic checksums.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-347
     VendorSeverity:
       alma: 3
       oracle-oval: 3
@@ -14165,7 +14335,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-111423
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-111423
+    PublishedDate: '2026-12-15T06:20:16.483Z'
+    LastModifiedDate: '2026-12-15T06:20:16.483Z'
   - VulnerabilityID: CVE-2026-112314
     PkgID: libkrb5-3@1.22.1-3ubuntu2
     PkgName: libkrb5-3
@@ -15739,8 +15913,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:db40f5b819b4b5823ca1bc9c588250c0272179bb6ac8d536e999783ea8b50b11
     Title: 'krb5: kadmind: request alteration and protected information disclosure'
-    Description: In MIT krb5 release 1.4 and later, an active network attacker can alter the arguments sent by a legitimate client to RPC services protected by RPCSEC_GSS, or cause return values to be sent in plain text.
+    Description: In MIT krb5 (aka Kerberos 5) 1.4 through 1.22.x before 1.22.3, an active network attacker can alter the arguments sent by a legitimate client to RPC services protected by RPCSEC_GSS, or cause return values to be sent in plain text. libgssrpc did not use the verified service type included in the RPC request to determine how to unwrap arguments and wrap return values, and instead used the unverified service type included during authentication.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-348
     VendorSeverity:
       alma: 3
       oracle-oval: 3
@@ -15820,7 +15996,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-118380
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-118380
+    PublishedDate: '2026-12-15T06:20:17.28Z'
+    LastModifiedDate: '2026-12-15T06:20:17.28Z'
   - VulnerabilityID: CVE-2026-119079
     PkgID: libkrb5-3@1.22.1-3ubuntu2
     PkgName: libkrb5-3
@@ -15999,8 +16179,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:7302eec456d85c3fe6c0f88808457a53a635af57dde2788f53f887b0a8da5429
     Title: 'krb5: Alteration of authentication indicators in CAMMAC container'
-    Description: In MIT krb5 release 1.14 and later (since authentication indicator support was added), an authenticated attacker can bypass authentication indicator requirements using an unkeyed checksum in the CAMMAC authdata container.
+    Description: MIT krb5 (aka Kerberos 5) 1.14 through 1.22.x before 1.22.3 is vulnerable to an authentication indicator bypass due to insufficient verification of CAMMAC checksums. A checksum could be unkeyed.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-347
     VendorSeverity:
       alma: 3
       amazon: 3
@@ -16074,6 +16256,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
     - https://errata.rockylinux.org/RLSA-2026:104755
+    - https://github.com/krb5/krb5/commit/d97f92d1afd8c44b84c43ef16eb3eb1d7ed879b4
     - https://issues.redhat.com/browse/RHEL-142575
     - https://linux.oracle.com/cve/CVE-2026-71199.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
@@ -16081,7 +16264,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-71199
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-71199
+    PublishedDate: '2026-12-15T06:20:37.847Z'
+    LastModifiedDate: '2026-12-15T06:20:37.847Z'
   - VulnerabilityID: CVE-2026-71200
     PkgID: libkrb5-3@1.22.1-3ubuntu2
     PkgName: libkrb5-3
@@ -16102,8 +16289,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:c7fed7349f96fca221405b4cf4a580809bb42b263f307ff17114b628c15b7398
     Title: 'krb5: Unauthenticated KDC NULL pointer dereference KDC DoS via crafted PKINIT pre-auth request'
-    Description: If a KDC is configured to allow PKINIT authentication, an unauthenticated attacker can trigger a null pointer dereference, causing the process to terminate.
+    Description: MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.3 is vulnerable to a KDC denial of service attack (via NULL pointer dereference) if the KDC is configured to support PKINIT.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-476
     VendorSeverity:
       alma: 3
       amazon: 3
@@ -16184,7 +16373,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-71200
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-71200
+    PublishedDate: '2026-12-15T06:20:38.033Z'
+    LastModifiedDate: '2026-12-15T06:20:38.033Z'
   - VulnerabilityID: CVE-2026-107364
     PkgID: libkrb5support0@1.22.1-3ubuntu2
     PkgName: libkrb5support0
@@ -16205,8 +16398,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:3f1ea67d6e5526bad1833d452a619d57562dbc69a6a74b174a9c8b38230149f2
     Title: 'krb5: Unauthenticated KDC DoS based on ASN.1 decoder read overrun'
-    Description: In all released versions of MIT krb5, an unauthenticated attacker can cause a KDC process to perform a large read overrun, likely causing the process to terminate.
+    Description: In MIT krb5 (aka Kerberos 5) before 1.22.3, an unauthenticated attacker can cause a KDC crash via an out-of-bounds memory read.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-125
     VendorSeverity:
       alma: 3
       amazon: 3
@@ -16287,7 +16482,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107364
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-107364
+    PublishedDate: '2026-12-15T06:20:16.147Z'
+    LastModifiedDate: '2026-12-15T06:20:16.147Z'
   - VulnerabilityID: CVE-2026-107708
     PkgID: libkrb5support0@1.22.1-3ubuntu2
     PkgName: libkrb5support0
@@ -16419,8 +16618,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:e93e5a3e0f65d9cfa829555f69b321ab620f5deb907de1f484a45d24c38b41d9
     Title: 'krb5: Unauthorized key reset of protected principal via kpasswd'
-    Description: In MIT krb5 release 1.15 and later, a client with kadmin administrative privileges can bypass the lockdown_keys attribute by using the password change protocol instead of the kadmin protocol.
+    Description: In MIT krb5 (aka Kerberos 5) 1.15 through 1.22.x before 1.22.3, a client with administrative privileges in kadmin can bypass the lockdown_keys attribute using the password change protocol.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-863
     VendorSeverity:
       alma: 3
       oracle-oval: 3
@@ -16500,7 +16701,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-107884
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-107884
+    PublishedDate: '2026-12-15T06:20:16.313Z'
+    LastModifiedDate: '2026-12-15T06:20:16.313Z'
   - VulnerabilityID: CVE-2026-111423
     PkgID: libkrb5support0@1.22.1-3ubuntu2
     PkgName: libkrb5support0
@@ -16521,8 +16726,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:39cf64083fa286693cc02e35cf82da3ce8daa4222e808ff86126652d38a9eebe
     Title: 'krb5: Improper authorization via flawed PAC checksum verification'
-    Description: In MIT krb5 release 1.21 and later, server applications will erroneously treat the PAC within a ticket as verified when the server checksum is invalid.
+    Description: MIT krb5 (aka Kerberos 5) 1.21 through 1.22.x before 1.22.3 can improperly treat PACs as verified due to a logic error when validating their cryptographic checksums.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-347
     VendorSeverity:
       alma: 3
       oracle-oval: 3
@@ -16602,7 +16809,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-111423
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-111423
+    PublishedDate: '2026-12-15T06:20:16.483Z'
+    LastModifiedDate: '2026-12-15T06:20:16.483Z'
   - VulnerabilityID: CVE-2026-112314
     PkgID: libkrb5support0@1.22.1-3ubuntu2
     PkgName: libkrb5support0
@@ -18176,8 +18387,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:af55d31c5a2da75cd59004b92364993996a195b39bb7d66a436048e722386253
     Title: 'krb5: kadmind: request alteration and protected information disclosure'
-    Description: In MIT krb5 release 1.4 and later, an active network attacker can alter the arguments sent by a legitimate client to RPC services protected by RPCSEC_GSS, or cause return values to be sent in plain text.
+    Description: In MIT krb5 (aka Kerberos 5) 1.4 through 1.22.x before 1.22.3, an active network attacker can alter the arguments sent by a legitimate client to RPC services protected by RPCSEC_GSS, or cause return values to be sent in plain text. libgssrpc did not use the verified service type included in the RPC request to determine how to unwrap arguments and wrap return values, and instead used the unverified service type included during authentication.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-348
     VendorSeverity:
       alma: 3
       oracle-oval: 3
@@ -18257,7 +18470,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-118380
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-118380
+    PublishedDate: '2026-12-15T06:20:17.28Z'
+    LastModifiedDate: '2026-12-15T06:20:17.28Z'
   - VulnerabilityID: CVE-2026-119079
     PkgID: libkrb5support0@1.22.1-3ubuntu2
     PkgName: libkrb5support0
@@ -18436,8 +18653,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:0f9517584e44518889317a5f3c33e5ecf33c8e28c0a3213308ddd318151489db
     Title: 'krb5: Alteration of authentication indicators in CAMMAC container'
-    Description: In MIT krb5 release 1.14 and later (since authentication indicator support was added), an authenticated attacker can bypass authentication indicator requirements using an unkeyed checksum in the CAMMAC authdata container.
+    Description: MIT krb5 (aka Kerberos 5) 1.14 through 1.22.x before 1.22.3 is vulnerable to an authentication indicator bypass due to insufficient verification of CAMMAC checksums. A checksum could be unkeyed.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-347
     VendorSeverity:
       alma: 3
       amazon: 3
@@ -18511,6 +18730,7 @@
     - https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2026-71200
     - https://errata.almalinux.org/9/ALSA-2026-99715.html
     - https://errata.rockylinux.org/RLSA-2026:104755
+    - https://github.com/krb5/krb5/commit/d97f92d1afd8c44b84c43ef16eb3eb1d7ed879b4
     - https://issues.redhat.com/browse/RHEL-142575
     - https://linux.oracle.com/cve/CVE-2026-71199.html
     - https://linux.oracle.com/errata/ELSA-2026-99715.html
@@ -18518,7 +18738,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-71199
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-71199
+    PublishedDate: '2026-12-15T06:20:37.847Z'
+    LastModifiedDate: '2026-12-15T06:20:37.847Z'
   - VulnerabilityID: CVE-2026-71200
     PkgID: libkrb5support0@1.22.1-3ubuntu2
     PkgName: libkrb5support0
@@ -18539,8 +18763,10 @@
       URL: https://git.launchpad.net/ubuntu-cve-tracker
     Fingerprint: sha256:69de0731139b52267b461c857f3af2cb819ac999cf10b3df949f921bd60bdbb7
     Title: 'krb5: Unauthenticated KDC NULL pointer dereference KDC DoS via crafted PKINIT pre-auth request'
-    Description: If a KDC is configured to allow PKINIT authentication, an unauthenticated attacker can trigger a null pointer dereference, causing the process to terminate.
+    Description: MIT krb5 (aka Kerberos 5) 1.10 through 1.22.x before 1.22.3 is vulnerable to a KDC denial of service attack (via NULL pointer dereference) if the KDC is configured to support PKINIT.
     Severity: MEDIUM
+    CweIDs:
+    - CWE-476
     VendorSeverity:
       alma: 3
       amazon: 3
@@ -18621,7 +18847,11 @@
     - https://nvd.nist.gov/vuln/detail/CVE-2026-71200
     - https://ubuntu.com/security/notices/USN-9202-1
     - https://ubuntu.com/security/notices/USN-9591-1
+    - https://web.mit.edu/kerberos/advisories/MITKRB5-SA-2026-001.txt
+    - https://web.mit.edu/kerberos/krb5-1.22/
     - https://www.cve.org/CVERecord?id=CVE-2026-71200
+    PublishedDate: '2026-12-15T06:20:38.033Z'
+    LastModifiedDate: '2026-12-15T06:20:38.033Z'
   - VulnerabilityID: CVE-2026-10846
     PkgID: libldns3t64@1.9.2-1ubuntu1
     PkgName: libldns3t64
@@ -19440,7 +19670,8 @@
       PURL: pkg:deb/ubuntu/libpango-1.0-0@1.58.0-1?arch=amd64&distro=ubuntu-26.10
       UID: c7a635e1fe23f178
     InstalledVersion: 1.58.0-1
-    Status: affected
+    FixedVersion: 1.58.0-1ubuntu0.1
+    Status: fixed
     Layer:
       Digest: sha256:6f3dfcf075d8901601865574f47b0666219f85a9166b21e6f50baec8f57d1d29
       DiffID: sha256:69ab8f1e324dfb8fa6b0a225934cb1475ed8ee65804785492b8a8638e930d7a9
@@ -19475,6 +19706,7 @@
     - https://gitlab.gnome.org/GNOME/pango/-/merge_requests/949
     - https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3
     - https://nvd.nist.gov/vuln/detail/CVE-2026-147322
+    - https://ubuntu.com/security/notices/USN-9792-1
     - https://www.cve.org/CVERecord?id=CVE-2026-147322
     PublishedDate: '2026-12-08T13:19:14.257Z'
     LastModifiedDate: '2026-12-11T19:18:04.31Z'
@@ -19485,7 +19717,8 @@
       PURL: pkg:deb/ubuntu/libpango-1.0-0@1.58.0-1?arch=amd64&distro=ubuntu-26.10
       UID: c7a635e1fe23f178
     InstalledVersion: 1.58.0-1
-    Status: affected
+    FixedVersion: 1.58.0-1ubuntu0.1
+    Status: fixed
     Layer:
       Digest: sha256:6f3dfcf075d8901601865574f47b0666219f85a9166b21e6f50baec8f57d1d29
       DiffID: sha256:69ab8f1e324dfb8fa6b0a225934cb1475ed8ee65804785492b8a8638e930d7a9
@@ -19520,6 +19753,7 @@
     - https://gitlab.gnome.org/GNOME/pango/-/merge_requests/948
     - https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3
     - https://nvd.nist.gov/vuln/detail/CVE-2026-147323
+    - https://ubuntu.com/security/notices/USN-9792-1
     - https://www.cve.org/CVERecord?id=CVE-2026-147323
     PublishedDate: '2026-12-08T13:19:14.43Z'
     LastModifiedDate: '2026-12-11T19:18:04.48Z'
@@ -19530,7 +19764,8 @@
       PURL: pkg:deb/ubuntu/libpangocairo-1.0-0@1.58.0-1?arch=amd64&distro=ubuntu-26.10
       UID: b59eb6fe70344504
     InstalledVersion: 1.58.0-1
-    Status: affected
+    FixedVersion: 1.58.0-1ubuntu0.1
+    Status: fixed
     Layer:
       Digest: sha256:6f3dfcf075d8901601865574f47b0666219f85a9166b21e6f50baec8f57d1d29
       DiffID: sha256:69ab8f1e324dfb8fa6b0a225934cb1475ed8ee65804785492b8a8638e930d7a9
@@ -19565,6 +19800,7 @@
     - https://gitlab.gnome.org/GNOME/pango/-/merge_requests/949
     - https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3
     - https://nvd.nist.gov/vuln/detail/CVE-2026-147322
+    - https://ubuntu.com/security/notices/USN-9792-1
     - https://www.cve.org/CVERecord?id=CVE-2026-147322
     PublishedDate: '2026-12-08T13:19:14.257Z'
     LastModifiedDate: '2026-12-11T19:18:04.31Z'
@@ -19575,7 +19811,8 @@
       PURL: pkg:deb/ubuntu/libpangocairo-1.0-0@1.58.0-1?arch=amd64&distro=ubuntu-26.10
       UID: b59eb6fe70344504
     InstalledVersion: 1.58.0-1
-    Status: affected
+    FixedVersion: 1.58.0-1ubuntu0.1
+    Status: fixed
     Layer:
       Digest: sha256:6f3dfcf075d8901601865574f47b0666219f85a9166b21e6f50baec8f57d1d29
       DiffID: sha256:69ab8f1e324dfb8fa6b0a225934cb1475ed8ee65804785492b8a8638e930d7a9
@@ -19610,6 +19847,7 @@
     - https://gitlab.gnome.org/GNOME/pango/-/merge_requests/948
     - https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3
     - https://nvd.nist.gov/vuln/detail/CVE-2026-147323
+    - https://ubuntu.com/security/notices/USN-9792-1
     - https://www.cve.org/CVERecord?id=CVE-2026-147323
     PublishedDate: '2026-12-08T13:19:14.43Z'
     LastModifiedDate: '2026-12-11T19:18:04.48Z'
@@ -19620,7 +19858,8 @@
       PURL: pkg:deb/ubuntu/libpangoft2-1.0-0@1.58.0-1?arch=amd64&distro=ubuntu-26.10
       UID: 75d05dbae251c957
     InstalledVersion: 1.58.0-1
-    Status: affected
+    FixedVersion: 1.58.0-1ubuntu0.1
+    Status: fixed
     Layer:
       Digest: sha256:6f3dfcf075d8901601865574f47b0666219f85a9166b21e6f50baec8f57d1d29
       DiffID: sha256:69ab8f1e324dfb8fa6b0a225934cb1475ed8ee65804785492b8a8638e930d7a9
@@ -19655,6 +19894,7 @@
     - https://gitlab.gnome.org/GNOME/pango/-/merge_requests/949
     - https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3
     - https://nvd.nist.gov/vuln/detail/CVE-2026-147322
+    - https://ubuntu.com/security/notices/USN-9792-1
     - https://www.cve.org/CVERecord?id=CVE-2026-147322
     PublishedDate: '2026-12-08T13:19:14.257Z'
     LastModifiedDate: '2026-12-11T19:18:04.31Z'
@@ -19665,7 +19905,8 @@
       PURL: pkg:deb/ubuntu/libpangoft2-1.0-0@1.58.0-1?arch=amd64&distro=ubuntu-26.10
       UID: 75d05dbae251c957
     InstalledVersion: 1.58.0-1
-    Status: affected
+    FixedVersion: 1.58.0-1ubuntu0.1
+    Status: fixed
     Layer:
       Digest: sha256:6f3dfcf075d8901601865574f47b0666219f85a9166b21e6f50baec8f57d1d29
       DiffID: sha256:69ab8f1e324dfb8fa6b0a225934cb1475ed8ee65804785492b8a8638e930d7a9
@@ -19700,6 +19941,7 @@
     - https://gitlab.gnome.org/GNOME/pango/-/merge_requests/948
     - https://gitlab.gnome.org/GNOME/pango/-/tags/1.58.3
     - https://nvd.nist.gov/vuln/detail/CVE-2026-147323
+    - https://ubuntu.com/security/notices/USN-9792-1
     - https://www.cve.org/CVERecord?id=CVE-2026-147323
     PublishedDate: '2026-12-08T13:19:14.43Z'
     LastModifiedDate: '2026-12-11T19:18:04.48Z'
@@ -26071,6 +26313,84 @@
     - https://www.cve.org/CVERecord?id=CVE-2026-82560
     PublishedDate: '2026-09-19T16:16:32.14Z'
     LastModifiedDate: '2026-09-22T19:07:00.983Z'
+  - VulnerabilityID: CVE-2026-149763
+    PkgID: sudo@1.9.17p2-7ubuntu5
+    PkgName: sudo
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/sudo@1.9.17p2-7ubuntu5?arch=amd64&distro=ubuntu-26.10
+      UID: c293ec17479a519c
+    InstalledVersion: 1.9.17p2-7ubuntu5
+    Status: affected
+    Layer:
+      Digest: sha256:6f3dfcf075d8901601865574f47b0666219f85a9166b21e6f50baec8f57d1d29
+      DiffID: sha256:69ab8f1e324dfb8fa6b0a225934cb1475ed8ee65804785492b8a8638e930d7a9
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-149763
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:4bc5474757a6b7705a568b3f0c52178ca4efd733797554ec0fe2a1b04414d5d1
+    Title: Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulner ...
+    Description: Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulnerability in sudo_logsrvd that allows unauthenticated remote attackers to crash the log server via a RestartMessage. Attackers can obtain a log_id, reconnect with a RestartMessage and ExitMessage to trigger do_syslog_sudo() NULL dereferences, dropping sessions and blocking sudo clients.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-476
+    VendorSeverity:
+      ubuntu: 2
+    References:
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/lib/eventlog/eventlog.c#L1013-L1016
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd_local.c#L428-L432
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd_local.c#L468-L475
+    - https://github.com/sudo-project/sudo/commit/63745aa5fbdaf808525c088ec314e5075508c1f3
+    - https://github.com/sudo-project/sudo/commit/8ca2fba5d7a6db539987452c6c8a0bca13b182db
+    - https://www.cve.org/CVERecord?id=CVE-2026-149763
+    - https://www.vulncheck.com/advisories/sudo-1.9.8-through-1.9-17p2-null-pointer-dereference-in-sudo-logsrvd-via-restartmessage
+    PublishedDate: '2026-12-10T19:21:45.38Z'
+    LastModifiedDate: '2026-12-11T17:16:44.043Z'
+  - VulnerabilityID: CVE-2026-150135
+    PkgID: sudo@1.9.17p2-7ubuntu5
+    PkgName: sudo
+    PkgIdentifier:
+      PURL: pkg:deb/ubuntu/sudo@1.9.17p2-7ubuntu5?arch=amd64&distro=ubuntu-26.10
+      UID: c293ec17479a519c
+    InstalledVersion: 1.9.17p2-7ubuntu5
+    Status: affected
+    Layer:
+      Digest: sha256:6f3dfcf075d8901601865574f47b0666219f85a9166b21e6f50baec8f57d1d29
+      DiffID: sha256:69ab8f1e324dfb8fa6b0a225934cb1475ed8ee65804785492b8a8638e930d7a9
+    SeveritySource: ubuntu
+    PrimaryURL: https://avd.aquasec.com/nvd/cve-2026-150135
+    DataSource:
+      ID: ubuntu
+      Name: Ubuntu CVE Tracker
+      URL: https://git.launchpad.net/ubuntu-cve-tracker
+    Fingerprint: sha256:01fd52a3fe7f4c24c00a68c4213bc76ae48749a5fb94c8bedf474c51f0ded211
+    Title: 'sudo: sudo: Denial of Service via NULL pointer dereference in sudo_logsrvd'
+    Description: Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulnerability in sudo_logsrvd that allows unauthenticated remote attackers to crash the log server. Attackers can send an AlertMessage followed by two AcceptMessages, or an AcceptMessage and RejectMessage, on one connection to trigger strdup on a NULL iolog_path, stopping central sudo log collection.
+    Severity: MEDIUM
+    CweIDs:
+    - CWE-476
+    VendorSeverity:
+      redhat: 3
+      ubuntu: 2
+    CVSS:
+      redhat:
+        V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+        V3Score: 7.5
+    References:
+    - https://access.redhat.com/security/cve/CVE-2026-150135
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd.c#L611-L627
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd_local.c#L211-L214
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd_local.c#L276-L278
+    - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd_local.c#L547-L548
+    - https://github.com/sudo-project/sudo/commit/7d1eeddb41c0fea2ecd9500f35965fa09e8defa3
+    - https://github.com/sudo-project/sudo/commit/7d1eeddb41c0fea2ecd9500f35965fa09e8defa3%20%28main%29
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-150135
+    - https://www.cve.org/CVERecord?id=CVE-2026-150135
+    - https://www.vulncheck.com/advisories/sudo-1.9.8-through-1.9-17p2-null-pointer-dereference-in-sudo-logsrvd-via-alertmessage
+    PublishedDate: '2026-12-11T17:20:48.707Z'
+    LastModifiedDate: '2026-12-11T20:28:11.37Z'
   - VulnerabilityID: CVE-2026-121876
     PkgID: systemd@261.3-0ubuntu3
     PkgName: systemd
@@ -30121,6 +30441,7 @@
     - https://errata.almalinux.org/9/ALSA-2026-86196.html
     - https://errata.rockylinux.org/RLSA-2026:86203
     - https://github.com/golang/go/issues/81867
+    - https://github.com/golang/net/commit/18ece0ce30bc35fa81fe72028bf309bb3ff3f4a5
     - https://go.dev/cl/847188
     - https://go.dev/cl/847313
     - https://go.dev/issue/81867
