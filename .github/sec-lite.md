@@ -499,7 +499,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111480 
 │                       │       ├ PublishedDate   : 2026-12-20T20:20:31.113Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:20:31.113Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [11]  ╭ VulnerabilityID : CVE-2026-111484 
 │                       │       ├ PkgID           : curl@8.23.0-r0 
 │                       │       ├ PkgName         : curl 
@@ -542,7 +542,7 @@
 │                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111484 
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-111484 
 │                       │       ├ PublishedDate   : 2026-12-20T20:20:32.103Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:20:32.103Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [12]  ╭ VulnerabilityID : CVE-2026-111878 
 │                       │       ├ PkgID           : curl@8.23.0-r0 
 │                       │       ├ PkgName         : curl 
@@ -582,7 +582,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111878 
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:01.3Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:01.3Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [13]  ╭ VulnerabilityID : CVE-2026-111952 
 │                       │       ├ PkgID           : curl@8.23.0-r0 
 │                       │       ├ PkgName         : curl 
@@ -626,7 +626,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111952 
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:08.813Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:08.813Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [14]  ╭ VulnerabilityID : CVE-2026-111954 
 │                       │       ├ PkgID           : curl@8.23.0-r0 
 │                       │       ├ PkgName         : curl 
@@ -675,7 +675,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111954 
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:09.03Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:09.03Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [15]  ╭ VulnerabilityID : CVE-2026-125700 
 │                       │       ├ PkgID           : curl@8.23.0-r0 
 │                       │       ├ PkgName         : curl 
@@ -715,7 +715,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-125700 
 │                       │       ├ PublishedDate   : 2026-12-20T20:40:15.417Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:40:15.417Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [16]  ╭ VulnerabilityID : CVE-2026-111481 
 │                       │       ├ PkgID           : curl@8.23.0-r0 
 │                       │       ├ PkgName         : curl 
@@ -761,7 +761,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111481 
 │                       │       ├ PublishedDate   : 2026-12-20T20:20:31.743Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:20:31.743Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [17]  ╭ VulnerabilityID : CVE-2026-111950 
 │                       │       ├ PkgID           : curl@8.23.0-r0 
 │                       │       ├ PkgName         : curl 
@@ -805,7 +805,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111950 
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:08.567Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:08.567Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [18]  ╭ VulnerabilityID : CVE-2026-111951 
 │                       │       ├ PkgID           : curl@8.23.0-r0 
 │                       │       ├ PkgName         : curl 
@@ -852,7 +852,7 @@
 │                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-111951 
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:08.667Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:08.667Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [19]  ╭ VulnerabilityID : CVE-2026-124333 
 │                       │       ├ PkgID           : curl@8.23.0-r0 
 │                       │       ├ PkgName         : curl 
@@ -932,7 +932,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-124334 
 │                       │       ├ PublishedDate   : 2026-12-20T20:38:31.307Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:38:31.307Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [21]  ╭ VulnerabilityID : CVE-2026-125701 
 │                       │       ├ PkgID           : curl@8.23.0-r0 
 │                       │       ├ PkgName         : curl 
@@ -970,7 +970,7 @@
 │                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-125701 
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-125701 
 │                       │       ├ PublishedDate   : 2026-12-20T20:40:25.39Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:40:25.39Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [22]  ╭ VulnerabilityID : CVE-2026-111480 
 │                       │       ├ PkgID           : curl-doc@8.23.0-r0 
 │                       │       ├ PkgName         : curl-doc 
@@ -1009,7 +1009,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111480 
 │                       │       ├ PublishedDate   : 2026-12-20T20:20:31.113Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:20:31.113Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [23]  ╭ VulnerabilityID : CVE-2026-111484 
 │                       │       ├ PkgID           : curl-doc@8.23.0-r0 
 │                       │       ├ PkgName         : curl-doc 
@@ -1052,7 +1052,7 @@
 │                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111484 
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-111484 
 │                       │       ├ PublishedDate   : 2026-12-20T20:20:32.103Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:20:32.103Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [24]  ╭ VulnerabilityID : CVE-2026-111878 
 │                       │       ├ PkgID           : curl-doc@8.23.0-r0 
 │                       │       ├ PkgName         : curl-doc 
@@ -1092,7 +1092,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111878 
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:01.3Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:01.3Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [25]  ╭ VulnerabilityID : CVE-2026-111952 
 │                       │       ├ PkgID           : curl-doc@8.23.0-r0 
 │                       │       ├ PkgName         : curl-doc 
@@ -1136,7 +1136,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111952 
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:08.813Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:08.813Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [26]  ╭ VulnerabilityID : CVE-2026-111954 
 │                       │       ├ PkgID           : curl-doc@8.23.0-r0 
 │                       │       ├ PkgName         : curl-doc 
@@ -1185,7 +1185,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111954 
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:09.03Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:09.03Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [27]  ╭ VulnerabilityID : CVE-2026-125700 
 │                       │       ├ PkgID           : curl-doc@8.23.0-r0 
 │                       │       ├ PkgName         : curl-doc 
@@ -1225,7 +1225,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-125700 
 │                       │       ├ PublishedDate   : 2026-12-20T20:40:15.417Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:40:15.417Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [28]  ╭ VulnerabilityID : CVE-2026-111481 
 │                       │       ├ PkgID           : curl-doc@8.23.0-r0 
 │                       │       ├ PkgName         : curl-doc 
@@ -1271,7 +1271,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111481 
 │                       │       ├ PublishedDate   : 2026-12-20T20:20:31.743Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:20:31.743Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [29]  ╭ VulnerabilityID : CVE-2026-111950 
 │                       │       ├ PkgID           : curl-doc@8.23.0-r0 
 │                       │       ├ PkgName         : curl-doc 
@@ -1315,7 +1315,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111950 
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:08.567Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:08.567Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [30]  ╭ VulnerabilityID : CVE-2026-111951 
 │                       │       ├ PkgID           : curl-doc@8.23.0-r0 
 │                       │       ├ PkgName         : curl-doc 
@@ -1362,7 +1362,7 @@
 │                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-111951 
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:08.667Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:08.667Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [31]  ╭ VulnerabilityID : CVE-2026-124333 
 │                       │       ├ PkgID           : curl-doc@8.23.0-r0 
 │                       │       ├ PkgName         : curl-doc 
@@ -1442,7 +1442,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-124334 
 │                       │       ├ PublishedDate   : 2026-12-20T20:38:31.307Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:38:31.307Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [33]  ╭ VulnerabilityID : CVE-2026-125701 
 │                       │       ├ PkgID           : curl-doc@8.23.0-r0 
 │                       │       ├ PkgName         : curl-doc 
@@ -1480,7 +1480,7 @@
 │                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-125701 
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-125701 
 │                       │       ├ PublishedDate   : 2026-12-20T20:40:25.39Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:40:25.39Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [34]  ╭ VulnerabilityID : CVE-2026-127039 
 │                       │       ├ PkgID           : gnutls@3.8.13-r0 
 │                       │       ├ PkgName         : gnutls 
@@ -1509,14 +1509,17 @@
 │                       │       │                   service for a peer under heap pressure. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ─ [0]: CWE-476 
-│                       │       ├ VendorSeverity   ╭ azure : 2 
-│                       │       │                  ├ photon: 2 
-│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ VendorSeverity   ╭ azure      : 2 
+│                       │       │                  ├ oracle-oval: 1 
+│                       │       │                  ├ photon     : 2 
+│                       │       │                  ╰ ubuntu     : 2 
 │                       │       ├ References       ╭ [0]: https://gitlab.com/gnutls/gnutls/-/work_items/1863 
 │                       │       │                  ├ [1]: https://gnutls.org/security-new.html 
-│                       │       │                  ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-127039 
-│                       │       │                  ├ [3]: https://www.cve.org/CVERecord?id=CVE-2026-127039 
-│                       │       │                  ╰ [4]: https://www.openwall.com/lists/oss-security/2026/11/1
+│                       │       │                  ├ [2]: https://linux.oracle.com/cve/CVE-2026-127039.html 
+│                       │       │                  ├ [3]: https://linux.oracle.com/errata/ELSA-2026-119875.html 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-127039 
+│                       │       │                  ├ [5]: https://www.cve.org/CVERecord?id=CVE-2026-127039 
+│                       │       │                  ╰ [6]: https://www.openwall.com/lists/oss-security/2026/11/1
 │                       │       │                         9/3 
 │                       │       ├ PublishedDate   : 2026-11-19T00:17:41.443Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:06:05.54Z 
@@ -1548,14 +1551,17 @@
 │                       │       │                   heap pressure. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ─ [0]: CWE-476 
-│                       │       ├ VendorSeverity   ╭ azure : 2 
-│                       │       │                  ├ photon: 2 
-│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ VendorSeverity   ╭ azure      : 2 
+│                       │       │                  ├ oracle-oval: 1 
+│                       │       │                  ├ photon     : 2 
+│                       │       │                  ╰ ubuntu     : 2 
 │                       │       ├ References       ╭ [0]: https://gitlab.com/gnutls/gnutls/-/work_items/1868 
 │                       │       │                  ├ [1]: https://gnutls.org/security-new.html 
-│                       │       │                  ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-127040 
-│                       │       │                  ├ [3]: https://www.cve.org/CVERecord?id=CVE-2026-127040 
-│                       │       │                  ╰ [4]: https://www.openwall.com/lists/oss-security/2026/11/1
+│                       │       │                  ├ [2]: https://linux.oracle.com/cve/CVE-2026-127040.html 
+│                       │       │                  ├ [3]: https://linux.oracle.com/errata/ELSA-2026-119875.html 
+│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-127040 
+│                       │       │                  ├ [5]: https://www.cve.org/CVERecord?id=CVE-2026-127040 
+│                       │       │                  ╰ [6]: https://www.openwall.com/lists/oss-security/2026/11/1
 │                       │       │                         9/3 
 │                       │       ├ PublishedDate   : 2026-11-19T00:17:41.597Z 
 │                       │       ╰ LastModifiedDate: 2026-11-23T16:06:05.54Z 
@@ -3768,11 +3774,55 @@
 │                       │       │                           ╰ V3Score : 7.5 
 │                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-137717 
 │                       │       │                  ├ [1]: https://nvd.nist.gov/vuln/detail/CVE-2026-137717 
-│                       │       │                  ├ [2]: https://web.mit.edu/kerberos/krb5-1.22/ 
-│                       │       │                  ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-137717 
+│                       │       │                  ├ [2]: https://ubuntu.com/security/notices/USN-9887-1 
+│                       │       │                  ├ [3]: https://web.mit.edu/kerberos/krb5-1.22/ 
+│                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-137717 
 │                       │       ├ PublishedDate   : 2026-12-15T06:20:23.5Z 
 │                       │       ╰ LastModifiedDate: 2026-12-18T22:31:43Z 
-│                       ├ [50]  ╭ VulnerabilityID : CVE-2026-40355 
+│                       ├ [50]  ╭ VulnerabilityID : CVE-2026-144713 
+│                       │       ├ PkgID           : krb5-libs@1.22.2-r1 
+│                       │       ├ PkgName         : krb5-libs 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distr
+│                       │       │                  │       o=3.25.0_alpha20260805 
+│                       │       │                  ╰ UID : f11022d517ac3ea9 
+│                       │       ├ InstalledVersion: 1.22.2-r1 
+│                       │       ├ FixedVersion    : 1.22.4-r0 
+│                       │       ├ Status          : fixed 
+│                       │       ├ Layer            ╭ Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4
+│                       │       │                  │         489095da1010f5b0ac28f 
+│                       │       │                  ╰ DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791e
+│                       │       │                            c7d178d228448d8a4bb0a 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-144713 
+│                       │       ├ DataSource       ╭ ID  : alpine 
+│                       │       │                  ├ Name: Alpine Secdb 
+│                       │       │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │       ├ Fingerprint     : sha256:aca33afdf5c93e08f49fbdb1464e27d3ad99095ac8fc2516d00c
+│                       │       │                   29340c6396ac 
+│                       │       ├ Title           : krb5: krb5: Unauthorized access via improper auth_to_local
+│                       │       │                   principal matching 
+│                       │       ├ Description     : In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before
+│                       │       │                   1.22.4, an attacker with control of a Kerberos realm
+│                       │       │                   connected to the local realm can issue tickets whose
+│                       │       │                   clients improperly match rule-based auth_to_local
+│                       │       │                   configuration directives intended to match principals in
+│                       │       │                   other realms. 
+│                       │       ├ Severity        : HIGH 
+│                       │       ├ CweIDs           ─ [0]: CWE-863 
+│                       │       ├ VendorSeverity   ╭ redhat: 3 
+│                       │       │                  ╰ ubuntu: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:C/C:H/I:
+│                       │       │                           │           H/A:N 
+│                       │       │                           ╰ V3Score : 8.2 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-144713 
+│                       │       │                  ├ [1]: https://mailman.mit.edu/pipermail/kerberos-announce/2
+│                       │       │                  │      026q4/000214.html 
+│                       │       │                  ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-144713 
+│                       │       │                  ├ [3]: https://ubuntu.com/security/notices/USN-9887-1 
+│                       │       │                  ├ [4]: https://web.mit.edu/kerberos/krb5-1.22/ 
+│                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-144713 
+│                       │       ├ PublishedDate   : 2026-12-15T06:20:26.257Z 
+│                       │       ╰ LastModifiedDate: 2026-12-18T22:31:43Z 
+│                       ├ [51]  ╭ VulnerabilityID : CVE-2026-40355 
 │                       │       ├ PkgID           : krb5-libs@1.22.2-r1 
 │                       │       ├ PkgName         : krb5-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distr
@@ -3855,7 +3905,7 @@
 │                       │       │                  ╰ [24]: https://www.cve.org/CVERecord?id=CVE-2026-40355 
 │                       │       ├ PublishedDate   : 2026-04-28T06:16:03.663Z 
 │                       │       ╰ LastModifiedDate: 2026-11-10T13:19:06.667Z 
-│                       ├ [51]  ╭ VulnerabilityID : CVE-2026-40356 
+│                       ├ [52]  ╭ VulnerabilityID : CVE-2026-40356 
 │                       │       ├ PkgID           : krb5-libs@1.22.2-r1 
 │                       │       ├ PkgName         : krb5-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distr
@@ -3932,7 +3982,7 @@
 │                       │       │                  ╰ [21]: https://www.cve.org/CVERecord?id=CVE-2026-40356 
 │                       │       ├ PublishedDate   : 2026-04-28T07:16:03.197Z 
 │                       │       ╰ LastModifiedDate: 2026-10-26T22:10:00.163Z 
-│                       ├ [52]  ╭ VulnerabilityID : CVE-2026-71199 
+│                       ├ [53]  ╭ VulnerabilityID : CVE-2026-71199 
 │                       │       ├ PkgID           : krb5-libs@1.22.2-r1 
 │                       │       ├ PkgName         : krb5-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distr
@@ -4064,7 +4114,7 @@
 │                       │       │                  ╰ [71]: https://www.cve.org/CVERecord?id=CVE-2026-71199 
 │                       │       ├ PublishedDate   : 2026-12-15T06:20:37.847Z 
 │                       │       ╰ LastModifiedDate: 2026-12-18T22:32:16.497Z 
-│                       ├ [53]  ╭ VulnerabilityID : CVE-2026-71200 
+│                       ├ [54]  ╭ VulnerabilityID : CVE-2026-71200 
 │                       │       ├ PkgID           : krb5-libs@1.22.2-r1 
 │                       │       ├ PkgName         : krb5-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distr
@@ -4194,7 +4244,7 @@
 │                       │       │                  ╰ [70]: https://www.cve.org/CVERecord?id=CVE-2026-71200 
 │                       │       ├ PublishedDate   : 2026-12-15T06:20:38.033Z 
 │                       │       ╰ LastModifiedDate: 2026-12-18T22:32:16.497Z 
-│                       ├ [54]  ╭ VulnerabilityID : CVE-2026-107708 
+│                       ├ [55]  ╭ VulnerabilityID : CVE-2026-107708 
 │                       │       ├ PkgID           : krb5-libs@1.22.2-r1 
 │                       │       ├ PkgName         : krb5-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distr
@@ -4333,7 +4383,7 @@
 │                       │       │                          pac 
 │                       │       ├ PublishedDate   : 2026-10-08T21:17:52.223Z 
 │                       │       ╰ LastModifiedDate: 2026-10-14T02:16:57.58Z 
-│                       ├ [55]  ╭ VulnerabilityID : CVE-2026-107778 
+│                       ├ [56]  ╭ VulnerabilityID : CVE-2026-107778 
 │                       │       ├ PkgID           : krb5-libs@1.22.2-r1 
 │                       │       ├ PkgName         : krb5-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distr
@@ -4473,7 +4523,7 @@
 │                       │       │                          m 
 │                       │       ├ PublishedDate   : 2026-10-08T21:17:52.63Z 
 │                       │       ╰ LastModifiedDate: 2026-10-09T12:17:09.41Z 
-│                       ├ [56]  ╭ VulnerabilityID : CVE-2026-107884 
+│                       ├ [57]  ╭ VulnerabilityID : CVE-2026-107884 
 │                       │       ├ PkgID           : krb5-libs@1.22.2-r1 
 │                       │       ├ PkgName         : krb5-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distr
@@ -4603,7 +4653,7 @@
 │                       │       │                  ╰ [70]: https://www.cve.org/CVERecord?id=CVE-2026-107884 
 │                       │       ├ PublishedDate   : 2026-12-15T06:20:16.313Z 
 │                       │       ╰ LastModifiedDate: 2026-12-18T22:31:43Z 
-│                       ├ [57]  ╭ VulnerabilityID : CVE-2026-111423 
+│                       ├ [58]  ╭ VulnerabilityID : CVE-2026-111423 
 │                       │       ├ PkgID           : krb5-libs@1.22.2-r1 
 │                       │       ├ PkgName         : krb5-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distr
@@ -4732,7 +4782,7 @@
 │                       │       │                  ╰ [70]: https://www.cve.org/CVERecord?id=CVE-2026-111423 
 │                       │       ├ PublishedDate   : 2026-12-15T06:20:16.483Z 
 │                       │       ╰ LastModifiedDate: 2026-12-18T22:31:43Z 
-│                       ├ [58]  ╭ VulnerabilityID : CVE-2026-112314 
+│                       ├ [59]  ╭ VulnerabilityID : CVE-2026-112314 
 │                       │       ├ PkgID           : krb5-libs@1.22.2-r1 
 │                       │       ├ PkgName         : krb5-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distr
@@ -4917,7 +4967,7 @@
 │                       │       │                  ╰ [122]: https://www.cve.org/CVERecord?id=CVE-2026-112314 
 │                       │       ├ PublishedDate   : 2026-11-09T19:16:39.867Z 
 │                       │       ╰ LastModifiedDate: 2026-12-18T05:19:19.477Z 
-│                       ├ [59]  ╭ VulnerabilityID : CVE-2026-131917 
+│                       ├ [60]  ╭ VulnerabilityID : CVE-2026-131917 
 │                       │       ├ PkgID           : krb5-libs@1.22.2-r1 
 │                       │       ├ PkgName         : krb5-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distr
@@ -4956,7 +5006,7 @@
 │                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-131917 
 │                       │       ├ PublishedDate   : 2026-12-15T06:20:19.547Z 
 │                       │       ╰ LastModifiedDate: 2026-12-18T22:31:43Z 
-│                       ├ [60]  ╭ VulnerabilityID : CVE-2026-131918 
+│                       ├ [61]  ╭ VulnerabilityID : CVE-2026-131918 
 │                       │       ├ PkgID           : krb5-libs@1.22.2-r1 
 │                       │       ├ PkgName         : krb5-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distr
@@ -5001,11 +5051,12 @@
 │                       │       │                  ├ [1]: https://mailman.mit.edu/pipermail/kerberos-announce/2
 │                       │       │                  │      026q4/000214.html 
 │                       │       │                  ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-131918 
-│                       │       │                  ├ [3]: https://web.mit.edu/kerberos/krb5-1.22/ 
-│                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-131918 
+│                       │       │                  ├ [3]: https://ubuntu.com/security/notices/USN-9887-1 
+│                       │       │                  ├ [4]: https://web.mit.edu/kerberos/krb5-1.22/ 
+│                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-131918 
 │                       │       ├ PublishedDate   : 2026-12-15T06:20:19.707Z 
 │                       │       ╰ LastModifiedDate: 2026-12-18T22:31:43Z 
-│                       ├ [61]  ╭ VulnerabilityID : CVE-2026-138338 
+│                       ├ [62]  ╭ VulnerabilityID : CVE-2026-138338 
 │                       │       ├ PkgID           : krb5-libs@1.22.2-r1 
 │                       │       ├ PkgName         : krb5-libs 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distr
@@ -5041,45 +5092,10 @@
 │                       │       │                  ├ [1]: https://mailman.mit.edu/pipermail/kerberos-announce/2
 │                       │       │                  │      026q4/000214.html 
 │                       │       │                  ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-138338 
-│                       │       │                  ├ [3]: https://web.mit.edu/kerberos/krb5-1.22/ 
-│                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-138338 
+│                       │       │                  ├ [3]: https://ubuntu.com/security/notices/USN-9887-1 
+│                       │       │                  ├ [4]: https://web.mit.edu/kerberos/krb5-1.22/ 
+│                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-138338 
 │                       │       ├ PublishedDate   : 2026-12-15T03:17:52.053Z 
-│                       │       ╰ LastModifiedDate: 2026-12-18T22:31:43Z 
-│                       ├ [62]  ╭ VulnerabilityID : CVE-2026-144713 
-│                       │       ├ PkgID           : krb5-libs@1.22.2-r1 
-│                       │       ├ PkgName         : krb5-libs 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/krb5-libs@1.22.2-r1?arch=x86_64&distr
-│                       │       │                  │       o=3.25.0_alpha20260805 
-│                       │       │                  ╰ UID : f11022d517ac3ea9 
-│                       │       ├ InstalledVersion: 1.22.2-r1 
-│                       │       ├ FixedVersion    : 1.22.4-r0 
-│                       │       ├ Status          : fixed 
-│                       │       ├ Layer            ╭ Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4
-│                       │       │                  │         489095da1010f5b0ac28f 
-│                       │       │                  ╰ DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791e
-│                       │       │                            c7d178d228448d8a4bb0a 
-│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-144713 
-│                       │       ├ DataSource       ╭ ID  : alpine 
-│                       │       │                  ├ Name: Alpine Secdb 
-│                       │       │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │       ├ Fingerprint     : sha256:aca33afdf5c93e08f49fbdb1464e27d3ad99095ac8fc2516d00c
-│                       │       │                   29340c6396ac 
-│                       │       ├ Title           : In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before
-│                       │       │                   1.22.4, an atta ... 
-│                       │       ├ Description     : In MIT krb5 (aka Kerberos 5) 1.8 through 1.22.x before
-│                       │       │                   1.22.4, an attacker with control of a Kerberos realm
-│                       │       │                   connected to the local realm can issue tickets whose
-│                       │       │                   clients improperly match rule-based auth_to_local
-│                       │       │                   configuration directives intended to match principals in
-│                       │       │                   other realms. 
-│                       │       ├ Severity        : MEDIUM 
-│                       │       ├ CweIDs           ─ [0]: CWE-863 
-│                       │       ├ VendorSeverity   ─ ubuntu: 2 
-│                       │       ├ References       ╭ [0]: https://mailman.mit.edu/pipermail/kerberos-announce/2
-│                       │       │                  │      026q4/000214.html 
-│                       │       │                  ├ [1]: https://web.mit.edu/kerberos/krb5-1.22/ 
-│                       │       │                  ╰ [2]: https://www.cve.org/CVERecord?id=CVE-2026-144713 
-│                       │       ├ PublishedDate   : 2026-12-15T06:20:26.257Z 
 │                       │       ╰ LastModifiedDate: 2026-12-18T22:31:43Z 
 │                       ├ [63]  ╭ VulnerabilityID : CVE-2026-144714 
 │                       │       ├ PkgID           : krb5-libs@1.22.2-r1 
@@ -5100,8 +5116,8 @@
 │                       │       │                  ╰ URL : https://secdb.alpinelinux.org/ 
 │                       │       ├ Fingerprint     : sha256:3027097fbf12062d89a41637ba5d00d85edfa1d5032b2d835b4e
 │                       │       │                   32d19a1a370a 
-│                       │       ├ Title           : krb5: krb5: Denial of service via excessive memory
-│                       │       │                   consumption during cross-realm principal lookup 
+│                       │       ├ Title           : In MIT krb5 (aka Kerberos 5) before 1.22.4, an
+│                       │       │                   authenticated attacker  ... 
 │                       │       ├ Description     : In MIT krb5 (aka Kerberos 5) before 1.22.4, an
 │                       │       │                   authenticated attacker can exhaust the memory resources of
 │                       │       │                   a KDC via a single request, due to quadratic memory
@@ -5109,17 +5125,12 @@
 │                       │       │                   cross-realm TGS principal. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ─ [0]: CWE-789 
-│                       │       ├ VendorSeverity   ╭ redhat: 2 
-│                       │       │                  ╰ ubuntu: 2 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:
-│                       │       │                           │           N/A:H 
-│                       │       │                           ╰ V3Score : 6.5 
-│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-144714 
-│                       │       │                  ├ [1]: https://mailman.mit.edu/pipermail/kerberos-announce/2
+│                       │       ├ VendorSeverity   ─ ubuntu: 2 
+│                       │       ├ References       ╭ [0]: https://mailman.mit.edu/pipermail/kerberos-announce/2
 │                       │       │                  │      026q4/000214.html 
-│                       │       │                  ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-144714 
-│                       │       │                  ├ [3]: https://web.mit.edu/kerberos/krb5-1.22/ 
-│                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-144714 
+│                       │       │                  ├ [1]: https://ubuntu.com/security/notices/USN-9887-1 
+│                       │       │                  ├ [2]: https://web.mit.edu/kerberos/krb5-1.22/ 
+│                       │       │                  ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-144714 
 │                       │       ├ PublishedDate   : 2026-12-15T06:20:26.423Z 
 │                       │       ╰ LastModifiedDate: 2026-12-18T22:31:43Z 
 │                       ├ [64]  ╭ VulnerabilityID : CVE-2026-144716 
@@ -5141,8 +5152,8 @@
 │                       │       │                  ╰ URL : https://secdb.alpinelinux.org/ 
 │                       │       ├ Fingerprint     : sha256:68a11d106814cdb5e432cf0adfc1615c817f2d61938164adf2d9
 │                       │       │                   b54dc3a83f08 
-│                       │       ├ Title           : krb5: krb5: Information disclosure via principal
-│                       │       │                   impersonation in iprop service 
+│                       │       ├ Title           : In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before
+│                       │       │                   1.22.4, an atta ... 
 │                       │       ├ Description     : In MIT krb5 (aka Kerberos 5) 1.7 through 1.22.x before
 │                       │       │                   1.22.4, an attacker in possession of a two-component
 │                       │       │                   principal whose first component is a left substring of
@@ -5152,17 +5163,12 @@
 │                       │       │                   master key. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ─ [0]: CWE-289 
-│                       │       ├ VendorSeverity   ╭ redhat: 2 
-│                       │       │                  ╰ ubuntu: 2 
-│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:
-│                       │       │                           │           N/A:N 
-│                       │       │                           ╰ V3Score : 5.3 
-│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-144716 
-│                       │       │                  ├ [1]: https://mailman.mit.edu/pipermail/kerberos-announce/2
+│                       │       ├ VendorSeverity   ─ ubuntu: 2 
+│                       │       ├ References       ╭ [0]: https://mailman.mit.edu/pipermail/kerberos-announce/2
 │                       │       │                  │      026q4/000214.html 
-│                       │       │                  ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-144716 
-│                       │       │                  ├ [3]: https://web.mit.edu/kerberos/krb5-1.22/ 
-│                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-144716 
+│                       │       │                  ├ [1]: https://ubuntu.com/security/notices/USN-9887-1 
+│                       │       │                  ├ [2]: https://web.mit.edu/kerberos/krb5-1.22/ 
+│                       │       │                  ╰ [3]: https://www.cve.org/CVERecord?id=CVE-2026-144716 
 │                       │       ├ PublishedDate   : 2026-12-15T06:20:26.593Z 
 │                       │       ╰ LastModifiedDate: 2026-12-18T22:31:43Z 
 │                       ├ [65]  ╭ VulnerabilityID : CVE-2026-155441 
@@ -5198,7 +5204,7 @@
 │                       │       │                  ├ [3]: https://web.mit.edu/kerberos/krb5-1.22/ 
 │                       │       │                  ╰ [4]: https://web.mit.edu/kerberos/krb5-1.22/krb5-1.22.5.html 
 │                       │       ├ PublishedDate   : 2026-12-20T21:16:06.143Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T21:16:06.143Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T14:38:15.22Z 
 │                       ├ [66]  ╭ VulnerabilityID : CVE-2026-107494 
 │                       │       ├ PkgID           : libcrypto3@3.5.9-r0 
 │                       │       ├ PkgName         : libcrypto3 
@@ -7027,7 +7033,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111480 
 │                       │       ├ PublishedDate   : 2026-12-20T20:20:31.113Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:20:31.113Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [79]  ╭ VulnerabilityID : CVE-2026-111484 
 │                       │       ├ PkgID           : libcurl@8.23.0-r0 
 │                       │       ├ PkgName         : libcurl 
@@ -7070,7 +7076,7 @@
 │                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-111484 
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-111484 
 │                       │       ├ PublishedDate   : 2026-12-20T20:20:32.103Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:20:32.103Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [80]  ╭ VulnerabilityID : CVE-2026-111878 
 │                       │       ├ PkgID           : libcurl@8.23.0-r0 
 │                       │       ├ PkgName         : libcurl 
@@ -7110,7 +7116,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111878 
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:01.3Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:01.3Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [81]  ╭ VulnerabilityID : CVE-2026-111952 
 │                       │       ├ PkgID           : libcurl@8.23.0-r0 
 │                       │       ├ PkgName         : libcurl 
@@ -7154,7 +7160,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111952 
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:08.813Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:08.813Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [82]  ╭ VulnerabilityID : CVE-2026-111954 
 │                       │       ├ PkgID           : libcurl@8.23.0-r0 
 │                       │       ├ PkgName         : libcurl 
@@ -7203,7 +7209,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111954 
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:09.03Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:09.03Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [83]  ╭ VulnerabilityID : CVE-2026-125700 
 │                       │       ├ PkgID           : libcurl@8.23.0-r0 
 │                       │       ├ PkgName         : libcurl 
@@ -7243,7 +7249,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-125700 
 │                       │       ├ PublishedDate   : 2026-12-20T20:40:15.417Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:40:15.417Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [84]  ╭ VulnerabilityID : CVE-2026-111481 
 │                       │       ├ PkgID           : libcurl@8.23.0-r0 
 │                       │       ├ PkgName         : libcurl 
@@ -7289,7 +7295,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111481 
 │                       │       ├ PublishedDate   : 2026-12-20T20:20:31.743Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:20:31.743Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [85]  ╭ VulnerabilityID : CVE-2026-111950 
 │                       │       ├ PkgID           : libcurl@8.23.0-r0 
 │                       │       ├ PkgName         : libcurl 
@@ -7333,7 +7339,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-111950 
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:08.567Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:08.567Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [86]  ╭ VulnerabilityID : CVE-2026-111951 
 │                       │       ├ PkgID           : libcurl@8.23.0-r0 
 │                       │       ├ PkgName         : libcurl 
@@ -7380,7 +7386,7 @@
 │                       │       │                  ├ [6]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-111951 
 │                       │       ├ PublishedDate   : 2026-12-20T20:21:08.667Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:21:08.667Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [87]  ╭ VulnerabilityID : CVE-2026-124333 
 │                       │       ├ PkgID           : libcurl@8.23.0-r0 
 │                       │       ├ PkgName         : libcurl 
@@ -7460,7 +7466,7 @@
 │                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9886-1 
 │                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-124334 
 │                       │       ├ PublishedDate   : 2026-12-20T20:38:31.307Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:38:31.307Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [89]  ╭ VulnerabilityID : CVE-2026-125701 
 │                       │       ├ PkgID           : libcurl@8.23.0-r0 
 │                       │       ├ PkgName         : libcurl 
@@ -7498,7 +7504,7 @@
 │                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-125701 
 │                       │       │                  ╰ [5]: https://www.cve.org/CVERecord?id=CVE-2026-125701 
 │                       │       ├ PublishedDate   : 2026-12-20T20:40:25.39Z 
-│                       │       ╰ LastModifiedDate: 2026-12-20T20:40:25.39Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T22:22:17.373Z 
 │                       ├ [90]  ╭ VulnerabilityID : CVE-2026-113351 
 │                       │       ├ PkgID           : libexpat@2.9.0-r0 
 │                       │       ├ PkgName         : libexpat 
@@ -12689,18 +12695,28 @@
 │                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
 │                       │       │                            │           :L/A:N 
 │                       │       │                            ╰ V3Score : 5.3 
-│                       │       ├ References       ╭ [0]: http://www.openwall.com/lists/oss-security/2026/11/23
-│                       │       │                  │      /18 
-│                       │       │                  ├ [1]: https://access.redhat.com/security/cve/CVE-2026-107784 
-│                       │       │                  ├ [2]: https://github.com/python/cpython/issues/161323 
-│                       │       │                  ├ [3]: https://github.com/python/cpython/pull/161334 
-│                       │       │                  ├ [4]: https://mail.python.org/archives/list/security-announ
-│                       │       │                  │      ce@python.org/thread/ANUOLPP6MFFJ45RT6XG2BRGZPFHMGDAS
-│                       │       │                  │      / 
-│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-107784 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-107784 
+│                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/11/2
+│                       │       │                  │       3/18 
+│                       │       │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-107784 
+│                       │       │                  ├ [2] : https://github.com/python/cpython/commit/0f15713e237
+│                       │       │                  │       d478862c0e948882fba8defd9ca4b 
+│                       │       │                  ├ [3] : https://github.com/python/cpython/commit/2e13a44b2dd
+│                       │       │                  │       5e0b49b68b7c5afc6754c2c1348d7 
+│                       │       │                  ├ [4] : https://github.com/python/cpython/commit/6ac089b3fd4
+│                       │       │                  │       2a599872a0291bb18900dc503495b 
+│                       │       │                  ├ [5] : https://github.com/python/cpython/commit/6fea59a043a
+│                       │       │                  │       6467bfccc15f1c4c71c26aefd0a23 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/commit/e4c751ba63d
+│                       │       │                  │       41660332db162ff7836e933631858 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/issues/161323 
+│                       │       │                  ├ [8] : https://github.com/python/cpython/pull/161334 
+│                       │       │                  ├ [9] : https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/ANUOLPP6MFFJ45RT6XG2BRGZPFHMGD
+│                       │       │                  │       AS/ 
+│                       │       │                  ├ [10]: https://nvd.nist.gov/vuln/detail/CVE-2026-107784 
+│                       │       │                  ╰ [11]: https://www.cve.org/CVERecord?id=CVE-2026-107784 
 │                       │       ├ PublishedDate   : 2026-11-23T16:17:25.513Z 
-│                       │       ╰ LastModifiedDate: 2026-11-24T16:17:53.107Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:25.07Z 
 │                       ├ [135] ╭ VulnerabilityID : CVE-2026-114583 
 │                       │       ├ PkgID           : pyc@3.14.8-r0 
 │                       │       ├ PkgName         : pyc 
@@ -12805,7 +12821,7 @@
 │                       │       │                  ├ [37]: https://ubuntu.com/security/notices/USN-9851-1 
 │                       │       │                  ╰ [38]: https://www.cve.org/CVERecord?id=CVE-2026-114583 
 │                       │       ├ PublishedDate   : 2026-10-22T21:17:16.543Z 
-│                       │       ╰ LastModifiedDate: 2026-11-02T13:17:35.597Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:28.837Z 
 │                       ├ [136] ╭ VulnerabilityID : CVE-2026-115557 
 │                       │       ├ PkgID           : pyc@3.14.8-r0 
 │                       │       ├ PkgName         : pyc 
@@ -12902,7 +12918,7 @@
 │                       │       │                  ├ [32]: https://ubuntu.com/security/notices/USN-9531-1 
 │                       │       │                  ╰ [33]: https://www.cve.org/CVERecord?id=CVE-2026-115557 
 │                       │       ├ PublishedDate   : 2026-10-24T15:17:33.6Z 
-│                       │       ╰ LastModifiedDate: 2026-11-02T15:17:15Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:29.05Z 
 │                       ├ [137] ╭ VulnerabilityID : CVE-2026-115791 
 │                       │       ├ PkgID           : pyc@3.14.8-r0 
 │                       │       ├ PkgName         : pyc 
@@ -12952,18 +12968,28 @@
 │                       │       ├ CVSS             ─ bitnami ╭ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:A/VC:
 │                       │       │                            │            H/VI:H/VA:N/SC:N/SI:N/SA:N 
 │                       │       │                            ╰ V40Score : 5.3 
-│                       │       ├ References       ╭ [0]: http://www.openwall.com/lists/oss-security/2026/11/10
-│                       │       │                  │      /30 
-│                       │       │                  ├ [1]: https://github.com/python/cpython/issues/161705 
-│                       │       │                  ├ [2]: https://github.com/python/cpython/pull/161706 
-│                       │       │                  ├ [3]: https://mail.python.org/archives/list/security-announ
-│                       │       │                  │      ce@python.org/thread/ZKKA4Q7B35JEHSDIJNZ6TYKRDQJUHDAG
-│                       │       │                  │      / 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-115791 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9851-1 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-115791 
+│                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/11/1
+│                       │       │                  │       0/30 
+│                       │       │                  ├ [1] : https://github.com/python/cpython/commit/57d1e4ca9b2
+│                       │       │                  │       dcc2966a4e07dec21444c63f9f125 
+│                       │       │                  ├ [2] : https://github.com/python/cpython/commit/673607ef536
+│                       │       │                  │       2c62144fb7c3a78cf6d66dffd5bfb 
+│                       │       │                  ├ [3] : https://github.com/python/cpython/commit/8aa5d657e4d
+│                       │       │                  │       3f1a4cca5ff6c976e2e868e0a9056 
+│                       │       │                  ├ [4] : https://github.com/python/cpython/commit/cf8df7df7f0
+│                       │       │                  │       fe282d98828878547034230dd0c81 
+│                       │       │                  ├ [5] : https://github.com/python/cpython/commit/e891a911798
+│                       │       │                  │       5888df3e5d48145cf07ddda098335 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/issues/161705 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/pull/161706 
+│                       │       │                  ├ [8] : https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/ZKKA4Q7B35JEHSDIJNZ6TYKRDQJUHD
+│                       │       │                  │       AG/ 
+│                       │       │                  ├ [9] : https://nvd.nist.gov/vuln/detail/CVE-2026-115791 
+│                       │       │                  ├ [10]: https://ubuntu.com/security/notices/USN-9851-1 
+│                       │       │                  ╰ [11]: https://www.cve.org/CVERecord?id=CVE-2026-115791 
 │                       │       ├ PublishedDate   : 2026-11-10T17:17:22.853Z 
-│                       │       ╰ LastModifiedDate: 2026-11-11T05:19:25.817Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:29.47Z 
 │                       ├ [138] ╭ VulnerabilityID : CVE-2026-116566 
 │                       │       ├ PkgID           : pyc@3.14.8-r0 
 │                       │       ├ PkgName         : pyc 
@@ -13017,18 +13043,26 @@
 │                       │       │                  ├ [8] : https://errata.rockylinux.org/RLSA-2026:104736 
 │                       │       │                  ├ [9] : https://github.com/python/cpython/commit/131a3a66c5f
 │                       │       │                  │       400b588f9fd2732a5ed4e89623ee3 
-│                       │       │                  ├ [10]: https://github.com/python/cpython/issues/160898 
-│                       │       │                  ├ [11]: https://github.com/python/cpython/pull/160899 
-│                       │       │                  ├ [12]: https://linux.oracle.com/cve/CVE-2026-116566.html 
-│                       │       │                  ├ [13]: https://linux.oracle.com/errata/ELSA-2026-99691.html 
-│                       │       │                  ├ [14]: https://mail.python.org/archives/list/security-annou
+│                       │       │                  ├ [10]: https://github.com/python/cpython/commit/71a0b044789
+│                       │       │                  │       efe2583ff9b9e3d28528e9dd20f7f 
+│                       │       │                  ├ [11]: https://github.com/python/cpython/commit/85736acae75
+│                       │       │                  │       467a6ec565f6b609147e8ae8655fc 
+│                       │       │                  ├ [12]: https://github.com/python/cpython/commit/ce7576dd2e9
+│                       │       │                  │       2016a16a4b3dd7be06b6131a67524 
+│                       │       │                  ├ [13]: https://github.com/python/cpython/commit/e79b33bf342
+│                       │       │                  │       7390b8b1532463d18001a08f23c39 
+│                       │       │                  ├ [14]: https://github.com/python/cpython/issues/160898 
+│                       │       │                  ├ [15]: https://github.com/python/cpython/pull/160899 
+│                       │       │                  ├ [16]: https://linux.oracle.com/cve/CVE-2026-116566.html 
+│                       │       │                  ├ [17]: https://linux.oracle.com/errata/ELSA-2026-99691.html 
+│                       │       │                  ├ [18]: https://mail.python.org/archives/list/security-annou
 │                       │       │                  │       nce@python.org/thread/HCHE62VYTPYI6WOPJQDWUBR4CINBPS
 │                       │       │                  │       M7/ 
-│                       │       │                  ├ [15]: https://nvd.nist.gov/vuln/detail/CVE-2026-116566 
-│                       │       │                  ├ [16]: https://ubuntu.com/security/notices/USN-9851-1 
-│                       │       │                  ╰ [17]: https://www.cve.org/CVERecord?id=CVE-2026-116566 
+│                       │       │                  ├ [19]: https://nvd.nist.gov/vuln/detail/CVE-2026-116566 
+│                       │       │                  ├ [20]: https://ubuntu.com/security/notices/USN-9851-1 
+│                       │       │                  ╰ [21]: https://www.cve.org/CVERecord?id=CVE-2026-116566 
 │                       │       ├ PublishedDate   : 2026-10-29T18:17:24.667Z 
-│                       │       ╰ LastModifiedDate: 2026-10-30T18:17:23.903Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:29.837Z 
 │                       ├ [139] ╭ VulnerabilityID : CVE-2026-119170 
 │                       │       ├ PkgID           : pyc@3.14.8-r0 
 │                       │       ├ PkgName         : pyc 
@@ -13069,15 +13103,17 @@
 │                       │       ├ References       ╭ [0]: http://www.openwall.com/lists/oss-security/2026/11/06
 │                       │       │                  │      /30 
 │                       │       │                  ├ [1]: https://access.redhat.com/security/cve/CVE-2026-119170 
-│                       │       │                  ├ [2]: https://github.com/python/cpython/issues/160923 
-│                       │       │                  ├ [3]: https://github.com/python/cpython/pull/160984 
-│                       │       │                  ├ [4]: https://mail.python.org/archives/list/security-announ
+│                       │       │                  ├ [2]: https://github.com/python/cpython/commit/7d9da9208fc3
+│                       │       │                  │      dc126bebca6844dfe312afc43c34 
+│                       │       │                  ├ [3]: https://github.com/python/cpython/issues/160923 
+│                       │       │                  ├ [4]: https://github.com/python/cpython/pull/160984 
+│                       │       │                  ├ [5]: https://mail.python.org/archives/list/security-announ
 │                       │       │                  │      ce@python.org/thread/PXVTTOBPUMFJSSUXN6XCS7FC5DZOSZXK
 │                       │       │                  │      / 
-│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-119170 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-119170 
+│                       │       │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-119170 
+│                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-119170 
 │                       │       ├ PublishedDate   : 2026-11-06T15:17:12.073Z 
-│                       │       ╰ LastModifiedDate: 2026-11-07T01:17:01.81Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:30.003Z 
 │                       ├ [140] ╭ VulnerabilityID : CVE-2026-12345 
 │                       │       ├ PkgID           : pyc@3.14.8-r0 
 │                       │       ├ PkgName         : pyc 
@@ -13292,17 +13328,27 @@
 │                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I
 │                       │       │                            │           :L/A:N 
 │                       │       │                            ╰ V3Score : 4.3 
-│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-16052 
-│                       │       │                  ├ [1]: https://github.com/python/cpython/issues/161707 
-│                       │       │                  ├ [2]: https://github.com/python/cpython/pull/161711 
-│                       │       │                  ├ [3]: https://mail.python.org/archives/list/security-announ
-│                       │       │                  │      ce@python.org/thread/IZL4QUFV7PKGT2JYSU2DCBMLTWYJDGKZ
-│                       │       │                  │      / 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-16052 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9851-1 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-16052 
+│                       │       ├ References       ╭ [0] : https://access.redhat.com/security/cve/CVE-2026-16052 
+│                       │       │                  ├ [1] : https://github.com/python/cpython/commit/27026842f67
+│                       │       │                  │       74c167295f4b59972589f12ec5987 
+│                       │       │                  ├ [2] : https://github.com/python/cpython/commit/3ac2ae9ee8c
+│                       │       │                  │       6095f2731f4cb02ec37804ff976b4 
+│                       │       │                  ├ [3] : https://github.com/python/cpython/commit/48964cf2f96
+│                       │       │                  │       fa2aa047c8d010fc5da37cb03409b 
+│                       │       │                  ├ [4] : https://github.com/python/cpython/commit/b502bf03a8a
+│                       │       │                  │       d97dd4a146c77b475073f6678b5ba 
+│                       │       │                  ├ [5] : https://github.com/python/cpython/commit/f35432b2544
+│                       │       │                  │       6370486b9c058eee1f5762f02373c 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/issues/161707 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/pull/161711 
+│                       │       │                  ├ [8] : https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/IZL4QUFV7PKGT2JYSU2DCBMLTWYJDG
+│                       │       │                  │       KZ/ 
+│                       │       │                  ├ [9] : https://nvd.nist.gov/vuln/detail/CVE-2026-16052 
+│                       │       │                  ├ [10]: https://ubuntu.com/security/notices/USN-9851-1 
+│                       │       │                  ╰ [11]: https://www.cve.org/CVERecord?id=CVE-2026-16052 
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:44.237Z 
-│                       │       ╰ LastModifiedDate: 2026-11-17T17:18:06.23Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T01:18:09.603Z 
 │                       ├ [143] ╭ VulnerabilityID : CVE-2026-115559 
 │                       │       ├ PkgID           : pyc@3.14.8-r0 
 │                       │       ├ PkgName         : pyc 
@@ -13349,17 +13395,27 @@
 │                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
 │                       │       │                            │           :L/A:N 
 │                       │       │                            ╰ V3Score : 3.7 
-│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-115559 
-│                       │       │                  ├ [1]: https://github.com/python/cpython/issues/160369 
-│                       │       │                  ├ [2]: https://github.com/python/cpython/pull/160370 
-│                       │       │                  ├ [3]: https://mail.python.org/archives/list/security-announ
-│                       │       │                  │      ce@python.org/thread/LVAGFOFG26QVXEM6VXXPRMMOZBHM4CVB
-│                       │       │                  │      / 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-115559 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9851-1 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-115559 
+│                       │       ├ References       ╭ [0] : https://access.redhat.com/security/cve/CVE-2026-115559 
+│                       │       │                  ├ [1] : https://github.com/python/cpython/commit/2f0e294d85c
+│                       │       │                  │       905691e360586ebd1d1f7e7a1f5df 
+│                       │       │                  ├ [2] : https://github.com/python/cpython/commit/712ab1d4abe
+│                       │       │                  │       fde5a925d517a31453e1054cf325c 
+│                       │       │                  ├ [3] : https://github.com/python/cpython/commit/71d4d3c4ae8
+│                       │       │                  │       de31da9e6373ae9fe4c7a7e02f113 
+│                       │       │                  ├ [4] : https://github.com/python/cpython/commit/823087b4f5d
+│                       │       │                  │       f6f6e6bf70bfd231fb5c5ecfc40b7 
+│                       │       │                  ├ [5] : https://github.com/python/cpython/commit/ffe57287359
+│                       │       │                  │       5c6d12c9d96a6a0b0363f497432c4 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/issues/160369 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/pull/160370 
+│                       │       │                  ├ [8] : https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/LVAGFOFG26QVXEM6VXXPRMMOZBHM4C
+│                       │       │                  │       VB/ 
+│                       │       │                  ├ [9] : https://nvd.nist.gov/vuln/detail/CVE-2026-115559 
+│                       │       │                  ├ [10]: https://ubuntu.com/security/notices/USN-9851-1 
+│                       │       │                  ╰ [11]: https://www.cve.org/CVERecord?id=CVE-2026-115559 
 │                       │       ├ PublishedDate   : 2026-11-10T19:19:11.053Z 
-│                       │       ╰ LastModifiedDate: 2026-11-16T19:17:26.107Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:29.277Z 
 │                       ├ [144] ╭ VulnerabilityID : CVE-2026-107784 
 │                       │       ├ PkgID           : python3@3.14.8-r0 
 │                       │       ├ PkgName         : python3 
@@ -13401,18 +13457,28 @@
 │                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
 │                       │       │                            │           :L/A:N 
 │                       │       │                            ╰ V3Score : 5.3 
-│                       │       ├ References       ╭ [0]: http://www.openwall.com/lists/oss-security/2026/11/23
-│                       │       │                  │      /18 
-│                       │       │                  ├ [1]: https://access.redhat.com/security/cve/CVE-2026-107784 
-│                       │       │                  ├ [2]: https://github.com/python/cpython/issues/161323 
-│                       │       │                  ├ [3]: https://github.com/python/cpython/pull/161334 
-│                       │       │                  ├ [4]: https://mail.python.org/archives/list/security-announ
-│                       │       │                  │      ce@python.org/thread/ANUOLPP6MFFJ45RT6XG2BRGZPFHMGDAS
-│                       │       │                  │      / 
-│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-107784 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-107784 
+│                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/11/2
+│                       │       │                  │       3/18 
+│                       │       │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-107784 
+│                       │       │                  ├ [2] : https://github.com/python/cpython/commit/0f15713e237
+│                       │       │                  │       d478862c0e948882fba8defd9ca4b 
+│                       │       │                  ├ [3] : https://github.com/python/cpython/commit/2e13a44b2dd
+│                       │       │                  │       5e0b49b68b7c5afc6754c2c1348d7 
+│                       │       │                  ├ [4] : https://github.com/python/cpython/commit/6ac089b3fd4
+│                       │       │                  │       2a599872a0291bb18900dc503495b 
+│                       │       │                  ├ [5] : https://github.com/python/cpython/commit/6fea59a043a
+│                       │       │                  │       6467bfccc15f1c4c71c26aefd0a23 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/commit/e4c751ba63d
+│                       │       │                  │       41660332db162ff7836e933631858 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/issues/161323 
+│                       │       │                  ├ [8] : https://github.com/python/cpython/pull/161334 
+│                       │       │                  ├ [9] : https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/ANUOLPP6MFFJ45RT6XG2BRGZPFHMGD
+│                       │       │                  │       AS/ 
+│                       │       │                  ├ [10]: https://nvd.nist.gov/vuln/detail/CVE-2026-107784 
+│                       │       │                  ╰ [11]: https://www.cve.org/CVERecord?id=CVE-2026-107784 
 │                       │       ├ PublishedDate   : 2026-11-23T16:17:25.513Z 
-│                       │       ╰ LastModifiedDate: 2026-11-24T16:17:53.107Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:25.07Z 
 │                       ├ [145] ╭ VulnerabilityID : CVE-2026-114583 
 │                       │       ├ PkgID           : python3@3.14.8-r0 
 │                       │       ├ PkgName         : python3 
@@ -13517,7 +13583,7 @@
 │                       │       │                  ├ [37]: https://ubuntu.com/security/notices/USN-9851-1 
 │                       │       │                  ╰ [38]: https://www.cve.org/CVERecord?id=CVE-2026-114583 
 │                       │       ├ PublishedDate   : 2026-10-22T21:17:16.543Z 
-│                       │       ╰ LastModifiedDate: 2026-11-02T13:17:35.597Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:28.837Z 
 │                       ├ [146] ╭ VulnerabilityID : CVE-2026-115557 
 │                       │       ├ PkgID           : python3@3.14.8-r0 
 │                       │       ├ PkgName         : python3 
@@ -13614,7 +13680,7 @@
 │                       │       │                  ├ [32]: https://ubuntu.com/security/notices/USN-9531-1 
 │                       │       │                  ╰ [33]: https://www.cve.org/CVERecord?id=CVE-2026-115557 
 │                       │       ├ PublishedDate   : 2026-10-24T15:17:33.6Z 
-│                       │       ╰ LastModifiedDate: 2026-11-02T15:17:15Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:29.05Z 
 │                       ├ [147] ╭ VulnerabilityID : CVE-2026-115791 
 │                       │       ├ PkgID           : python3@3.14.8-r0 
 │                       │       ├ PkgName         : python3 
@@ -13664,18 +13730,28 @@
 │                       │       ├ CVSS             ─ bitnami ╭ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:A/VC:
 │                       │       │                            │            H/VI:H/VA:N/SC:N/SI:N/SA:N 
 │                       │       │                            ╰ V40Score : 5.3 
-│                       │       ├ References       ╭ [0]: http://www.openwall.com/lists/oss-security/2026/11/10
-│                       │       │                  │      /30 
-│                       │       │                  ├ [1]: https://github.com/python/cpython/issues/161705 
-│                       │       │                  ├ [2]: https://github.com/python/cpython/pull/161706 
-│                       │       │                  ├ [3]: https://mail.python.org/archives/list/security-announ
-│                       │       │                  │      ce@python.org/thread/ZKKA4Q7B35JEHSDIJNZ6TYKRDQJUHDAG
-│                       │       │                  │      / 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-115791 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9851-1 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-115791 
+│                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/11/1
+│                       │       │                  │       0/30 
+│                       │       │                  ├ [1] : https://github.com/python/cpython/commit/57d1e4ca9b2
+│                       │       │                  │       dcc2966a4e07dec21444c63f9f125 
+│                       │       │                  ├ [2] : https://github.com/python/cpython/commit/673607ef536
+│                       │       │                  │       2c62144fb7c3a78cf6d66dffd5bfb 
+│                       │       │                  ├ [3] : https://github.com/python/cpython/commit/8aa5d657e4d
+│                       │       │                  │       3f1a4cca5ff6c976e2e868e0a9056 
+│                       │       │                  ├ [4] : https://github.com/python/cpython/commit/cf8df7df7f0
+│                       │       │                  │       fe282d98828878547034230dd0c81 
+│                       │       │                  ├ [5] : https://github.com/python/cpython/commit/e891a911798
+│                       │       │                  │       5888df3e5d48145cf07ddda098335 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/issues/161705 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/pull/161706 
+│                       │       │                  ├ [8] : https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/ZKKA4Q7B35JEHSDIJNZ6TYKRDQJUHD
+│                       │       │                  │       AG/ 
+│                       │       │                  ├ [9] : https://nvd.nist.gov/vuln/detail/CVE-2026-115791 
+│                       │       │                  ├ [10]: https://ubuntu.com/security/notices/USN-9851-1 
+│                       │       │                  ╰ [11]: https://www.cve.org/CVERecord?id=CVE-2026-115791 
 │                       │       ├ PublishedDate   : 2026-11-10T17:17:22.853Z 
-│                       │       ╰ LastModifiedDate: 2026-11-11T05:19:25.817Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:29.47Z 
 │                       ├ [148] ╭ VulnerabilityID : CVE-2026-116566 
 │                       │       ├ PkgID           : python3@3.14.8-r0 
 │                       │       ├ PkgName         : python3 
@@ -13729,18 +13805,26 @@
 │                       │       │                  ├ [8] : https://errata.rockylinux.org/RLSA-2026:104736 
 │                       │       │                  ├ [9] : https://github.com/python/cpython/commit/131a3a66c5f
 │                       │       │                  │       400b588f9fd2732a5ed4e89623ee3 
-│                       │       │                  ├ [10]: https://github.com/python/cpython/issues/160898 
-│                       │       │                  ├ [11]: https://github.com/python/cpython/pull/160899 
-│                       │       │                  ├ [12]: https://linux.oracle.com/cve/CVE-2026-116566.html 
-│                       │       │                  ├ [13]: https://linux.oracle.com/errata/ELSA-2026-99691.html 
-│                       │       │                  ├ [14]: https://mail.python.org/archives/list/security-annou
+│                       │       │                  ├ [10]: https://github.com/python/cpython/commit/71a0b044789
+│                       │       │                  │       efe2583ff9b9e3d28528e9dd20f7f 
+│                       │       │                  ├ [11]: https://github.com/python/cpython/commit/85736acae75
+│                       │       │                  │       467a6ec565f6b609147e8ae8655fc 
+│                       │       │                  ├ [12]: https://github.com/python/cpython/commit/ce7576dd2e9
+│                       │       │                  │       2016a16a4b3dd7be06b6131a67524 
+│                       │       │                  ├ [13]: https://github.com/python/cpython/commit/e79b33bf342
+│                       │       │                  │       7390b8b1532463d18001a08f23c39 
+│                       │       │                  ├ [14]: https://github.com/python/cpython/issues/160898 
+│                       │       │                  ├ [15]: https://github.com/python/cpython/pull/160899 
+│                       │       │                  ├ [16]: https://linux.oracle.com/cve/CVE-2026-116566.html 
+│                       │       │                  ├ [17]: https://linux.oracle.com/errata/ELSA-2026-99691.html 
+│                       │       │                  ├ [18]: https://mail.python.org/archives/list/security-annou
 │                       │       │                  │       nce@python.org/thread/HCHE62VYTPYI6WOPJQDWUBR4CINBPS
 │                       │       │                  │       M7/ 
-│                       │       │                  ├ [15]: https://nvd.nist.gov/vuln/detail/CVE-2026-116566 
-│                       │       │                  ├ [16]: https://ubuntu.com/security/notices/USN-9851-1 
-│                       │       │                  ╰ [17]: https://www.cve.org/CVERecord?id=CVE-2026-116566 
+│                       │       │                  ├ [19]: https://nvd.nist.gov/vuln/detail/CVE-2026-116566 
+│                       │       │                  ├ [20]: https://ubuntu.com/security/notices/USN-9851-1 
+│                       │       │                  ╰ [21]: https://www.cve.org/CVERecord?id=CVE-2026-116566 
 │                       │       ├ PublishedDate   : 2026-10-29T18:17:24.667Z 
-│                       │       ╰ LastModifiedDate: 2026-10-30T18:17:23.903Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:29.837Z 
 │                       ├ [149] ╭ VulnerabilityID : CVE-2026-119170 
 │                       │       ├ PkgID           : python3@3.14.8-r0 
 │                       │       ├ PkgName         : python3 
@@ -13781,15 +13865,17 @@
 │                       │       ├ References       ╭ [0]: http://www.openwall.com/lists/oss-security/2026/11/06
 │                       │       │                  │      /30 
 │                       │       │                  ├ [1]: https://access.redhat.com/security/cve/CVE-2026-119170 
-│                       │       │                  ├ [2]: https://github.com/python/cpython/issues/160923 
-│                       │       │                  ├ [3]: https://github.com/python/cpython/pull/160984 
-│                       │       │                  ├ [4]: https://mail.python.org/archives/list/security-announ
+│                       │       │                  ├ [2]: https://github.com/python/cpython/commit/7d9da9208fc3
+│                       │       │                  │      dc126bebca6844dfe312afc43c34 
+│                       │       │                  ├ [3]: https://github.com/python/cpython/issues/160923 
+│                       │       │                  ├ [4]: https://github.com/python/cpython/pull/160984 
+│                       │       │                  ├ [5]: https://mail.python.org/archives/list/security-announ
 │                       │       │                  │      ce@python.org/thread/PXVTTOBPUMFJSSUXN6XCS7FC5DZOSZXK
 │                       │       │                  │      / 
-│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-119170 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-119170 
+│                       │       │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-119170 
+│                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-119170 
 │                       │       ├ PublishedDate   : 2026-11-06T15:17:12.073Z 
-│                       │       ╰ LastModifiedDate: 2026-11-07T01:17:01.81Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:30.003Z 
 │                       ├ [150] ╭ VulnerabilityID : CVE-2026-12345 
 │                       │       ├ PkgID           : python3@3.14.8-r0 
 │                       │       ├ PkgName         : python3 
@@ -14004,17 +14090,27 @@
 │                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I
 │                       │       │                            │           :L/A:N 
 │                       │       │                            ╰ V3Score : 4.3 
-│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-16052 
-│                       │       │                  ├ [1]: https://github.com/python/cpython/issues/161707 
-│                       │       │                  ├ [2]: https://github.com/python/cpython/pull/161711 
-│                       │       │                  ├ [3]: https://mail.python.org/archives/list/security-announ
-│                       │       │                  │      ce@python.org/thread/IZL4QUFV7PKGT2JYSU2DCBMLTWYJDGKZ
-│                       │       │                  │      / 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-16052 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9851-1 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-16052 
+│                       │       ├ References       ╭ [0] : https://access.redhat.com/security/cve/CVE-2026-16052 
+│                       │       │                  ├ [1] : https://github.com/python/cpython/commit/27026842f67
+│                       │       │                  │       74c167295f4b59972589f12ec5987 
+│                       │       │                  ├ [2] : https://github.com/python/cpython/commit/3ac2ae9ee8c
+│                       │       │                  │       6095f2731f4cb02ec37804ff976b4 
+│                       │       │                  ├ [3] : https://github.com/python/cpython/commit/48964cf2f96
+│                       │       │                  │       fa2aa047c8d010fc5da37cb03409b 
+│                       │       │                  ├ [4] : https://github.com/python/cpython/commit/b502bf03a8a
+│                       │       │                  │       d97dd4a146c77b475073f6678b5ba 
+│                       │       │                  ├ [5] : https://github.com/python/cpython/commit/f35432b2544
+│                       │       │                  │       6370486b9c058eee1f5762f02373c 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/issues/161707 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/pull/161711 
+│                       │       │                  ├ [8] : https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/IZL4QUFV7PKGT2JYSU2DCBMLTWYJDG
+│                       │       │                  │       KZ/ 
+│                       │       │                  ├ [9] : https://nvd.nist.gov/vuln/detail/CVE-2026-16052 
+│                       │       │                  ├ [10]: https://ubuntu.com/security/notices/USN-9851-1 
+│                       │       │                  ╰ [11]: https://www.cve.org/CVERecord?id=CVE-2026-16052 
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:44.237Z 
-│                       │       ╰ LastModifiedDate: 2026-11-17T17:18:06.23Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T01:18:09.603Z 
 │                       ├ [153] ╭ VulnerabilityID : CVE-2026-115559 
 │                       │       ├ PkgID           : python3@3.14.8-r0 
 │                       │       ├ PkgName         : python3 
@@ -14061,17 +14157,27 @@
 │                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
 │                       │       │                            │           :L/A:N 
 │                       │       │                            ╰ V3Score : 3.7 
-│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-115559 
-│                       │       │                  ├ [1]: https://github.com/python/cpython/issues/160369 
-│                       │       │                  ├ [2]: https://github.com/python/cpython/pull/160370 
-│                       │       │                  ├ [3]: https://mail.python.org/archives/list/security-announ
-│                       │       │                  │      ce@python.org/thread/LVAGFOFG26QVXEM6VXXPRMMOZBHM4CVB
-│                       │       │                  │      / 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-115559 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9851-1 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-115559 
+│                       │       ├ References       ╭ [0] : https://access.redhat.com/security/cve/CVE-2026-115559 
+│                       │       │                  ├ [1] : https://github.com/python/cpython/commit/2f0e294d85c
+│                       │       │                  │       905691e360586ebd1d1f7e7a1f5df 
+│                       │       │                  ├ [2] : https://github.com/python/cpython/commit/712ab1d4abe
+│                       │       │                  │       fde5a925d517a31453e1054cf325c 
+│                       │       │                  ├ [3] : https://github.com/python/cpython/commit/71d4d3c4ae8
+│                       │       │                  │       de31da9e6373ae9fe4c7a7e02f113 
+│                       │       │                  ├ [4] : https://github.com/python/cpython/commit/823087b4f5d
+│                       │       │                  │       f6f6e6bf70bfd231fb5c5ecfc40b7 
+│                       │       │                  ├ [5] : https://github.com/python/cpython/commit/ffe57287359
+│                       │       │                  │       5c6d12c9d96a6a0b0363f497432c4 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/issues/160369 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/pull/160370 
+│                       │       │                  ├ [8] : https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/LVAGFOFG26QVXEM6VXXPRMMOZBHM4C
+│                       │       │                  │       VB/ 
+│                       │       │                  ├ [9] : https://nvd.nist.gov/vuln/detail/CVE-2026-115559 
+│                       │       │                  ├ [10]: https://ubuntu.com/security/notices/USN-9851-1 
+│                       │       │                  ╰ [11]: https://www.cve.org/CVERecord?id=CVE-2026-115559 
 │                       │       ├ PublishedDate   : 2026-11-10T19:19:11.053Z 
-│                       │       ╰ LastModifiedDate: 2026-11-16T19:17:26.107Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:29.277Z 
 │                       ├ [154] ╭ VulnerabilityID : CVE-2026-107784 
 │                       │       ├ PkgID           : python3-pyc@3.14.8-r0 
 │                       │       ├ PkgName         : python3-pyc 
@@ -14113,18 +14219,28 @@
 │                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
 │                       │       │                            │           :L/A:N 
 │                       │       │                            ╰ V3Score : 5.3 
-│                       │       ├ References       ╭ [0]: http://www.openwall.com/lists/oss-security/2026/11/23
-│                       │       │                  │      /18 
-│                       │       │                  ├ [1]: https://access.redhat.com/security/cve/CVE-2026-107784 
-│                       │       │                  ├ [2]: https://github.com/python/cpython/issues/161323 
-│                       │       │                  ├ [3]: https://github.com/python/cpython/pull/161334 
-│                       │       │                  ├ [4]: https://mail.python.org/archives/list/security-announ
-│                       │       │                  │      ce@python.org/thread/ANUOLPP6MFFJ45RT6XG2BRGZPFHMGDAS
-│                       │       │                  │      / 
-│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-107784 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-107784 
+│                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/11/2
+│                       │       │                  │       3/18 
+│                       │       │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-107784 
+│                       │       │                  ├ [2] : https://github.com/python/cpython/commit/0f15713e237
+│                       │       │                  │       d478862c0e948882fba8defd9ca4b 
+│                       │       │                  ├ [3] : https://github.com/python/cpython/commit/2e13a44b2dd
+│                       │       │                  │       5e0b49b68b7c5afc6754c2c1348d7 
+│                       │       │                  ├ [4] : https://github.com/python/cpython/commit/6ac089b3fd4
+│                       │       │                  │       2a599872a0291bb18900dc503495b 
+│                       │       │                  ├ [5] : https://github.com/python/cpython/commit/6fea59a043a
+│                       │       │                  │       6467bfccc15f1c4c71c26aefd0a23 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/commit/e4c751ba63d
+│                       │       │                  │       41660332db162ff7836e933631858 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/issues/161323 
+│                       │       │                  ├ [8] : https://github.com/python/cpython/pull/161334 
+│                       │       │                  ├ [9] : https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/ANUOLPP6MFFJ45RT6XG2BRGZPFHMGD
+│                       │       │                  │       AS/ 
+│                       │       │                  ├ [10]: https://nvd.nist.gov/vuln/detail/CVE-2026-107784 
+│                       │       │                  ╰ [11]: https://www.cve.org/CVERecord?id=CVE-2026-107784 
 │                       │       ├ PublishedDate   : 2026-11-23T16:17:25.513Z 
-│                       │       ╰ LastModifiedDate: 2026-11-24T16:17:53.107Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:25.07Z 
 │                       ├ [155] ╭ VulnerabilityID : CVE-2026-114583 
 │                       │       ├ PkgID           : python3-pyc@3.14.8-r0 
 │                       │       ├ PkgName         : python3-pyc 
@@ -14229,7 +14345,7 @@
 │                       │       │                  ├ [37]: https://ubuntu.com/security/notices/USN-9851-1 
 │                       │       │                  ╰ [38]: https://www.cve.org/CVERecord?id=CVE-2026-114583 
 │                       │       ├ PublishedDate   : 2026-10-22T21:17:16.543Z 
-│                       │       ╰ LastModifiedDate: 2026-11-02T13:17:35.597Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:28.837Z 
 │                       ├ [156] ╭ VulnerabilityID : CVE-2026-115557 
 │                       │       ├ PkgID           : python3-pyc@3.14.8-r0 
 │                       │       ├ PkgName         : python3-pyc 
@@ -14326,7 +14442,7 @@
 │                       │       │                  ├ [32]: https://ubuntu.com/security/notices/USN-9531-1 
 │                       │       │                  ╰ [33]: https://www.cve.org/CVERecord?id=CVE-2026-115557 
 │                       │       ├ PublishedDate   : 2026-10-24T15:17:33.6Z 
-│                       │       ╰ LastModifiedDate: 2026-11-02T15:17:15Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:29.05Z 
 │                       ├ [157] ╭ VulnerabilityID : CVE-2026-115791 
 │                       │       ├ PkgID           : python3-pyc@3.14.8-r0 
 │                       │       ├ PkgName         : python3-pyc 
@@ -14376,18 +14492,28 @@
 │                       │       ├ CVSS             ─ bitnami ╭ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:A/VC:
 │                       │       │                            │            H/VI:H/VA:N/SC:N/SI:N/SA:N 
 │                       │       │                            ╰ V40Score : 5.3 
-│                       │       ├ References       ╭ [0]: http://www.openwall.com/lists/oss-security/2026/11/10
-│                       │       │                  │      /30 
-│                       │       │                  ├ [1]: https://github.com/python/cpython/issues/161705 
-│                       │       │                  ├ [2]: https://github.com/python/cpython/pull/161706 
-│                       │       │                  ├ [3]: https://mail.python.org/archives/list/security-announ
-│                       │       │                  │      ce@python.org/thread/ZKKA4Q7B35JEHSDIJNZ6TYKRDQJUHDAG
-│                       │       │                  │      / 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-115791 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9851-1 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-115791 
+│                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/11/1
+│                       │       │                  │       0/30 
+│                       │       │                  ├ [1] : https://github.com/python/cpython/commit/57d1e4ca9b2
+│                       │       │                  │       dcc2966a4e07dec21444c63f9f125 
+│                       │       │                  ├ [2] : https://github.com/python/cpython/commit/673607ef536
+│                       │       │                  │       2c62144fb7c3a78cf6d66dffd5bfb 
+│                       │       │                  ├ [3] : https://github.com/python/cpython/commit/8aa5d657e4d
+│                       │       │                  │       3f1a4cca5ff6c976e2e868e0a9056 
+│                       │       │                  ├ [4] : https://github.com/python/cpython/commit/cf8df7df7f0
+│                       │       │                  │       fe282d98828878547034230dd0c81 
+│                       │       │                  ├ [5] : https://github.com/python/cpython/commit/e891a911798
+│                       │       │                  │       5888df3e5d48145cf07ddda098335 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/issues/161705 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/pull/161706 
+│                       │       │                  ├ [8] : https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/ZKKA4Q7B35JEHSDIJNZ6TYKRDQJUHD
+│                       │       │                  │       AG/ 
+│                       │       │                  ├ [9] : https://nvd.nist.gov/vuln/detail/CVE-2026-115791 
+│                       │       │                  ├ [10]: https://ubuntu.com/security/notices/USN-9851-1 
+│                       │       │                  ╰ [11]: https://www.cve.org/CVERecord?id=CVE-2026-115791 
 │                       │       ├ PublishedDate   : 2026-11-10T17:17:22.853Z 
-│                       │       ╰ LastModifiedDate: 2026-11-11T05:19:25.817Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:29.47Z 
 │                       ├ [158] ╭ VulnerabilityID : CVE-2026-116566 
 │                       │       ├ PkgID           : python3-pyc@3.14.8-r0 
 │                       │       ├ PkgName         : python3-pyc 
@@ -14441,18 +14567,26 @@
 │                       │       │                  ├ [8] : https://errata.rockylinux.org/RLSA-2026:104736 
 │                       │       │                  ├ [9] : https://github.com/python/cpython/commit/131a3a66c5f
 │                       │       │                  │       400b588f9fd2732a5ed4e89623ee3 
-│                       │       │                  ├ [10]: https://github.com/python/cpython/issues/160898 
-│                       │       │                  ├ [11]: https://github.com/python/cpython/pull/160899 
-│                       │       │                  ├ [12]: https://linux.oracle.com/cve/CVE-2026-116566.html 
-│                       │       │                  ├ [13]: https://linux.oracle.com/errata/ELSA-2026-99691.html 
-│                       │       │                  ├ [14]: https://mail.python.org/archives/list/security-annou
+│                       │       │                  ├ [10]: https://github.com/python/cpython/commit/71a0b044789
+│                       │       │                  │       efe2583ff9b9e3d28528e9dd20f7f 
+│                       │       │                  ├ [11]: https://github.com/python/cpython/commit/85736acae75
+│                       │       │                  │       467a6ec565f6b609147e8ae8655fc 
+│                       │       │                  ├ [12]: https://github.com/python/cpython/commit/ce7576dd2e9
+│                       │       │                  │       2016a16a4b3dd7be06b6131a67524 
+│                       │       │                  ├ [13]: https://github.com/python/cpython/commit/e79b33bf342
+│                       │       │                  │       7390b8b1532463d18001a08f23c39 
+│                       │       │                  ├ [14]: https://github.com/python/cpython/issues/160898 
+│                       │       │                  ├ [15]: https://github.com/python/cpython/pull/160899 
+│                       │       │                  ├ [16]: https://linux.oracle.com/cve/CVE-2026-116566.html 
+│                       │       │                  ├ [17]: https://linux.oracle.com/errata/ELSA-2026-99691.html 
+│                       │       │                  ├ [18]: https://mail.python.org/archives/list/security-annou
 │                       │       │                  │       nce@python.org/thread/HCHE62VYTPYI6WOPJQDWUBR4CINBPS
 │                       │       │                  │       M7/ 
-│                       │       │                  ├ [15]: https://nvd.nist.gov/vuln/detail/CVE-2026-116566 
-│                       │       │                  ├ [16]: https://ubuntu.com/security/notices/USN-9851-1 
-│                       │       │                  ╰ [17]: https://www.cve.org/CVERecord?id=CVE-2026-116566 
+│                       │       │                  ├ [19]: https://nvd.nist.gov/vuln/detail/CVE-2026-116566 
+│                       │       │                  ├ [20]: https://ubuntu.com/security/notices/USN-9851-1 
+│                       │       │                  ╰ [21]: https://www.cve.org/CVERecord?id=CVE-2026-116566 
 │                       │       ├ PublishedDate   : 2026-10-29T18:17:24.667Z 
-│                       │       ╰ LastModifiedDate: 2026-10-30T18:17:23.903Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:29.837Z 
 │                       ├ [159] ╭ VulnerabilityID : CVE-2026-119170 
 │                       │       ├ PkgID           : python3-pyc@3.14.8-r0 
 │                       │       ├ PkgName         : python3-pyc 
@@ -14493,15 +14627,17 @@
 │                       │       ├ References       ╭ [0]: http://www.openwall.com/lists/oss-security/2026/11/06
 │                       │       │                  │      /30 
 │                       │       │                  ├ [1]: https://access.redhat.com/security/cve/CVE-2026-119170 
-│                       │       │                  ├ [2]: https://github.com/python/cpython/issues/160923 
-│                       │       │                  ├ [3]: https://github.com/python/cpython/pull/160984 
-│                       │       │                  ├ [4]: https://mail.python.org/archives/list/security-announ
+│                       │       │                  ├ [2]: https://github.com/python/cpython/commit/7d9da9208fc3
+│                       │       │                  │      dc126bebca6844dfe312afc43c34 
+│                       │       │                  ├ [3]: https://github.com/python/cpython/issues/160923 
+│                       │       │                  ├ [4]: https://github.com/python/cpython/pull/160984 
+│                       │       │                  ├ [5]: https://mail.python.org/archives/list/security-announ
 │                       │       │                  │      ce@python.org/thread/PXVTTOBPUMFJSSUXN6XCS7FC5DZOSZXK
 │                       │       │                  │      / 
-│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-119170 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-119170 
+│                       │       │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-119170 
+│                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-119170 
 │                       │       ├ PublishedDate   : 2026-11-06T15:17:12.073Z 
-│                       │       ╰ LastModifiedDate: 2026-11-07T01:17:01.81Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:30.003Z 
 │                       ├ [160] ╭ VulnerabilityID : CVE-2026-12345 
 │                       │       ├ PkgID           : python3-pyc@3.14.8-r0 
 │                       │       ├ PkgName         : python3-pyc 
@@ -14716,17 +14852,27 @@
 │                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I
 │                       │       │                            │           :L/A:N 
 │                       │       │                            ╰ V3Score : 4.3 
-│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-16052 
-│                       │       │                  ├ [1]: https://github.com/python/cpython/issues/161707 
-│                       │       │                  ├ [2]: https://github.com/python/cpython/pull/161711 
-│                       │       │                  ├ [3]: https://mail.python.org/archives/list/security-announ
-│                       │       │                  │      ce@python.org/thread/IZL4QUFV7PKGT2JYSU2DCBMLTWYJDGKZ
-│                       │       │                  │      / 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-16052 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9851-1 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-16052 
+│                       │       ├ References       ╭ [0] : https://access.redhat.com/security/cve/CVE-2026-16052 
+│                       │       │                  ├ [1] : https://github.com/python/cpython/commit/27026842f67
+│                       │       │                  │       74c167295f4b59972589f12ec5987 
+│                       │       │                  ├ [2] : https://github.com/python/cpython/commit/3ac2ae9ee8c
+│                       │       │                  │       6095f2731f4cb02ec37804ff976b4 
+│                       │       │                  ├ [3] : https://github.com/python/cpython/commit/48964cf2f96
+│                       │       │                  │       fa2aa047c8d010fc5da37cb03409b 
+│                       │       │                  ├ [4] : https://github.com/python/cpython/commit/b502bf03a8a
+│                       │       │                  │       d97dd4a146c77b475073f6678b5ba 
+│                       │       │                  ├ [5] : https://github.com/python/cpython/commit/f35432b2544
+│                       │       │                  │       6370486b9c058eee1f5762f02373c 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/issues/161707 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/pull/161711 
+│                       │       │                  ├ [8] : https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/IZL4QUFV7PKGT2JYSU2DCBMLTWYJDG
+│                       │       │                  │       KZ/ 
+│                       │       │                  ├ [9] : https://nvd.nist.gov/vuln/detail/CVE-2026-16052 
+│                       │       │                  ├ [10]: https://ubuntu.com/security/notices/USN-9851-1 
+│                       │       │                  ╰ [11]: https://www.cve.org/CVERecord?id=CVE-2026-16052 
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:44.237Z 
-│                       │       ╰ LastModifiedDate: 2026-11-17T17:18:06.23Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T01:18:09.603Z 
 │                       ├ [163] ╭ VulnerabilityID : CVE-2026-115559 
 │                       │       ├ PkgID           : python3-pyc@3.14.8-r0 
 │                       │       ├ PkgName         : python3-pyc 
@@ -14773,17 +14919,27 @@
 │                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
 │                       │       │                            │           :L/A:N 
 │                       │       │                            ╰ V3Score : 3.7 
-│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-115559 
-│                       │       │                  ├ [1]: https://github.com/python/cpython/issues/160369 
-│                       │       │                  ├ [2]: https://github.com/python/cpython/pull/160370 
-│                       │       │                  ├ [3]: https://mail.python.org/archives/list/security-announ
-│                       │       │                  │      ce@python.org/thread/LVAGFOFG26QVXEM6VXXPRMMOZBHM4CVB
-│                       │       │                  │      / 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-115559 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9851-1 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-115559 
+│                       │       ├ References       ╭ [0] : https://access.redhat.com/security/cve/CVE-2026-115559 
+│                       │       │                  ├ [1] : https://github.com/python/cpython/commit/2f0e294d85c
+│                       │       │                  │       905691e360586ebd1d1f7e7a1f5df 
+│                       │       │                  ├ [2] : https://github.com/python/cpython/commit/712ab1d4abe
+│                       │       │                  │       fde5a925d517a31453e1054cf325c 
+│                       │       │                  ├ [3] : https://github.com/python/cpython/commit/71d4d3c4ae8
+│                       │       │                  │       de31da9e6373ae9fe4c7a7e02f113 
+│                       │       │                  ├ [4] : https://github.com/python/cpython/commit/823087b4f5d
+│                       │       │                  │       f6f6e6bf70bfd231fb5c5ecfc40b7 
+│                       │       │                  ├ [5] : https://github.com/python/cpython/commit/ffe57287359
+│                       │       │                  │       5c6d12c9d96a6a0b0363f497432c4 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/issues/160369 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/pull/160370 
+│                       │       │                  ├ [8] : https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/LVAGFOFG26QVXEM6VXXPRMMOZBHM4C
+│                       │       │                  │       VB/ 
+│                       │       │                  ├ [9] : https://nvd.nist.gov/vuln/detail/CVE-2026-115559 
+│                       │       │                  ├ [10]: https://ubuntu.com/security/notices/USN-9851-1 
+│                       │       │                  ╰ [11]: https://www.cve.org/CVERecord?id=CVE-2026-115559 
 │                       │       ├ PublishedDate   : 2026-11-10T19:19:11.053Z 
-│                       │       ╰ LastModifiedDate: 2026-11-16T19:17:26.107Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:29.277Z 
 │                       ├ [164] ╭ VulnerabilityID : CVE-2026-107784 
 │                       │       ├ PkgID           : python3-pycache-pyc0@3.14.8-r0 
 │                       │       ├ PkgName         : python3-pycache-pyc0 
@@ -14825,18 +14981,28 @@
 │                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I
 │                       │       │                            │           :L/A:N 
 │                       │       │                            ╰ V3Score : 5.3 
-│                       │       ├ References       ╭ [0]: http://www.openwall.com/lists/oss-security/2026/11/23
-│                       │       │                  │      /18 
-│                       │       │                  ├ [1]: https://access.redhat.com/security/cve/CVE-2026-107784 
-│                       │       │                  ├ [2]: https://github.com/python/cpython/issues/161323 
-│                       │       │                  ├ [3]: https://github.com/python/cpython/pull/161334 
-│                       │       │                  ├ [4]: https://mail.python.org/archives/list/security-announ
-│                       │       │                  │      ce@python.org/thread/ANUOLPP6MFFJ45RT6XG2BRGZPFHMGDAS
-│                       │       │                  │      / 
-│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-107784 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-107784 
+│                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/11/2
+│                       │       │                  │       3/18 
+│                       │       │                  ├ [1] : https://access.redhat.com/security/cve/CVE-2026-107784 
+│                       │       │                  ├ [2] : https://github.com/python/cpython/commit/0f15713e237
+│                       │       │                  │       d478862c0e948882fba8defd9ca4b 
+│                       │       │                  ├ [3] : https://github.com/python/cpython/commit/2e13a44b2dd
+│                       │       │                  │       5e0b49b68b7c5afc6754c2c1348d7 
+│                       │       │                  ├ [4] : https://github.com/python/cpython/commit/6ac089b3fd4
+│                       │       │                  │       2a599872a0291bb18900dc503495b 
+│                       │       │                  ├ [5] : https://github.com/python/cpython/commit/6fea59a043a
+│                       │       │                  │       6467bfccc15f1c4c71c26aefd0a23 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/commit/e4c751ba63d
+│                       │       │                  │       41660332db162ff7836e933631858 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/issues/161323 
+│                       │       │                  ├ [8] : https://github.com/python/cpython/pull/161334 
+│                       │       │                  ├ [9] : https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/ANUOLPP6MFFJ45RT6XG2BRGZPFHMGD
+│                       │       │                  │       AS/ 
+│                       │       │                  ├ [10]: https://nvd.nist.gov/vuln/detail/CVE-2026-107784 
+│                       │       │                  ╰ [11]: https://www.cve.org/CVERecord?id=CVE-2026-107784 
 │                       │       ├ PublishedDate   : 2026-11-23T16:17:25.513Z 
-│                       │       ╰ LastModifiedDate: 2026-11-24T16:17:53.107Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:25.07Z 
 │                       ├ [165] ╭ VulnerabilityID : CVE-2026-114583 
 │                       │       ├ PkgID           : python3-pycache-pyc0@3.14.8-r0 
 │                       │       ├ PkgName         : python3-pycache-pyc0 
@@ -14941,7 +15107,7 @@
 │                       │       │                  ├ [37]: https://ubuntu.com/security/notices/USN-9851-1 
 │                       │       │                  ╰ [38]: https://www.cve.org/CVERecord?id=CVE-2026-114583 
 │                       │       ├ PublishedDate   : 2026-10-22T21:17:16.543Z 
-│                       │       ╰ LastModifiedDate: 2026-11-02T13:17:35.597Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:28.837Z 
 │                       ├ [166] ╭ VulnerabilityID : CVE-2026-115557 
 │                       │       ├ PkgID           : python3-pycache-pyc0@3.14.8-r0 
 │                       │       ├ PkgName         : python3-pycache-pyc0 
@@ -15038,7 +15204,7 @@
 │                       │       │                  ├ [32]: https://ubuntu.com/security/notices/USN-9531-1 
 │                       │       │                  ╰ [33]: https://www.cve.org/CVERecord?id=CVE-2026-115557 
 │                       │       ├ PublishedDate   : 2026-10-24T15:17:33.6Z 
-│                       │       ╰ LastModifiedDate: 2026-11-02T15:17:15Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:29.05Z 
 │                       ├ [167] ╭ VulnerabilityID : CVE-2026-115791 
 │                       │       ├ PkgID           : python3-pycache-pyc0@3.14.8-r0 
 │                       │       ├ PkgName         : python3-pycache-pyc0 
@@ -15088,18 +15254,28 @@
 │                       │       ├ CVSS             ─ bitnami ╭ V40Vector: CVSS:4.0/AV:L/AC:L/AT:P/PR:L/UI:A/VC:
 │                       │       │                            │            H/VI:H/VA:N/SC:N/SI:N/SA:N 
 │                       │       │                            ╰ V40Score : 5.3 
-│                       │       ├ References       ╭ [0]: http://www.openwall.com/lists/oss-security/2026/11/10
-│                       │       │                  │      /30 
-│                       │       │                  ├ [1]: https://github.com/python/cpython/issues/161705 
-│                       │       │                  ├ [2]: https://github.com/python/cpython/pull/161706 
-│                       │       │                  ├ [3]: https://mail.python.org/archives/list/security-announ
-│                       │       │                  │      ce@python.org/thread/ZKKA4Q7B35JEHSDIJNZ6TYKRDQJUHDAG
-│                       │       │                  │      / 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-115791 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9851-1 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-115791 
+│                       │       ├ References       ╭ [0] : http://www.openwall.com/lists/oss-security/2026/11/1
+│                       │       │                  │       0/30 
+│                       │       │                  ├ [1] : https://github.com/python/cpython/commit/57d1e4ca9b2
+│                       │       │                  │       dcc2966a4e07dec21444c63f9f125 
+│                       │       │                  ├ [2] : https://github.com/python/cpython/commit/673607ef536
+│                       │       │                  │       2c62144fb7c3a78cf6d66dffd5bfb 
+│                       │       │                  ├ [3] : https://github.com/python/cpython/commit/8aa5d657e4d
+│                       │       │                  │       3f1a4cca5ff6c976e2e868e0a9056 
+│                       │       │                  ├ [4] : https://github.com/python/cpython/commit/cf8df7df7f0
+│                       │       │                  │       fe282d98828878547034230dd0c81 
+│                       │       │                  ├ [5] : https://github.com/python/cpython/commit/e891a911798
+│                       │       │                  │       5888df3e5d48145cf07ddda098335 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/issues/161705 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/pull/161706 
+│                       │       │                  ├ [8] : https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/ZKKA4Q7B35JEHSDIJNZ6TYKRDQJUHD
+│                       │       │                  │       AG/ 
+│                       │       │                  ├ [9] : https://nvd.nist.gov/vuln/detail/CVE-2026-115791 
+│                       │       │                  ├ [10]: https://ubuntu.com/security/notices/USN-9851-1 
+│                       │       │                  ╰ [11]: https://www.cve.org/CVERecord?id=CVE-2026-115791 
 │                       │       ├ PublishedDate   : 2026-11-10T17:17:22.853Z 
-│                       │       ╰ LastModifiedDate: 2026-11-11T05:19:25.817Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:29.47Z 
 │                       ├ [168] ╭ VulnerabilityID : CVE-2026-116566 
 │                       │       ├ PkgID           : python3-pycache-pyc0@3.14.8-r0 
 │                       │       ├ PkgName         : python3-pycache-pyc0 
@@ -15153,18 +15329,26 @@
 │                       │       │                  ├ [8] : https://errata.rockylinux.org/RLSA-2026:104736 
 │                       │       │                  ├ [9] : https://github.com/python/cpython/commit/131a3a66c5f
 │                       │       │                  │       400b588f9fd2732a5ed4e89623ee3 
-│                       │       │                  ├ [10]: https://github.com/python/cpython/issues/160898 
-│                       │       │                  ├ [11]: https://github.com/python/cpython/pull/160899 
-│                       │       │                  ├ [12]: https://linux.oracle.com/cve/CVE-2026-116566.html 
-│                       │       │                  ├ [13]: https://linux.oracle.com/errata/ELSA-2026-99691.html 
-│                       │       │                  ├ [14]: https://mail.python.org/archives/list/security-annou
+│                       │       │                  ├ [10]: https://github.com/python/cpython/commit/71a0b044789
+│                       │       │                  │       efe2583ff9b9e3d28528e9dd20f7f 
+│                       │       │                  ├ [11]: https://github.com/python/cpython/commit/85736acae75
+│                       │       │                  │       467a6ec565f6b609147e8ae8655fc 
+│                       │       │                  ├ [12]: https://github.com/python/cpython/commit/ce7576dd2e9
+│                       │       │                  │       2016a16a4b3dd7be06b6131a67524 
+│                       │       │                  ├ [13]: https://github.com/python/cpython/commit/e79b33bf342
+│                       │       │                  │       7390b8b1532463d18001a08f23c39 
+│                       │       │                  ├ [14]: https://github.com/python/cpython/issues/160898 
+│                       │       │                  ├ [15]: https://github.com/python/cpython/pull/160899 
+│                       │       │                  ├ [16]: https://linux.oracle.com/cve/CVE-2026-116566.html 
+│                       │       │                  ├ [17]: https://linux.oracle.com/errata/ELSA-2026-99691.html 
+│                       │       │                  ├ [18]: https://mail.python.org/archives/list/security-annou
 │                       │       │                  │       nce@python.org/thread/HCHE62VYTPYI6WOPJQDWUBR4CINBPS
 │                       │       │                  │       M7/ 
-│                       │       │                  ├ [15]: https://nvd.nist.gov/vuln/detail/CVE-2026-116566 
-│                       │       │                  ├ [16]: https://ubuntu.com/security/notices/USN-9851-1 
-│                       │       │                  ╰ [17]: https://www.cve.org/CVERecord?id=CVE-2026-116566 
+│                       │       │                  ├ [19]: https://nvd.nist.gov/vuln/detail/CVE-2026-116566 
+│                       │       │                  ├ [20]: https://ubuntu.com/security/notices/USN-9851-1 
+│                       │       │                  ╰ [21]: https://www.cve.org/CVERecord?id=CVE-2026-116566 
 │                       │       ├ PublishedDate   : 2026-10-29T18:17:24.667Z 
-│                       │       ╰ LastModifiedDate: 2026-10-30T18:17:23.903Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:29.837Z 
 │                       ├ [169] ╭ VulnerabilityID : CVE-2026-119170 
 │                       │       ├ PkgID           : python3-pycache-pyc0@3.14.8-r0 
 │                       │       ├ PkgName         : python3-pycache-pyc0 
@@ -15205,15 +15389,17 @@
 │                       │       ├ References       ╭ [0]: http://www.openwall.com/lists/oss-security/2026/11/06
 │                       │       │                  │      /30 
 │                       │       │                  ├ [1]: https://access.redhat.com/security/cve/CVE-2026-119170 
-│                       │       │                  ├ [2]: https://github.com/python/cpython/issues/160923 
-│                       │       │                  ├ [3]: https://github.com/python/cpython/pull/160984 
-│                       │       │                  ├ [4]: https://mail.python.org/archives/list/security-announ
+│                       │       │                  ├ [2]: https://github.com/python/cpython/commit/7d9da9208fc3
+│                       │       │                  │      dc126bebca6844dfe312afc43c34 
+│                       │       │                  ├ [3]: https://github.com/python/cpython/issues/160923 
+│                       │       │                  ├ [4]: https://github.com/python/cpython/pull/160984 
+│                       │       │                  ├ [5]: https://mail.python.org/archives/list/security-announ
 │                       │       │                  │      ce@python.org/thread/PXVTTOBPUMFJSSUXN6XCS7FC5DZOSZXK
 │                       │       │                  │      / 
-│                       │       │                  ├ [5]: https://nvd.nist.gov/vuln/detail/CVE-2026-119170 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-119170 
+│                       │       │                  ├ [6]: https://nvd.nist.gov/vuln/detail/CVE-2026-119170 
+│                       │       │                  ╰ [7]: https://www.cve.org/CVERecord?id=CVE-2026-119170 
 │                       │       ├ PublishedDate   : 2026-11-06T15:17:12.073Z 
-│                       │       ╰ LastModifiedDate: 2026-11-07T01:17:01.81Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:30.003Z 
 │                       ├ [170] ╭ VulnerabilityID : CVE-2026-12345 
 │                       │       ├ PkgID           : python3-pycache-pyc0@3.14.8-r0 
 │                       │       ├ PkgName         : python3-pycache-pyc0 
@@ -15428,17 +15614,27 @@
 │                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:N/I
 │                       │       │                            │           :L/A:N 
 │                       │       │                            ╰ V3Score : 4.3 
-│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-16052 
-│                       │       │                  ├ [1]: https://github.com/python/cpython/issues/161707 
-│                       │       │                  ├ [2]: https://github.com/python/cpython/pull/161711 
-│                       │       │                  ├ [3]: https://mail.python.org/archives/list/security-announ
-│                       │       │                  │      ce@python.org/thread/IZL4QUFV7PKGT2JYSU2DCBMLTWYJDGKZ
-│                       │       │                  │      / 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-16052 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9851-1 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-16052 
+│                       │       ├ References       ╭ [0] : https://access.redhat.com/security/cve/CVE-2026-16052 
+│                       │       │                  ├ [1] : https://github.com/python/cpython/commit/27026842f67
+│                       │       │                  │       74c167295f4b59972589f12ec5987 
+│                       │       │                  ├ [2] : https://github.com/python/cpython/commit/3ac2ae9ee8c
+│                       │       │                  │       6095f2731f4cb02ec37804ff976b4 
+│                       │       │                  ├ [3] : https://github.com/python/cpython/commit/48964cf2f96
+│                       │       │                  │       fa2aa047c8d010fc5da37cb03409b 
+│                       │       │                  ├ [4] : https://github.com/python/cpython/commit/b502bf03a8a
+│                       │       │                  │       d97dd4a146c77b475073f6678b5ba 
+│                       │       │                  ├ [5] : https://github.com/python/cpython/commit/f35432b2544
+│                       │       │                  │       6370486b9c058eee1f5762f02373c 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/issues/161707 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/pull/161711 
+│                       │       │                  ├ [8] : https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/IZL4QUFV7PKGT2JYSU2DCBMLTWYJDG
+│                       │       │                  │       KZ/ 
+│                       │       │                  ├ [9] : https://nvd.nist.gov/vuln/detail/CVE-2026-16052 
+│                       │       │                  ├ [10]: https://ubuntu.com/security/notices/USN-9851-1 
+│                       │       │                  ╰ [11]: https://www.cve.org/CVERecord?id=CVE-2026-16052 
 │                       │       ├ PublishedDate   : 2026-11-12T17:17:44.237Z 
-│                       │       ╰ LastModifiedDate: 2026-11-17T17:18:06.23Z 
+│                       │       ╰ LastModifiedDate: 2026-12-22T01:18:09.603Z 
 │                       ├ [173] ╭ VulnerabilityID : CVE-2026-115559 
 │                       │       ├ PkgID           : python3-pycache-pyc0@3.14.8-r0 
 │                       │       ├ PkgName         : python3-pycache-pyc0 
@@ -15485,17 +15681,27 @@
 │                       │       │                  ╰ redhat  ╭ V3Vector: CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:N/I
 │                       │       │                            │           :L/A:N 
 │                       │       │                            ╰ V3Score : 3.7 
-│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-115559 
-│                       │       │                  ├ [1]: https://github.com/python/cpython/issues/160369 
-│                       │       │                  ├ [2]: https://github.com/python/cpython/pull/160370 
-│                       │       │                  ├ [3]: https://mail.python.org/archives/list/security-announ
-│                       │       │                  │      ce@python.org/thread/LVAGFOFG26QVXEM6VXXPRMMOZBHM4CVB
-│                       │       │                  │      / 
-│                       │       │                  ├ [4]: https://nvd.nist.gov/vuln/detail/CVE-2026-115559 
-│                       │       │                  ├ [5]: https://ubuntu.com/security/notices/USN-9851-1 
-│                       │       │                  ╰ [6]: https://www.cve.org/CVERecord?id=CVE-2026-115559 
+│                       │       ├ References       ╭ [0] : https://access.redhat.com/security/cve/CVE-2026-115559 
+│                       │       │                  ├ [1] : https://github.com/python/cpython/commit/2f0e294d85c
+│                       │       │                  │       905691e360586ebd1d1f7e7a1f5df 
+│                       │       │                  ├ [2] : https://github.com/python/cpython/commit/712ab1d4abe
+│                       │       │                  │       fde5a925d517a31453e1054cf325c 
+│                       │       │                  ├ [3] : https://github.com/python/cpython/commit/71d4d3c4ae8
+│                       │       │                  │       de31da9e6373ae9fe4c7a7e02f113 
+│                       │       │                  ├ [4] : https://github.com/python/cpython/commit/823087b4f5d
+│                       │       │                  │       f6f6e6bf70bfd231fb5c5ecfc40b7 
+│                       │       │                  ├ [5] : https://github.com/python/cpython/commit/ffe57287359
+│                       │       │                  │       5c6d12c9d96a6a0b0363f497432c4 
+│                       │       │                  ├ [6] : https://github.com/python/cpython/issues/160369 
+│                       │       │                  ├ [7] : https://github.com/python/cpython/pull/160370 
+│                       │       │                  ├ [8] : https://mail.python.org/archives/list/security-annou
+│                       │       │                  │       nce@python.org/thread/LVAGFOFG26QVXEM6VXXPRMMOZBHM4C
+│                       │       │                  │       VB/ 
+│                       │       │                  ├ [9] : https://nvd.nist.gov/vuln/detail/CVE-2026-115559 
+│                       │       │                  ├ [10]: https://ubuntu.com/security/notices/USN-9851-1 
+│                       │       │                  ╰ [11]: https://www.cve.org/CVERecord?id=CVE-2026-115559 
 │                       │       ├ PublishedDate   : 2026-11-10T19:19:11.053Z 
-│                       │       ╰ LastModifiedDate: 2026-11-16T19:17:26.107Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T16:18:29.277Z 
 │                       ├ [174] ╭ VulnerabilityID : CVE-2026-119586 
 │                       │       ├ PkgID           : sqlite-libs@3.54.1-r0 
 │                       │       ├ PkgName         : sqlite-libs 
@@ -16218,7 +16424,7 @@
 │                       │       │                  ├ [3]: https://nvd.nist.gov/vuln/detail/CVE-2026-155333 
 │                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-155333 
 │                       │       ├ PublishedDate   : 2026-12-18T21:18:19.45Z 
-│                       │       ╰ LastModifiedDate: 2026-12-18T22:56:15.897Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T23:19:01.697Z 
 │                       ├ [197] ╭ VulnerabilityID : CVE-2026-155334 
 │                       │       ├ PkgID           : vim@9.2.1202-r0 
 │                       │       ├ PkgName         : vim 
@@ -16264,7 +16470,51 @@
 │                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-155334 
 │                       │       ├ PublishedDate   : 2026-12-17T22:18:15.13Z 
 │                       │       ╰ LastModifiedDate: 2026-12-18T18:19:18.253Z 
-│                       ├ [198] ╭ VulnerabilityID : CVE-2026-154491 
+│                       ├ [198] ╭ VulnerabilityID : CVE-2026-155335 
+│                       │       ├ PkgID           : vim@9.2.1202-r0 
+│                       │       ├ PkgName         : vim 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/vim@9.2.1202-r0?arch=x86_64&distro=3.
+│                       │       │                  │       25.0_alpha20260805 
+│                       │       │                  ╰ UID : f63be4c9e3ec3c39 
+│                       │       ├ InstalledVersion: 9.2.1202-r0 
+│                       │       ├ FixedVersion    : 9.2.1547-r0 
+│                       │       ├ Status          : fixed 
+│                       │       ├ Layer            ╭ Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4
+│                       │       │                  │         489095da1010f5b0ac28f 
+│                       │       │                  ╰ DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791e
+│                       │       │                            c7d178d228448d8a4bb0a 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-155335 
+│                       │       ├ DataSource       ╭ ID  : alpine 
+│                       │       │                  ├ Name: Alpine Secdb 
+│                       │       │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │       ├ Fingerprint     : sha256:6388e2407af8a83c8c68ed61358392115267f215953a37d6ff87
+│                       │       │                   201b25895c8e 
+│                       │       ├ Title           : vim: Vim: Denial of service via out-of-bounds read in
+│                       │       │                   crafted spell file 
+│                       │       ├ Description     : Vim is an open source, command line text editor. Prior to
+│                       │       │                   9.2.1542, a crafted spell file with a shared tree node
+│                       │       │                   reference pointing into the middle of a node makes Vim use
+│                       │       │                   a character byte as a sibling count, which reads beyond the
+│                       │       │                    end of the tree and crashes Vim. The spell file can be
+│                       │       │                   loaded through a modeline setting 'spelllang'. This issue
+│                       │       │                   is fixed in version 9.2.1542. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs           ╭ [0]: CWE-125 
+│                       │       │                  ╰ [1]: CWE-1285 
+│                       │       ├ VendorSeverity   ─ redhat: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 5.5 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-155335 
+│                       │       │                  ├ [1]: https://github.com/vim/vim/commit/b83c446b35a0d45122a
+│                       │       │                  │      5eeda80dbdb0f17941a32 
+│                       │       │                  ├ [2]: https://github.com/vim/vim/security/advisories/GHSA-f
+│                       │       │                  │      3v7-jmv2-27hx 
+│                       │       │                  ├ [3]: https://nvd.nist.gov/vuln/detail/CVE-2026-155335 
+│                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-155335 
+│                       │       ├ PublishedDate   : 2026-12-18T16:18:19.393Z 
+│                       │       ╰ LastModifiedDate: 2026-12-18T21:18:19.577Z 
+│                       ├ [199] ╭ VulnerabilityID : CVE-2026-154491 
 │                       │       ├ PkgID           : vim@9.2.1202-r0 
 │                       │       ├ PkgName         : vim 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/vim@9.2.1202-r0?arch=x86_64&distro=3.
@@ -16302,43 +16552,6 @@
 │                       │       │                         rrc-wp6p-3mc7 
 │                       │       ├ PublishedDate   : 2026-12-17T22:18:13.557Z 
 │                       │       ╰ LastModifiedDate: 2026-12-18T16:31:32.6Z 
-│                       ├ [199] ╭ VulnerabilityID : CVE-2026-155335 
-│                       │       ├ PkgID           : vim@9.2.1202-r0 
-│                       │       ├ PkgName         : vim 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/vim@9.2.1202-r0?arch=x86_64&distro=3.
-│                       │       │                  │       25.0_alpha20260805 
-│                       │       │                  ╰ UID : f63be4c9e3ec3c39 
-│                       │       ├ InstalledVersion: 9.2.1202-r0 
-│                       │       ├ FixedVersion    : 9.2.1547-r0 
-│                       │       ├ Status          : fixed 
-│                       │       ├ Layer            ╭ Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4
-│                       │       │                  │         489095da1010f5b0ac28f 
-│                       │       │                  ╰ DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791e
-│                       │       │                            c7d178d228448d8a4bb0a 
-│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-155335 
-│                       │       ├ DataSource       ╭ ID  : alpine 
-│                       │       │                  ├ Name: Alpine Secdb 
-│                       │       │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │       ├ Fingerprint     : sha256:6388e2407af8a83c8c68ed61358392115267f215953a37d6ff87
-│                       │       │                   201b25895c8e 
-│                       │       ├ Title           : Vim is an open source, command line text editor. Prior to
-│                       │       │                   9.2.1542, a  ... 
-│                       │       ├ Description     : Vim is an open source, command line text editor. Prior to
-│                       │       │                   9.2.1542, a crafted spell file with a shared tree node
-│                       │       │                   reference pointing into the middle of a node makes Vim use
-│                       │       │                   a character byte as a sibling count, which reads beyond the
-│                       │       │                    end of the tree and crashes Vim. The spell file can be
-│                       │       │                   loaded through a modeline setting 'spelllang'. This issue
-│                       │       │                   is fixed in version 9.2.1542. 
-│                       │       ├ Severity        : UNKNOWN 
-│                       │       ├ CweIDs           ╭ [0]: CWE-125 
-│                       │       │                  ╰ [1]: CWE-1285 
-│                       │       ├ References       ╭ [0]: https://github.com/vim/vim/commit/b83c446b35a0d45122a
-│                       │       │                  │      5eeda80dbdb0f17941a32 
-│                       │       │                  ╰ [1]: https://github.com/vim/vim/security/advisories/GHSA-f
-│                       │       │                         3v7-jmv2-27hx 
-│                       │       ├ PublishedDate   : 2026-12-18T16:18:19.393Z 
-│                       │       ╰ LastModifiedDate: 2026-12-18T21:18:19.577Z 
 │                       ├ [200] ╭ VulnerabilityID : CVE-2026-155336 
 │                       │       ├ PkgID           : vim@9.2.1202-r0 
 │                       │       ├ PkgName         : vim 
@@ -16454,7 +16667,7 @@
 │                       │       │                  ├ [3]: https://nvd.nist.gov/vuln/detail/CVE-2026-155333 
 │                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-155333 
 │                       │       ├ PublishedDate   : 2026-12-18T21:18:19.45Z 
-│                       │       ╰ LastModifiedDate: 2026-12-18T22:56:15.897Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T23:19:01.697Z 
 │                       ├ [203] ╭ VulnerabilityID : CVE-2026-155334 
 │                       │       ├ PkgID           : vim-common@9.2.1202-r0 
 │                       │       ├ PkgName         : vim-common 
@@ -16500,7 +16713,51 @@
 │                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-155334 
 │                       │       ├ PublishedDate   : 2026-12-17T22:18:15.13Z 
 │                       │       ╰ LastModifiedDate: 2026-12-18T18:19:18.253Z 
-│                       ├ [204] ╭ VulnerabilityID : CVE-2026-154491 
+│                       ├ [204] ╭ VulnerabilityID : CVE-2026-155335 
+│                       │       ├ PkgID           : vim-common@9.2.1202-r0 
+│                       │       ├ PkgName         : vim-common 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/vim-common@9.2.1202-r0?arch=x86_64&di
+│                       │       │                  │       stro=3.25.0_alpha20260805 
+│                       │       │                  ╰ UID : 3da938a228111847 
+│                       │       ├ InstalledVersion: 9.2.1202-r0 
+│                       │       ├ FixedVersion    : 9.2.1547-r0 
+│                       │       ├ Status          : fixed 
+│                       │       ├ Layer            ╭ Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4
+│                       │       │                  │         489095da1010f5b0ac28f 
+│                       │       │                  ╰ DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791e
+│                       │       │                            c7d178d228448d8a4bb0a 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-155335 
+│                       │       ├ DataSource       ╭ ID  : alpine 
+│                       │       │                  ├ Name: Alpine Secdb 
+│                       │       │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │       ├ Fingerprint     : sha256:29765b69fcd3998d70fa26d7166b9a5238f523d763efa2d6a940
+│                       │       │                   35efbc3fd06d 
+│                       │       ├ Title           : vim: Vim: Denial of service via out-of-bounds read in
+│                       │       │                   crafted spell file 
+│                       │       ├ Description     : Vim is an open source, command line text editor. Prior to
+│                       │       │                   9.2.1542, a crafted spell file with a shared tree node
+│                       │       │                   reference pointing into the middle of a node makes Vim use
+│                       │       │                   a character byte as a sibling count, which reads beyond the
+│                       │       │                    end of the tree and crashes Vim. The spell file can be
+│                       │       │                   loaded through a modeline setting 'spelllang'. This issue
+│                       │       │                   is fixed in version 9.2.1542. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs           ╭ [0]: CWE-125 
+│                       │       │                  ╰ [1]: CWE-1285 
+│                       │       ├ VendorSeverity   ─ redhat: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 5.5 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-155335 
+│                       │       │                  ├ [1]: https://github.com/vim/vim/commit/b83c446b35a0d45122a
+│                       │       │                  │      5eeda80dbdb0f17941a32 
+│                       │       │                  ├ [2]: https://github.com/vim/vim/security/advisories/GHSA-f
+│                       │       │                  │      3v7-jmv2-27hx 
+│                       │       │                  ├ [3]: https://nvd.nist.gov/vuln/detail/CVE-2026-155335 
+│                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-155335 
+│                       │       ├ PublishedDate   : 2026-12-18T16:18:19.393Z 
+│                       │       ╰ LastModifiedDate: 2026-12-18T21:18:19.577Z 
+│                       ├ [205] ╭ VulnerabilityID : CVE-2026-154491 
 │                       │       ├ PkgID           : vim-common@9.2.1202-r0 
 │                       │       ├ PkgName         : vim-common 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/vim-common@9.2.1202-r0?arch=x86_64&di
@@ -16538,43 +16795,6 @@
 │                       │       │                         rrc-wp6p-3mc7 
 │                       │       ├ PublishedDate   : 2026-12-17T22:18:13.557Z 
 │                       │       ╰ LastModifiedDate: 2026-12-18T16:31:32.6Z 
-│                       ├ [205] ╭ VulnerabilityID : CVE-2026-155335 
-│                       │       ├ PkgID           : vim-common@9.2.1202-r0 
-│                       │       ├ PkgName         : vim-common 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/vim-common@9.2.1202-r0?arch=x86_64&di
-│                       │       │                  │       stro=3.25.0_alpha20260805 
-│                       │       │                  ╰ UID : 3da938a228111847 
-│                       │       ├ InstalledVersion: 9.2.1202-r0 
-│                       │       ├ FixedVersion    : 9.2.1547-r0 
-│                       │       ├ Status          : fixed 
-│                       │       ├ Layer            ╭ Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4
-│                       │       │                  │         489095da1010f5b0ac28f 
-│                       │       │                  ╰ DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791e
-│                       │       │                            c7d178d228448d8a4bb0a 
-│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-155335 
-│                       │       ├ DataSource       ╭ ID  : alpine 
-│                       │       │                  ├ Name: Alpine Secdb 
-│                       │       │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │       ├ Fingerprint     : sha256:29765b69fcd3998d70fa26d7166b9a5238f523d763efa2d6a940
-│                       │       │                   35efbc3fd06d 
-│                       │       ├ Title           : Vim is an open source, command line text editor. Prior to
-│                       │       │                   9.2.1542, a  ... 
-│                       │       ├ Description     : Vim is an open source, command line text editor. Prior to
-│                       │       │                   9.2.1542, a crafted spell file with a shared tree node
-│                       │       │                   reference pointing into the middle of a node makes Vim use
-│                       │       │                   a character byte as a sibling count, which reads beyond the
-│                       │       │                    end of the tree and crashes Vim. The spell file can be
-│                       │       │                   loaded through a modeline setting 'spelllang'. This issue
-│                       │       │                   is fixed in version 9.2.1542. 
-│                       │       ├ Severity        : UNKNOWN 
-│                       │       ├ CweIDs           ╭ [0]: CWE-125 
-│                       │       │                  ╰ [1]: CWE-1285 
-│                       │       ├ References       ╭ [0]: https://github.com/vim/vim/commit/b83c446b35a0d45122a
-│                       │       │                  │      5eeda80dbdb0f17941a32 
-│                       │       │                  ╰ [1]: https://github.com/vim/vim/security/advisories/GHSA-f
-│                       │       │                         3v7-jmv2-27hx 
-│                       │       ├ PublishedDate   : 2026-12-18T16:18:19.393Z 
-│                       │       ╰ LastModifiedDate: 2026-12-18T21:18:19.577Z 
 │                       ├ [206] ╭ VulnerabilityID : CVE-2026-155336 
 │                       │       ├ PkgID           : vim-common@9.2.1202-r0 
 │                       │       ├ PkgName         : vim-common 
@@ -17042,7 +17262,7 @@
 │                       │       │                  ├ [3]: https://nvd.nist.gov/vuln/detail/CVE-2026-155333 
 │                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-155333 
 │                       │       ├ PublishedDate   : 2026-12-18T21:18:19.45Z 
-│                       │       ╰ LastModifiedDate: 2026-12-18T22:56:15.897Z 
+│                       │       ╰ LastModifiedDate: 2026-12-21T23:19:01.697Z 
 │                       ├ [225] ╭ VulnerabilityID : CVE-2026-155334 
 │                       │       ├ PkgID           : xxd@9.2.1202-r0 
 │                       │       ├ PkgName         : xxd 
@@ -17088,7 +17308,51 @@
 │                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-155334 
 │                       │       ├ PublishedDate   : 2026-12-17T22:18:15.13Z 
 │                       │       ╰ LastModifiedDate: 2026-12-18T18:19:18.253Z 
-│                       ├ [226] ╭ VulnerabilityID : CVE-2026-154491 
+│                       ├ [226] ╭ VulnerabilityID : CVE-2026-155335 
+│                       │       ├ PkgID           : xxd@9.2.1202-r0 
+│                       │       ├ PkgName         : xxd 
+│                       │       ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/xxd@9.2.1202-r0?arch=x86_64&distro=3.
+│                       │       │                  │       25.0_alpha20260805 
+│                       │       │                  ╰ UID : 43f8e4de94cf54d9 
+│                       │       ├ InstalledVersion: 9.2.1202-r0 
+│                       │       ├ FixedVersion    : 9.2.1547-r0 
+│                       │       ├ Status          : fixed 
+│                       │       ├ Layer            ╭ Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4
+│                       │       │                  │         489095da1010f5b0ac28f 
+│                       │       │                  ╰ DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791e
+│                       │       │                            c7d178d228448d8a4bb0a 
+│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-155335 
+│                       │       ├ DataSource       ╭ ID  : alpine 
+│                       │       │                  ├ Name: Alpine Secdb 
+│                       │       │                  ╰ URL : https://secdb.alpinelinux.org/ 
+│                       │       ├ Fingerprint     : sha256:7e341608a7ec6c0346a54cc2c00d9a51621629cb51fe582a78ca
+│                       │       │                   4c2d74637700 
+│                       │       ├ Title           : vim: Vim: Denial of service via out-of-bounds read in
+│                       │       │                   crafted spell file 
+│                       │       ├ Description     : Vim is an open source, command line text editor. Prior to
+│                       │       │                   9.2.1542, a crafted spell file with a shared tree node
+│                       │       │                   reference pointing into the middle of a node makes Vim use
+│                       │       │                   a character byte as a sibling count, which reads beyond the
+│                       │       │                    end of the tree and crashes Vim. The spell file can be
+│                       │       │                   loaded through a modeline setting 'spelllang'. This issue
+│                       │       │                   is fixed in version 9.2.1542. 
+│                       │       ├ Severity        : MEDIUM 
+│                       │       ├ CweIDs           ╭ [0]: CWE-125 
+│                       │       │                  ╰ [1]: CWE-1285 
+│                       │       ├ VendorSeverity   ─ redhat: 2 
+│                       │       ├ CVSS             ─ redhat ╭ V3Vector: CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:U/C:N/I:
+│                       │       │                           │           N/A:H 
+│                       │       │                           ╰ V3Score : 5.5 
+│                       │       ├ References       ╭ [0]: https://access.redhat.com/security/cve/CVE-2026-155335 
+│                       │       │                  ├ [1]: https://github.com/vim/vim/commit/b83c446b35a0d45122a
+│                       │       │                  │      5eeda80dbdb0f17941a32 
+│                       │       │                  ├ [2]: https://github.com/vim/vim/security/advisories/GHSA-f
+│                       │       │                  │      3v7-jmv2-27hx 
+│                       │       │                  ├ [3]: https://nvd.nist.gov/vuln/detail/CVE-2026-155335 
+│                       │       │                  ╰ [4]: https://www.cve.org/CVERecord?id=CVE-2026-155335 
+│                       │       ├ PublishedDate   : 2026-12-18T16:18:19.393Z 
+│                       │       ╰ LastModifiedDate: 2026-12-18T21:18:19.577Z 
+│                       ├ [227] ╭ VulnerabilityID : CVE-2026-154491 
 │                       │       ├ PkgID           : xxd@9.2.1202-r0 
 │                       │       ├ PkgName         : xxd 
 │                       │       ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/xxd@9.2.1202-r0?arch=x86_64&distro=3.
@@ -17126,43 +17390,6 @@
 │                       │       │                         rrc-wp6p-3mc7 
 │                       │       ├ PublishedDate   : 2026-12-17T22:18:13.557Z 
 │                       │       ╰ LastModifiedDate: 2026-12-18T16:31:32.6Z 
-│                       ├ [227] ╭ VulnerabilityID : CVE-2026-155335 
-│                       │       ├ PkgID           : xxd@9.2.1202-r0 
-│                       │       ├ PkgName         : xxd 
-│                       │       ├ PkgIdentifier    ╭ PURL: pkg:apk/alpine/xxd@9.2.1202-r0?arch=x86_64&distro=3.
-│                       │       │                  │       25.0_alpha20260805 
-│                       │       │                  ╰ UID : 43f8e4de94cf54d9 
-│                       │       ├ InstalledVersion: 9.2.1202-r0 
-│                       │       ├ FixedVersion    : 9.2.1547-r0 
-│                       │       ├ Status          : fixed 
-│                       │       ├ Layer            ╭ Digest: sha256:77623dd71058ef7aa9ad89cc4d9752075b71ede95a4
-│                       │       │                  │         489095da1010f5b0ac28f 
-│                       │       │                  ╰ DiffID: sha256:b38a822c52d0dd5873ed17a4228883fd975ff11791e
-│                       │       │                            c7d178d228448d8a4bb0a 
-│                       │       ├ PrimaryURL      : https://avd.aquasec.com/nvd/cve-2026-155335 
-│                       │       ├ DataSource       ╭ ID  : alpine 
-│                       │       │                  ├ Name: Alpine Secdb 
-│                       │       │                  ╰ URL : https://secdb.alpinelinux.org/ 
-│                       │       ├ Fingerprint     : sha256:7e341608a7ec6c0346a54cc2c00d9a51621629cb51fe582a78ca
-│                       │       │                   4c2d74637700 
-│                       │       ├ Title           : Vim is an open source, command line text editor. Prior to
-│                       │       │                   9.2.1542, a  ... 
-│                       │       ├ Description     : Vim is an open source, command line text editor. Prior to
-│                       │       │                   9.2.1542, a crafted spell file with a shared tree node
-│                       │       │                   reference pointing into the middle of a node makes Vim use
-│                       │       │                   a character byte as a sibling count, which reads beyond the
-│                       │       │                    end of the tree and crashes Vim. The spell file can be
-│                       │       │                   loaded through a modeline setting 'spelllang'. This issue
-│                       │       │                   is fixed in version 9.2.1542. 
-│                       │       ├ Severity        : UNKNOWN 
-│                       │       ├ CweIDs           ╭ [0]: CWE-125 
-│                       │       │                  ╰ [1]: CWE-1285 
-│                       │       ├ References       ╭ [0]: https://github.com/vim/vim/commit/b83c446b35a0d45122a
-│                       │       │                  │      5eeda80dbdb0f17941a32 
-│                       │       │                  ╰ [1]: https://github.com/vim/vim/security/advisories/GHSA-f
-│                       │       │                         3v7-jmv2-27hx 
-│                       │       ├ PublishedDate   : 2026-12-18T16:18:19.393Z 
-│                       │       ╰ LastModifiedDate: 2026-12-18T21:18:19.577Z 
 │                       ├ [228] ╭ VulnerabilityID : CVE-2026-155336 
 │                       │       ├ PkgID           : xxd@9.2.1202-r0 
 │                       │       ├ PkgName         : xxd 
