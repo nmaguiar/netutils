@@ -10384,10 +10384,12 @@
     CweIDs:
     - CWE-415
     VendorSeverity:
+      azure: 3
       ubuntu: 2
     References:
     - https://github.com/sudo-project/sudo/blob/v1.9.17p2/src/exec_intercept.c#L189-L219
     - https://github.com/sudo-project/sudo/commit/508b5673d73d3caece10ccc3ab46297e34337763
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-155025
     - https://www.cve.org/CVERecord?id=CVE-2026-155025
     - https://www.vulncheck.com/advisories/sudo-1.9.9-through-1.9-17p2-double-free-via-dso-based-intercept-cleanup
     PublishedDate: '2026-12-17T15:26:17.117Z'
