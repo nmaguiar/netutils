@@ -33416,6 +33416,7 @@
     CweIDs:
     - CWE-476
     VendorSeverity:
+      azure: 3
       ubuntu: 2
     References:
     - https://github.com/sudo-project/sudo/blob/v1.9.17p2/lib/eventlog/eventlog.c#L1013-L1016
@@ -33423,6 +33424,7 @@
     - https://github.com/sudo-project/sudo/blob/v1.9.17p2/logsrvd/logsrvd_local.c#L468-L475
     - https://github.com/sudo-project/sudo/commit/63745aa5fbdaf808525c088ec314e5075508c1f3
     - https://github.com/sudo-project/sudo/commit/8ca2fba5d7a6db539987452c6c8a0bca13b182db
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-149763
     - https://ubuntu.com/security/notices/USN-9804-1
     - https://www.cve.org/CVERecord?id=CVE-2026-149763
     - https://www.vulncheck.com/advisories/sudo-1.9.8-through-1.9-17p2-null-pointer-dereference-in-sudo-logsrvd-via-restartmessage
@@ -33453,6 +33455,7 @@
     CweIDs:
     - CWE-476
     VendorSeverity:
+      azure: 3
       redhat: 3
       ubuntu: 2
     CVSS:
@@ -33497,10 +33500,12 @@
     CweIDs:
     - CWE-415
     VendorSeverity:
+      azure: 3
       ubuntu: 2
     References:
     - https://github.com/sudo-project/sudo/blob/v1.9.17p2/src/exec_intercept.c#L189-L219
     - https://github.com/sudo-project/sudo/commit/508b5673d73d3caece10ccc3ab46297e34337763
+    - https://nvd.nist.gov/vuln/detail/CVE-2026-155025
     - https://www.cve.org/CVERecord?id=CVE-2026-155025
     - https://www.vulncheck.com/advisories/sudo-1.9.9-through-1.9-17p2-double-free-via-dso-based-intercept-cleanup
     PublishedDate: '2026-12-17T15:26:17.117Z'
