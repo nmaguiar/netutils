@@ -12418,13 +12418,15 @@
 │                       │       │                   double free, corrupting heap memory and crashing sudo. 
 │                       │       ├ Severity        : MEDIUM 
 │                       │       ├ CweIDs           ─ [0]: CWE-415 
-│                       │       ├ VendorSeverity   ─ ubuntu: 2 
+│                       │       ├ VendorSeverity   ╭ azure : 3 
+│                       │       │                  ╰ ubuntu: 2 
 │                       │       ├ References       ╭ [0]: https://github.com/sudo-project/sudo/blob/v1.9.17p2/s
 │                       │       │                  │      rc/exec_intercept.c#L189-L219 
 │                       │       │                  ├ [1]: https://github.com/sudo-project/sudo/commit/508b5673d
 │                       │       │                  │      73d3caece10ccc3ab46297e34337763 
-│                       │       │                  ├ [2]: https://www.cve.org/CVERecord?id=CVE-2026-155025 
-│                       │       │                  ╰ [3]: https://www.vulncheck.com/advisories/sudo-1.9.9-throu
+│                       │       │                  ├ [2]: https://nvd.nist.gov/vuln/detail/CVE-2026-155025 
+│                       │       │                  ├ [3]: https://www.cve.org/CVERecord?id=CVE-2026-155025 
+│                       │       │                  ╰ [4]: https://www.vulncheck.com/advisories/sudo-1.9.9-throu
 │                       │       │                         gh-1.9-17p2-double-free-via-dso-based-intercept-clean
 │                       │       │                         up 
 │                       │       ├ PublishedDate   : 2026-12-17T15:26:17.117Z 
